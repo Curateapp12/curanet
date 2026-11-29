@@ -3,6 +3,83 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "f1a0801a3e92d512",
+      "guid": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "excerpt": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "published": "2026-11-29T08:19:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acde/live/52d23ab0-ebc5-11f1-8b7e-09979670a972.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "73984c0fba0038db",
+      "guid": "https://www.bbc.co.uk/news/articles/cxvg29m9393do#1",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "excerpt": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+      "published": "2026-11-29T08:04:28.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a68/live/2f187fb0-ebc7-11f1-9e29-3b663044d5ea.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "9cfdbee97803484b",
+      "guid": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "excerpt": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "published": "2026-11-29T06:55:43.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "42a7cd2a61d535ef",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do",
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "excerpt": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+      "published": "2026-11-29T06:25:57.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "819d929d623c4df0",
+      "guid": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo#1",
+      "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo",
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "excerpt": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+      "published": "2026-11-29T02:37:22.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/0b4bb910-eba1-11f1-b583-3144d5b440d1.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "a1e9432bc8afddfd",
+      "guid": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo#3",
+      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo",
+      "title": "November to end with heavy rain but drought continues into winter for many",
+      "excerpt": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
+      "published": "2026-11-29T00:54:39.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eec7/live/f72abff0-eb49-11f1-867f-2ba50c8646d5.png",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
+      "id": "c3d1ebad5387e423",
+      "guid": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o",
+      "title": "The backlash over 'fake' assistance dogs",
+      "excerpt": "More people are using medical assistance dogs - but it's creating tensions",
+      "published": "2026-11-29T00:42:38.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9987/live/5a161540-ea61-11f1-a094-5fdc692f3e33.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
       "id": "f15c4466d37601a2",
       "guid": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo#2",
       "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo",
@@ -67,6 +144,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1d9/live/52def950-ea6f-11f1-a828-d384c0290f6b.jpg",
       "type": "article",
       "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
+      "id": "fe17835c31a80937",
+      "guid": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo#9",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo",
+      "title": "Kabayel stops injured Hysa to retain heavyweight title",
+      "excerpt": "Agit Kabayel retains his WBC heavyweight world title with a bizarre second-round stoppage of Nelson Hysa - who appeared to injure his elbow - in Dusseldorf.",
+      "published": "2026-11-28T23:28:16.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31a3/live/3cd08af0-eb7f-11f1-b171-495523faa2a9.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
     },
     {
       "id": "c9961db0d12ba99a",
@@ -949,6 +1037,17 @@
       "addedAt": "2026-11-27T18:56:39.095Z"
     },
     {
+      "id": "4d5c1adbc84d496e",
+      "guid": "https://www.bbc.co.uk/news/articles/cmlyedg571q6o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyedg571q6o",
+      "title": "The nail salon 'fully booked' with men for masculinity challenge",
+      "excerpt": "Hundreds sign up to have their nails painted for campaign to get men talking about mental health.",
+      "published": "2026-11-27T11:27:43.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0e6/live/12152f60-e980-11f1-bb43-d1b6102e3b60.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
       "id": "9ffd3c982c9bbeff",
       "guid": "https://www.bbc.co.uk/news/articles/cly1rryv2ryo#2",
       "link": "https://www.bbc.co.uk/news/articles/cly1rryv2ryo",
@@ -1400,6 +1499,17 @@
       "addedAt": "2026-11-26T23:50:04.301Z"
     },
     {
+      "id": "a4a9c0d121c88539",
+      "guid": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo#4",
+      "link": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo",
+      "title": "Fireball steals the show during Thanksgiving drone display",
+      "excerpt": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
+      "published": "2026-11-26T16:18:30.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfc7/live/da987b80-e9b3-11f1-a094-5fdc692f3e33.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
+    },
+    {
       "id": "c11bcaeb983c82f2",
       "guid": "https://www.bbc.co.uk/news/articles/ck62p4pzg4qyo#1",
       "link": "https://www.bbc.co.uk/news/articles/ck62p4pzg4qyo",
@@ -1607,6 +1717,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15d0/live/9e59d600-e927-11f1-99b6-a35a62fa4264.jpg",
       "type": "article",
       "addedAt": "2026-11-28T10:23:35.042Z"
+    },
+    {
+      "id": "efbebab403827c0c",
+      "guid": "https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po#4",
+      "link": "https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po",
+      "title": "Binmen save man’s life after he accidentally cuts arm on tin",
+      "excerpt": "Jack Moxon was putting out his recycling when he cut his wrist, causing significant blood loss.",
+      "published": "2026-11-26T06:26:42.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac97/live/e69490d0-e969-11f1-890b-8f3870790137.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T08:44:02.664Z"
     },
     {
       "id": "84e227abd8495a9f",
