@@ -3,6 +3,105 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "73b0ba419fb5e68f",
+      "guid": "https://globalnews.ca/?p=12170590",
+      "link": "https://globalnews.ca/news/12170590/wainwright-parents-want-answers-ongoing-investigation/",
+      "title": "Wainwright soldier’s parents say there’s no closure until they get more answers",
+      "excerpt": "Patricia Farrell said there can be no closure until she gets more answers. She knows that it likely won’t happen until investigations into the fire are complete.",
+      "published": "2026-11-29T15:39:23.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/shaun-farrell-funeral-wainwright-soldier.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "b52739d99cdd102e",
+      "guid": "https://globalnews.ca/?p=12165416",
+      "link": "https://globalnews.ca/news/12165416/alberta-daylight-time-energy-concerns/",
+      "title": "Darker mornings raise sleep and safety concerns as Alberta stays on daylight time",
+      "excerpt": "As Alberta settles into permanent daylight time, commuters are navigating darker mornings, with sleep experts warning the change could affect our internal body clocks.",
+      "published": "2026-11-29T15:36:51.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/Screenshot-2026-11-25-072130.png",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "99ae25036b96f00f",
+      "guid": "https://globalnews.ca/?p=12170570",
+      "link": "https://globalnews.ca/news/12170570/bc-nurse-killed-pedestrian-vehicle-crash-vancouver-police-officer/",
+      "title": "B.C. nurse killed in crash involving off-duty VPD officer",
+      "excerpt": "The nurse is being remembered as a \"warrior\" by her partner and a \"dedicated and courageous human rights activist\" by her colleague.",
+      "published": "2026-11-29T15:04:50.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/berwick-still.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "6b88efc01c935942",
+      "guid": "https://globalnews.ca/?p=12167618",
+      "link": "https://globalnews.ca/news/12167618/the-backlash-against-ai-generated-music-is-picking-up-speed/",
+      "title": "The backlash against AI-generated music is picking up speed. Good.: Cross",
+      "excerpt": "After a couple of years of exponential growth, there's a mounting backlash against AI-generated music. This bodes well for humans.",
+      "published": "2026-11-29T15:00:35.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/AI-music.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "afcc49cb00dcb8a5",
+      "guid": "https://globalnews.ca/?p=12167473",
+      "link": "https://globalnews.ca/news/12167473/recipe-tropical-cookies/",
+      "title": "Recipe: Tropical cookies",
+      "excerpt": "A buttery slice-and-bake cookie with dried mango, macadamia nuts, coconut, and white chocolate. Something sweet to make over the holiday season!",
+      "published": "2026-11-29T15:00:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/Tropical-Cookies-credit-Amy-Ho-3.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "48b4fd75fb0081b4",
+      "guid": "https://globalnews.ca/?p=12170576",
+      "link": "https://globalnews.ca/news/12170576/netanyahu-eisenkot-meeting-national-unity-government-prospect/",
+      "title": "Israel’s Netanyahu, Eisenkot met to discuss ‘national unity government’",
+      "excerpt": "The discussions took on new urgency after Netanyahu announced Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement.",
+      "published": "2026-11-29T14:57:06.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/eisenkot-israel.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "9c6ef65d60a43061",
+      "guid": "https://globalnews.ca/?p=12170566",
+      "link": "https://globalnews.ca/news/12170566/nicotine-pouches-vaping-liquids-illegal-products-report/",
+      "title": "82% of nicotine pouches, some vaping liquids in Canada may be illegal: report",
+      "excerpt": "A spokesperson for federal Health Minister Marjorie Michel confirmed she’s still not considering changes to regulations that restrict the sale of nicotine pouches.",
+      "published": "2026-11-29T14:11:38.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/1663e57c3ba83f7de38d63958c6506f3447f71000cb653463a70fa29f7665077.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "157ac03ba9a8000f",
+      "guid": "https://globalnews.ca/?p=12170150",
+      "link": "https://globalnews.ca/news/12170150/call-of-the-wilde-montreal-canadiens-lose-a-fourth-straight-falling-in-vegas/",
+      "title": "Call of the Wilde: Montreal Canadiens lose a fourth straight falling in Vegas",
+      "excerpt": "The Canadiens played well five-on-five but allowed four special teams goals in losing 6-2. The Canadiens are officially struggling.",
+      "published": "2026-11-29T13:19:11.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/CP177354890.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "50697889800c51e4",
+      "guid": "https://globalnews.ca/?p=12170268",
+      "link": "https://globalnews.ca/the-curator/12170268/best-early-amazon-cyber-monday-deals-to-shop-right-now/",
+      "title": "The Curator: Best early Amazon Cyber Monday deals to shop right now",
+      "excerpt": "We’ve rounded up some of the best deals still available from brands like SHOKZ, Shark and Levi’s, so you can spend less time searching and more time enjoying the discounts.",
+      "published": "2026-11-29T12:00:18.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/cybermonday.png",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
       "id": "0d31eed1e4a69b66",
       "guid": "https://globalnews.ca/?p=12170359",
       "link": "https://globalnews.ca/news/12170359/smith-pre-election-unity-plea/",

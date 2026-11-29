@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "00939d404edad11c",
+      "guid": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "published": "2026-11-29T15:16:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "efd756497fadcc75",
+      "guid": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "published": "2026-11-29T14:20:29.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
       "id": "259243c742ec04c6",
       "guid": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",

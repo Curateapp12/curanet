@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "a21c47a54408b6f5",
+      "guid": "https://ici.radio-canada.ca/article/info/2303797/egalite-linguistique-anglophones-francophones-nb",
+      "link": "https://ici.radio-canada.ca/article/info/2303797/egalite-linguistique-anglophones-francophones-nb",
+      "title": "L’égalité linguistique provinciale serait perçue différemment par la majorité anglophone",
+      "excerpt": "Des chercheurs se sont penchés sur la perception de la majorité anglophone afin de mieux comprendre l'enjeu.",
+      "published": "2026-11-29T16:47:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/bilinguisme-francais-anglais-langues-officielles-service-deux-langues.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "dfcebaa16977f4bd",
+      "guid": "https://ici.radio-canada.ca/article/info/2303639/pixel-wav-jeu-video-temps",
+      "link": "https://ici.radio-canada.ca/article/info/2303639/pixel-wav-jeu-video-temps",
+      "title": "Pixel.wav : Un ensemble explore le concept du temps dans la musique de jeux vidéo",
+      "excerpt": "L'ensemble orchestral néo-brunswickois Pixel.wav revient avec un deuxième spectacle intitulé Chronos - Stasis - Aeon.",
+      "published": "2026-11-29T11:55:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/pixel-wav-orchestre-ensemble-musique-jeu-video-temps-groupe-32478.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "40bc61872acad35c",
+      "guid": "https://ici.radio-canada.ca/article/info/2303529/parc-kouchibouguac-expropriation-emplois",
+      "link": "https://ici.radio-canada.ca/article/info/2303529/parc-kouchibouguac-expropriation-emplois",
+      "title": "Compressions à Parcs Canada : Ottawa accusé de causer du tort à une communauté acadienne",
+      "excerpt": "Mike Dawson reproche à Ottawa de faire du tort à une communauté acadienne déjà meurtrie par le passé.",
+      "published": "2026-11-29T11:32:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parc-kouchibouguac-affiche.png",
+      "type": "article",
+      "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
       "id": "76a722935fa96a95",
       "guid": "https://ici.radio-canada.ca/article/info/2303757/arbre-espoir-dons-chu-dumont",
       "link": "https://ici.radio-canada.ca/article/info/2303757/arbre-espoir-dons-chu-dumont",
