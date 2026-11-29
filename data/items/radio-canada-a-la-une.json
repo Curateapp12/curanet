@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "c02346b66fffa80d",
+      "guid": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2303806/mort-deces-urgence-hopital-quebec",
+      "title": "Décès dans les salles d’attente des urgences : « On a peur que le système craque »",
+      "excerpt": "Un autre patient est mort dans la salle d’attente d'une urgence à Montréal.",
+      "published": "2026-11-28T23:30:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/clsc-urgence-pohenegamook-hopitalurgence1.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
+      "id": "d327c3f7172046d3",
+      "guid": "https://ici.radio-canada.ca/article/info/2303786/privatisation-sante-alberta-manifestation-ottawa",
+      "link": "https://ici.radio-canada.ca/article/info/2303786/privatisation-sante-alberta-manifestation-ottawa",
+      "title": "Privatisation des soins de santé : le « silence » du fédéral montré du doigt",
+      "excerpt": "Le fédéral échoue à faire respecter la Loi canadienne sur les soins de santé, selon des manifestants.",
+      "published": "2026-11-28T23:16:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-sante-privatisation-ottawa.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
+      "id": "3f6295f50c5e6740",
+      "guid": "https://ici.radio-canada.ca/article/info/2303810/election-palestine-mahmoud-abbas",
+      "link": "https://ici.radio-canada.ca/article/info/2303810/election-palestine-mahmoud-abbas",
+      "title": "Huit pays, dont le Canada, appellent à des élections en Palestine d’ici le printemps",
+      "excerpt": "Le président palestinien, Mahmoud Abbas, a reporté les élections prévues en novembre 2026 à l'automne 2027.",
+      "published": "2026-11-28T22:59:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mahmoud-abbas-palestine-1129.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
+      "id": "46906efb6666f4f5",
+      "guid": "https://ici.radio-canada.ca/article/info/2303781/france-manifestations-violences-femmes",
+      "link": "https://ici.radio-canada.ca/article/info/2303781/france-manifestations-violences-femmes",
+      "title": "Manifestations en France contre les violences faites aux femmes",
+      "excerpt": "Des manifestations étaient prévues dans plus d'une trentaine de villes du pays.",
+      "published": "2026-11-28T21:02:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/france-manifestation-violence-femmes-76140.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
+      "id": "118554a01d5dbe77",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303790/les-carabins-champions-de-la-coupe-vanier",
+      "link": "https://ici.radio-canada.ca/article/sports/2303790/les-carabins-champions-de-la-coupe-vanier",
+      "title": "Les Carabins champions de la Coupe Vanier",
+      "excerpt": "Les Carabins de l’Université de Montréal ont défendu leur titre de champions de la Coupe Vanier.",
+      "published": "2026-11-28T20:14:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/carabins-coupe-vanier-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-11-29T00:35:40.434Z"
+    },
+    {
       "id": "47d1ac4b23fdf28e",
       "guid": "https://ici.radio-canada.ca/article/info/2303752/russie-interception-drones-ukrainiens",
       "link": "https://ici.radio-canada.ca/article/info/2303752/russie-interception-drones-ukrainiens",
