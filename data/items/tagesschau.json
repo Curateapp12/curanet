@@ -3,6 +3,50 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "34ed7f72ad03bd26",
+      "guid": "01887966-7c2f-4964-af83-d87dc0d6b819",
+      "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "excerpt": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+      "published": "2026-11-30T00:04:18.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "f0b16eeccf7c4368",
+      "guid": "34033d01-0bda-45be-a06f-bc9e370da916",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "excerpt": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+      "published": "2026-11-29T20:29:30.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/4fbc8467-3437-4ddb-92f6-a95e8131ec91/AAABoijs1V4/AAABnSSvrFg/16x9-big/spanien-feijoo-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "428fbbeb980fe97b",
+      "guid": "8a77a2ed-6321-4672-a32e-6c5c2520404c",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "excerpt": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
+      "published": "2026-11-29T18:44:09.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/beeec01a-3724-4c6d-9b79-9a3680abfcac/AAABoiiLEf0/AAABnSSvrFg/16x9-big/frei-200.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "c0addab4559b20d9",
+      "guid": "84377d8b-a6dc-4c34-8324-b87f1f91f015",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "excerpt": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Von S. Biegger.",
+      "published": "2026-11-29T18:19:36.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/94a1fb31-5c0a-4a26-8418-505437cf270b/AAABlZAVztk/AAABnSSvrFg/16x9-big/schweiz-bundeshaus-parlament-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
       "id": "1b1e53ec654acc61",
       "guid": "bca6c775-e723-46e8-88df-a82080e56812",
       "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",

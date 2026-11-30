@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "4d458ba07334d39d",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303891/italie-coupe-davis-finale-espagne",
+      "link": "https://ici.radio-canada.ca/article/sports/2303891/italie-coupe-davis-finale-espagne",
+      "title": "L’Italie gagne la Coupe Davis pour une quatrième année de suite",
+      "excerpt": "Les Italiens ont remporté le double décisif 6-2 et 7-5 contre les Espagnols.",
+      "published": "2026-11-29T22:46:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/italie-coupe-davis-victoire.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "f008628e6fec2ce4",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303874/camille-rast-victoire-killington-coupe-du-monde",
+      "link": "https://ici.radio-canada.ca/article/sports/2303874/camille-rast-victoire-killington-coupe-du-monde",
+      "title": "Camille Rast récidive au slalom de Killington, Mikaela Shiffrin 3e",
+      "excerpt": "Camille Rast compte désormais cinq victoires en Coupe du monde, dont quatre entre les piquets serrés.",
+      "published": "2026-11-29T22:18:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/camille-rast-ski-alpin.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "89d03590b169f848",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10821762/eli-bouchard-prodige-devenu-grand",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10821762/eli-bouchard-prodige-devenu-grand",
+      "title": "Eli Bouchard, le prodige devenu grand",
+      "excerpt": "De ses premiers exploits durant l’enfance à ses débuts olympiques, Eli Bouchard retrace son parcours hors du commun et dévoile ses ambitions pour la suite de sa carrière en surf des neiges.",
+      "published": "2026-11-29T20:51:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/rendez-vous-podium-portrait-eli-bouchard.png",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "e4e20f8379b5e73b",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303861/aurelie-moisan-aurnaud-gaudet-quatrieme-place",
+      "link": "https://ici.radio-canada.ca/article/sports/2303861/aurelie-moisan-aurnaud-gaudet-quatrieme-place",
+      "title": "Aurélie Moisan à la rescousse pour une 4e place avec Arnaud Gaudet",
+      "excerpt": "L'équipe canadienne est dans la course pour le Globe de cristal.",
+      "published": "2026-11-29T19:00:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/aurelie-moisan-arnaud-gaudet-surf-neige.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "e026fea05810a8fa",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303779/cycliste-guillaume-boivin-directeur-sportif",
+      "link": "https://ici.radio-canada.ca/article/sports/2303779/cycliste-guillaume-boivin-directeur-sportif",
+      "title": "Retraité du peloton, Guillaume Boivin devient directeur sportif",
+      "excerpt": "Le Québécois divisera son temps entre l’équipe de développement et celle du World Tour.",
+      "published": "2026-11-29T18:36:04.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/guillaume-boivin-canada-championnats-monde-cyclisme-67336.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "39e2aa339c601b4d",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10821706/premier-podium-individuel-cette-saison-pour-william-dandjinou",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10821706/premier-podium-individuel-cette-saison-pour-william-dandjinou",
+      "title": "Premier podium individuel cette saison pour William Dandjinou",
+      "excerpt": "Après avoir fait l’impasse sur les deux premières étapes de la Coupe du monde, William Dandjinou est revenu sur le devant de la scène avec sa première médaille de la saison, l’argent au 1000 m.",
+      "published": "2026-11-29T18:31:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/patinage-vitesse-courte-piste-william-dandjinou-argent-shanghai.png",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "ac2c12bcbae6c1c4",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303859/antonelli-russell-grand-prix-qatar",
+      "link": "https://ici.radio-canada.ca/article/sports/2303859/antonelli-russell-grand-prix-qatar",
+      "title": "Antonelli remporte le Grand Prix du Qatar après avoir offert la victoire à Russell",
+      "excerpt": "Russell menait depuis la pole, mais des débris se sont logés sous sa voiture, ce qui le ralentissait.",
+      "published": "2026-11-29T18:17:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/formule-un-kimi-antonelli.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
       "id": "247442e9a4af7ae7",
       "guid": "https://ici.radio-canada.ca/article/sports/2303854/canada-parahockey-medaille-argent",
       "link": "https://ici.radio-canada.ca/article/sports/2303854/canada-parahockey-medaille-argent",

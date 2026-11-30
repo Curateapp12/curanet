@@ -3,6 +3,94 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "86204b865080f970",
+      "guid": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal",
+      "link": "https://ici.radio-canada.ca/article/info/2303905/martinez-ferrada-braun-outrement-budget-montreal",
+      "title": "La mairesse d’Outremont quitte le parti de Soraya Martinez Ferrada",
+      "excerpt": "Il s'agit d'une deuxième démission au sein de l’administration Martinez Ferrada en moins de dix jours.",
+      "published": "2026-11-29T23:50:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/la-mairesse-de-montreal-soraya-martinez-ferrada-et-la-responsable-de-lhabitation-et-de-lurbanisme-au-comite-executif-caroline-braun-conjointement-avec-la-directrice-generale-de-la-societe-dhabitation.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "21f35f5ac4503fa7",
+      "guid": "https://ici.radio-canada.ca/article/info/2303902/demantelement-camp-itinerance-saskatoon",
+      "link": "https://ici.radio-canada.ca/article/info/2303902/demantelement-camp-itinerance-saskatoon",
+      "title": "Des incertitudes persistent autour du démantèlement d’un camp de sans-abri à Saskatoon",
+      "excerpt": "Un appel à ce sujet sera entendu le 16 décembre prochain.",
+      "published": "2026-11-29T23:19:46.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/camp-itinerance-saskatoon.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "269ac3823fa70623",
+      "guid": "https://ici.radio-canada.ca/article/info/2303897/industrie-forestiere-soutien-federal-accueil-favorable",
+      "link": "https://ici.radio-canada.ca/article/info/2303897/industrie-forestiere-soutien-federal-accueil-favorable",
+      "title": "L’industrie forestière de la Mauricie accueille favorablement le soutien du fédéral",
+      "excerpt": "Bien qu'il soit encore trop tôt pour connaître les détails de cette annonce, « toute aide est la bienvenue ».",
+      "published": "2026-11-29T22:46:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bois-billes-billots-industrie-forestiere-nb-nouveau-brunswick.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "81c59b66b2352fbe",
+      "guid": "https://ici.radio-canada.ca/article/info/2303887/strategie-industrie-forestiere-cote-nord",
+      "link": "https://ici.radio-canada.ca/article/info/2303887/strategie-industrie-forestiere-cote-nord",
+      "title": "Le plan d’Ottawa pour l’industrie forestière : des attentes et de l’espoir",
+      "excerpt": "Ce plan d’investissement pourrait permettre de transformer l'industrie sur la Côte-Nord, selon Guy Simard.",
+      "published": "2026-11-29T22:24:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/scierie-outardes-bois-oeuvre-cote-nord-resolu-4.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "c4f2ce6003cec2e9",
+      "guid": "https://ici.radio-canada.ca/article/info/2303873/foresterie-strategie-federale-maniwaki",
+      "link": "https://ici.radio-canada.ca/article/info/2303873/foresterie-strategie-federale-maniwaki",
+      "title": "Stratégie fédérale en foresterie : pas de « chicanes » Québec-Ottawa, réclame un élu",
+      "excerpt": "Le maire de Maniwaki demande du « concret » pour l'industrie forestière de la Vallée-de-la-Gatineau.",
+      "published": "2026-11-29T21:45:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/entreprise-domtar-maniwaki-usine.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "ef797910c98432ed",
+      "guid": "https://ici.radio-canada.ca/article/info/2303870/montreal-kraft-dinner-manifestation-taxes",
+      "link": "https://ici.radio-canada.ca/article/info/2303870/montreal-kraft-dinner-manifestation-taxes",
+      "title": "Des Montréalais se mobilisent contre la hausse des taxes municipales",
+      "excerpt": "« Je suis juste tannée de voir la misère dans laquelle les gens vivent tous les jours. »",
+      "published": "2026-11-29T21:44:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-hausse-taxe-montreal-kraft-dinner-martnez-ferrada-23250.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "7d386e6233206866",
+      "guid": "https://ici.radio-canada.ca/article/info/2303878/usine-pompe-relevage-travaux-montagne",
+      "link": "https://ici.radio-canada.ca/article/info/2303878/usine-pompe-relevage-travaux-montagne",
+      "title": "Traitement des eaux usées : des résidents du village alpin de L’Anse-Saint-Jean inquiets",
+      "excerpt": "Plusieurs redoutent le coût du raccordement de leur résidence à la nouvelle usine de traitement.",
+      "published": "2026-11-29T21:19:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anse-saint-jean-village-alpin-eaux-usees-81982.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
+      "id": "105b3f229c1c874d",
+      "guid": "https://ici.radio-canada.ca/article/info/2303864/isthme-chignecto-projet-travaux-2034",
+      "link": "https://ici.radio-canada.ca/article/info/2303864/isthme-chignecto-projet-travaux-2034",
+      "title": "Les travaux de l’isthme de Chignecto devraient être achevés d’ici 2034",
+      "excerpt": "Les travaux de rehaussement du système de digues devraient commencer en 2027.",
+      "published": "2026-11-29T19:20:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/isthme-chignecto-train-cn-transcanadienne-22706.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T00:10:10.355Z"
+    },
+    {
       "id": "82a938ea8dcb62f9",
       "guid": "https://ici.radio-canada.ca/article/info/2303842/autorisation-turbine-combustion-mazout-holyrood-tnl",
       "link": "https://ici.radio-canada.ca/article/info/2303842/autorisation-turbine-combustion-mazout-holyrood-tnl",
