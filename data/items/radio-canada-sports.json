@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "9bdb6df91f42b412",
+      "guid": "https://ici.radio-canada.ca/article/sports/2304075/hockey-feminin-victoire-marie-philip-poulin-capitaine-adjointes",
+      "link": "https://ici.radio-canada.ca/article/sports/2304075/hockey-feminin-victoire-marie-philip-poulin-capitaine-adjointes",
+      "title": "Malgré son absence, Marie-Philip Poulin reste capitaine de la Victoire",
+      "excerpt": "L’attaquante québécoise ne reviendra pas au jeu avant le printemps. Elle aura cinq adjointes.",
+      "published": "2026-11-30T20:34:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-79358.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "3358cadc540d4dff",
+      "guid": "https://ici.radio-canada.ca/article/sports/2304067/football-broncos-deces-entraineur-ligne-defensive-jamar-cain",
+      "link": "https://ici.radio-canada.ca/article/sports/2304067/football-broncos-deces-entraineur-ligne-defensive-jamar-cain",
+      "title": "Les Broncos en deuil de leur entraîneur de ligne défensive",
+      "excerpt": "Jamar Cain, en poste avec l’équipe depuis 2023, avait 46 ans.",
+      "published": "2026-11-30T20:21:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/broncos-denver.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "cde4a8dfb923ee30",
+      "guid": "https://ici.radio-canada.ca/article/info/2304045/blue-jays-toronto-nouveaux-joueurs-chisholm",
+      "link": "https://ici.radio-canada.ca/article/info/2304045/blue-jays-toronto-nouveaux-joueurs-chisholm",
+      "title": "Les Blue Jays présentent Morejon, Taira et Chisholm fils",
+      "excerpt": "Les Blue Jays de Toronto ont recruté ces trois joueurs autonomes très convoités ces derniers jours.",
+      "published": "2026-11-30T20:09:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jazz-chisholm-blue-jays-toronto.png",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "d0532a843c8ce232",
+      "guid": "https://ici.radio-canada.ca/article/sports/2304044/ivan-demidov-retour-canadien-utah",
+      "link": "https://ici.radio-canada.ca/article/sports/2304044/ivan-demidov-retour-canadien-utah",
+      "title": "Ivan Demidov effectuera son retour au jeu face au Mammoth",
+      "excerpt": "Le Russe disputera son premier match depuis le 3 octobre.",
+      "published": "2026-11-30T19:19:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/camp-de-perfectionnement-des-canadiens-de-montreal-plusieurs-jeunes-espoirs-des-canadiens-de-montreal-sur-la-photo-ivan-demidov-photo-prise-au-complexe-sportif-a-brossard-quebec-le-02-juillet-20-49179.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "1314b7049141ca0a",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303967/baseball-professionnel-hockey-lhjmq-saint-constant-2029-2030",
+      "link": "https://ici.radio-canada.ca/article/sports/2303967/baseball-professionnel-hockey-lhjmq-saint-constant-2029-2030",
+      "title": "Baseball professionnel et hockey de la LHJMQ à Saint-Constant dès 2029",
+      "excerpt": "Les équipes appartiendront à une entité dirigée par les hommes d'affaires Pierre Gendron et Mark Weightman.",
+      "published": "2026-11-30T16:26:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/hockey-lhjmq-baseball-saint-constant.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "4cac734798266375",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10823211/nouvelle-saison-et-nouveau-format-competition-pour-dylan-deschamps",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10823211/nouvelle-saison-et-nouveau-format-competition-pour-dylan-deschamps",
+      "title": "Nouvelle saison et nouveau format de compétition pour Dylan Deschamps",
+      "excerpt": "Après ses premiers Jeux olympiques, le skieur acrobatique Dylan Deschamps amorce une saison où il devra s’adapter à un nouveau format de compétition.",
+      "published": "2026-11-30T16:16:08.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/dylan-deschamps-rdvp-entrevue-innsbruck.png",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "ecc7927c3e7e5cf7",
+      "guid": "https://ici.radio-canada.ca/article/info/2302952/equipe-takaoka-championnat-monde-curling",
+      "link": "https://ici.radio-canada.ca/article/info/2302952/equipe-takaoka-championnat-monde-curling",
+      "title": "Des cours 101 de curling à un Championnat du monde : le parcours d’Équipe Takaoka",
+      "excerpt": "La formation du Club des collines sera d'une compétition internationale pour les joueurs moins expérimentés.",
+      "published": "2026-11-30T11:41:03.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/curling-equipe-takaoka-club-curling-collines-chelsea-keith-dort-marc-andre-rouleau-stephen-goudie.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
       "id": "7dfd2594aca7e37c",
       "guid": "https://ici.radio-canada.ca/article/sports/2303918/canucks-vancouver-prolongation-bruins-boston",
       "link": "https://ici.radio-canada.ca/article/sports/2303918/canucks-vancouver-prolongation-bruins-boston",
@@ -155,6 +232,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patinoire-bleu-blanc-bouge-patro.jpeg",
       "type": "article",
       "addedAt": "2026-11-29T17:47:56.918Z"
+    },
+    {
+      "id": "afcfe2f7198cc8fd",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303838/johannes-klaebo-inscrit-la-114e-victoire-de-sa-carriere",
+      "link": "https://ici.radio-canada.ca/article/sports/2303838/johannes-klaebo-inscrit-la-114e-victoire-de-sa-carriere",
+      "title": "Johannes Klaebo inscrit la 114e victoire de sa carrière",
+      "excerpt": "Il a dominé le départ groupé.",
+      "published": "2026-11-29T14:16:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/klaebo-ski-de-fond.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
     },
     {
       "id": "7120bdc57e0e6631",

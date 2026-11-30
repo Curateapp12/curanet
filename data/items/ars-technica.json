@@ -3,6 +3,116 @@
   "sourceId": "ars-technica",
   "items": [
     {
+      "id": "9ace7d9340fbd114",
+      "guid": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "title": "Apple launches its first (RED) products in three years",
+      "excerpt": "(RED) Apple products return for World AIDS day.",
+      "published": "2026-11-30T21:27:12.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "1b819ce6dafb5de9",
+      "guid": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "published": "2026-11-30T20:13:36.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "aff35535e94fac52",
+      "guid": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+      "excerpt": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+      "published": "2026-11-30T19:38:05.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "f0162bc97d3a6e5e",
+      "guid": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "excerpt": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+      "published": "2026-11-30T18:28:09.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "359894fb0d0bffff",
+      "guid": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "excerpt": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+      "published": "2026-11-30T18:18:28.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "718b58368683398d",
+      "guid": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "excerpt": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+      "published": "2026-11-30T17:39:34.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "f0510b51d3edb8ef",
+      "guid": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "published": "2026-11-30T17:22:08.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "87184f4e49a13d93",
+      "guid": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+      "excerpt": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+      "published": "2026-11-30T16:31:39.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "eaa5641d53afb2e6",
+      "guid": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "excerpt": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "published": "2026-11-30T14:40:03.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
+      "id": "bc40f6f0e3b04dad",
+      "guid": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "excerpt": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "published": "2026-11-30T12:00:18.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T21:28:19.837Z"
+    },
+    {
       "id": "fdd9c437c15c6863",
       "guid": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
       "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
