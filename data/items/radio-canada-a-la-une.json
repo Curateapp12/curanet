@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "cab12bd9be69d369",
+      "guid": "https://ici.radio-canada.ca/article/info/2303916/duterte-philippe-proces-cpi",
+      "link": "https://ici.radio-canada.ca/article/info/2303916/duterte-philippe-proces-cpi",
+      "title": "Le procès de l’ex-président philippin Duterte s’ouvre devant la CPI",
+      "excerpt": "Il est accusé de crimes contre l'humanité pour des meurtres commis lors de sa campagne contre la drogue.",
+      "published": "2026-11-30T05:00:19.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rodrigo-duterte-cpi-cour-penale-internationale.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T08:15:37.654Z"
+    },
+    {
+      "id": "b63b61ba51f23b21",
+      "guid": "https://ici.radio-canada.ca/article/info/2303879/medicament-ozempic-sans-medecin",
+      "link": "https://ici.radio-canada.ca/article/info/2303879/medicament-ozempic-sans-medecin",
+      "title": "Obtenir des médicaments GLP-1, comme l’Ozempic et le Wegovy, sans voir de médecin",
+      "excerpt": "On a réussi à se procurer un médicament d’ordonnance en quelques jours par la poste.",
+      "published": "2026-11-30T00:17:02.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/mounjaro-ozempic-obesity-diabet-votre-retour-ohdio.jpg",
+      "type": "article",
+      "addedAt": "2026-11-30T08:15:37.654Z"
+    },
+    {
+      "id": "51ee0dc2a8b1a33c",
+      "guid": "https://ici.radio-canada.ca/article/info/2303907/hydro-quebec-cybersecurite-intelligence-artificielle",
+      "link": "https://ici.radio-canada.ca/article/info/2303907/hydro-quebec-cybersecurite-intelligence-artificielle",
+      "title": "Hydro-Québec utilise l’IA pour renforcer ses capacités de cybersécurité",
+      "excerpt": "Combattre le feu par le feu fait partie de la stratégie d'Hydro-Québec pour répondre aux nouvelles menaces.",
+      "published": "2026-11-30T00:14:29.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/hydro-quebec-cybersecurite-intelligence-artificielle.jpeg",
+      "type": "article",
+      "addedAt": "2026-11-30T08:15:37.654Z"
+    },
+    {
       "id": "7826597e15b8697d",
       "guid": "https://ici.radio-canada.ca/article/sports/2303906/chronique-martin-leclerc-lock-out-mlb",
       "link": "https://ici.radio-canada.ca/article/sports/2303906/chronique-martin-leclerc-lock-out-mlb",
