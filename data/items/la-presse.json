@@ -3,6 +3,83 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "0a9655458d15a7e0",
+      "guid": "4aa4be2b52633fe18f96ff1938db871d",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-01/lutte-mondiale-contre-le-vih-sida/les-coupes-americaines-ont-eu-l-effet-d-une-bombe-atomique.php",
+      "title": "Lutte mondiale contre le VIH/sida | Les coupes américaines ont eu l’effet d’une « bombe atomique »",
+      "excerpt": "Les coupes dans l’aide internationale américaine risquent de faire remonter le nombre de nouvelles infections au VIH dans le monde en 2027, alerte un nouveau rapport de l’ONU.",
+      "published": "2026-12-01T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/91303b70bf823627ba06ca9b60c7ddfd.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "755e9d49493024aa",
+      "guid": "33e66a270731376799b555886e6802b9",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-01/pitie-pour-les-elus.php",
+      "title": "Pitié pour les élus",
+      "excerpt": "Un peu de pitié pour les élus, cette fois.",
+      "published": "2026-12-01T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/14ee1466a0f039abaa3160308e9d1a65.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "b5aa97f64a2f0d00",
+      "guid": "0148fe52044c3641a48a159894fe8cfb",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-01/espionnage-presume-a-l-otan/securite-publique-canada-a-mis-deux-mois-a-resserrer-ses-verifications.php",
+      "title": "Espionnage présumé à l’OTAN | Sécurité publique Canada a mis deux mois à resserrer ses vérifications",
+      "excerpt": "Il aura fallu attendre plus de deux mois après les révélations d’espionnage impliquant une Canadienne à un quartier général de l’OTAN pour que le ministère de la Sécurité publique du Canada élargisse ses examens de sécurité pour les cotes de sécurité « secret ».",
+      "published": "2026-12-01T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/b968a10c47793a24b23de3aac47f79bf.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "f806a84d62fb0ebd",
+      "guid": "d34bd5cc03a53e2c92e3b2ce8e614dd8",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-01/montreal/lendemain-de-veille-budgetaire.php",
+      "title": "Montréal | Lendemain de veille budgétaire",
+      "excerpt": "Il restait plusieurs questions sans réponse, lundi soir, après la conférence de presse exceptionnelle tenue par Soraya Martinez Ferrada dans le grand hall de l’hôtel de ville.",
+      "published": "2026-12-01T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/692940d36a563484ba9f586c9da66ec0.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "9007fc02c54fc127",
+      "guid": "d305acf4601f34ba995d443147d64c01",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-11-30/hopital-royal-victoria/une-quarantaine-de-medecins-denoncent-des-conditions-dangereuses-aux-urgences.php",
+      "title": "Hôpital Royal Victoria | Une quarantaine de médecins dénoncent des « conditions dangereuses » aux urgences",
+      "excerpt": "Les urgences de l’Hôpital Royal Victoria, à Montréal, sont aux prises avec des « conditions de plus en plus dangereuses ». C’est ce que déplorent un total de 41 médecins, dans une lettre ouverte partagée lundi soir.",
+      "published": "2026-12-01T04:06:06.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/c81e52d7a91433258be543e53f7f7c7b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "0e1fac74e995f0b2",
+      "guid": "731360b1b23a39e189dab2dbed159713",
+      "link": "https://www.lapresse.ca/actualites/2026-11-30/menee-avec-l-aide-de-l-ia/ottawa-dit-avoir-ete-victime-d-une-cyberattaque.php",
+      "title": "Menée avec l’aide de l’IA | Ottawa dit avoir été victime d’une cyberattaque",
+      "excerpt": "Le gouvernement fédéral a annoncé lundi avoir détecté des « attaques » au sein de ses réseaux menées par des « entités malveillantes » utilisant l’intelligence artificielle (IA) et qui ont notamment affecté un site fédéral de gestion des licences d’exportations militaires.",
+      "published": "2026-12-01T03:50:15.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/785d8d3943433f66b8ebfdf1135260ae.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "c75954c3c6e539b2",
+      "guid": "903820dedfbd32448a34533a1c753f9d",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-11-30/decision-de-la-cour-d-appel/ou-en-sommes-nous-avec-le-serment-au-roi.php",
+      "title": "Décision de la Cour d’appel | Où en sommes-nous avec le serment au roi ?",
+      "excerpt": "On a rarement autant parlé du serment au roi que dans les dernières semaines. Lundi, la Cour d’appel du Québec a suspendu la décision de la Cour supérieure, ce qui rend à nouveau ce serment facultatif pour les élus de l’Assemblée nationale. Vous avez du mal à vous y retrouver ? Voici un portrait…",
+      "published": "2026-12-01T00:30:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/55222a829ae835b5bc8b14ca987bf9ab.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
       "id": "9c93b329067d674b",
       "guid": "7a9227b543d03ac0b180a20883d2c66d",
       "link": "https://www.lapresse.ca/actualites/environnement/2026-11-30/ottawa-met-fin-a-la-reevaluation-cyclique-obligatoire-des-pesticides.php",

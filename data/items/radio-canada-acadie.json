@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "b8f39a777241fab9",
+      "guid": "https://ici.radio-canada.ca/article/info/2303751/lecture-litteratie-rally-reader-nb",
+      "link": "https://ici.radio-canada.ca/article/info/2303751/lecture-litteratie-rally-reader-nb",
+      "title": "Peu de livres en français sur une appli offerte aux élèves du N.-B.",
+      "excerpt": "La province devrait augmenter l'accès aux livres en français pour les élèves, dit une spécialiste.",
+      "published": "2026-12-01T10:14:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/melissa-chiasson-carrefour-beausoleil.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "8de573cd580911a5",
+      "guid": "https://ici.radio-canada.ca/article/info/2304095/bilinguisme-economie-exportation-nb-francophonie",
+      "link": "https://ici.radio-canada.ca/article/info/2304095/bilinguisme-economie-exportation-nb-francophonie",
+      "title": "Le bilinguisme, un important levier économique, selon un rapport",
+      "excerpt": "Le rapport recommande aussi la formation d'un groupe de travail qui réunit les entreprises et le gouvernement.",
+      "published": "2026-11-30T23:16:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pierre-marcel-desjardins-robert-gauvin-shirley-maclean-susan-holt-david-campbell.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "95d02e7935b82bba",
+      "guid": "https://ici.radio-canada.ca/article/info/2304053/amedee-savoie-deces-neguac",
+      "link": "https://ici.radio-canada.ca/article/info/2304053/amedee-savoie-deces-neguac",
+      "title": "Décès du producteur d’huîtres Amédée Savoie : Neguac perd un ambassadeur",
+      "excerpt": "Le décès du producteur d'huîtres Amédée Savoie, vendredi dernier, laisse un grand vide à Neguac.",
+      "published": "2026-11-30T21:49:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/huitre-beausoleil-neguac-nouveau-brunswick.jpg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "b59769cc5953efa7",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2543358/universite-moncton-plats-autochtones-chaque-semaine-a-cafeteria",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2543358/universite-moncton-plats-autochtones-chaque-semaine-a-cafeteria",
+      "title": "La cuisine autochtone comme moyen de transmettre un héritage culturel",
+      "excerpt": "Le service alimentaire Le 63, situé au centre étudiant de l’Université de Moncton, intègre désormais un plat autochtone hebdomadaire à son menu.",
+      "published": "2026-11-30T21:08:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/hdp-saumon-sumac-riz-sauvage-cuisine-autochtone-amy-pelletier-moncton-gi.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
       "id": "d42c7d0b839c2ee1",
       "guid": "https://ici.radio-canada.ca/article/info/2304009/ecole-anglophone-dieppe-position-helene-boudreau",
       "link": "https://ici.radio-canada.ca/article/info/2304009/ecole-anglophone-dieppe-position-helene-boudreau",
@@ -122,6 +166,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arbre-espoir-2026.jpg",
       "type": "article",
       "addedAt": "2026-11-28T18:55:18.192Z"
+    },
+    {
+      "id": "ca1aea730476c07f",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-jasette/segments/rattrapage/2539007/grande-jasette-carole-chouinard",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-jasette/segments/rattrapage/2539007/grande-jasette-carole-chouinard",
+      "title": "Carole Chouinard : 35 ans dans la culture acadienne",
+      "excerpt": "Originaire de Campbellton et établie à Memramcook depuis 11 ans, Carole Chouinard retrace son parcours, de son enfance et de son séjour en Alberta jusqu'à son poste actuel de directrice générale du Monument-Lefebvre. Elle aborde ses expériences en diffusion culturelle, en gérance d'artistes et sa…",
+      "published": "2026-11-28T16:06:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carole-chouinard-culture-acadienne-monument-lefebvre.png",
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
     },
     {
       "id": "615998d529ca0789",

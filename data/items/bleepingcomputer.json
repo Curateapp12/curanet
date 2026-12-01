@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "29001f8b8f4941da",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "published": "2026-12-01T10:47:28.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "f39a9aa894ea78db",
+      "guid": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "excerpt": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "published": "2026-12-01T07:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
+      "id": "cdfa4e86dec1461e",
+      "guid": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "excerpt": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "published": "2026-11-30T23:16:29.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-01T10:53:06.236Z"
+    },
+    {
       "id": "54d68ac6d42f0f4a",
       "guid": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
