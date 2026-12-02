@@ -3,6 +3,83 @@
   "sourceId": "global-news-world",
   "items": [
     {
+      "id": "dde1d72969db79b6",
+      "guid": "https://globalnews.ca/?p=12174487",
+      "link": "https://globalnews.ca/news/12174487/warren-buffett-death/",
+      "title": "Warren Buffett, legendary investor, dead at 96",
+      "excerpt": "Berkshire Hathaway announced Buffett's death in a statement on its website, saying he passed away peacefully and was remembered as a \"steady presence.\"",
+      "published": "2026-12-01T23:39:07.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/09/Warren-Buffett.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "468f5cecefc510ef",
+      "guid": "https://globalnews.ca/?p=12174404",
+      "link": "https://globalnews.ca/news/12174404/canada-visa-free-travel-china-extended/",
+      "title": "China extends Canadians’ visa-free travel until late 2028",
+      "excerpt": "In February, after Prime Minister Mark Carney's visit to Beijing, China gave Canadians visa-free access until the end of this year.",
+      "published": "2026-12-01T22:30:21.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/4847ae3eeab9ec865e3921522708e46d639e484aa92486df7901149d05b3c6d7.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "31c307909903f186",
+      "guid": "https://globalnews.ca/?p=12173851",
+      "link": "https://globalnews.ca/news/12173851/u-of-c-student-palestine/",
+      "title": "U of C student stuck in Gaza at risk of losing research grant, placement in Canada",
+      "excerpt": "The federal grant the engineering student received — the Canada Impact+ Research Training Award — aims to attract top researchers to Canada for doctoral and postdoctoral studies.",
+      "published": "2026-12-01T18:56:19.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/GettyImages-1230687401.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "ba66f9d5bde1040a",
+      "guid": "https://globalnews.ca/?p=12173804",
+      "link": "https://globalnews.ca/news/12173804/russia-world-juniors-leger-poll/",
+      "title": "Canadians overwhelmingly support Russia’s exclusion from World Juniors, poll suggests",
+      "excerpt": "Prime Minister Mark Carney has said Russian and Belarusian athletes will not be allowed to represent their countries in Canada as long as the war in Ukraine continues.",
+      "published": "2026-12-01T18:05:57.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/5a64fd4a85bfd43dd72c997266a1cdafec8046d9743582bf90492d9a4d1daf78.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "a847c5e533b09d0a",
+      "guid": "https://globalnews.ca/?p=12173799",
+      "link": "https://globalnews.ca/news/12173799/eisenkot-israel-government-possible/",
+      "title": "Israel on cusp of new government as Eisenkot signals coalition progress",
+      "excerpt": "Eisenkot spoke with Trump by phone Monday night, according to Eisenkot’s party, which said the call was at the U.S. president’s initiative.",
+      "published": "2026-12-01T17:56:54.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/eisenkot-israel.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "1a5c608bfdb7ca36",
+      "guid": "https://globalnews.ca/?p=12173298",
+      "link": "https://globalnews.ca/news/12173298/oxford-dictionary-word-slopaganda-propaganda/",
+      "title": "‘Slopaganda’ named as Oxford’s word of the year as AI content surges",
+      "excerpt": "The term is defined by Oxford as low-quality propaganda produced using generative AI and widely distributed online, especially through social media.",
+      "published": "2026-12-01T16:29:03.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/980d0f7d0924129836fb1e09eccbca6b87156387fd9b054bac299f33d55e368e.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "c5e6ecf43c69bbb0",
+      "guid": "https://globalnews.ca/?p=12173224",
+      "link": "https://globalnews.ca/news/12173224/jensen-huang-congress/",
+      "title": "Nvidia’s Huang says he didn’t believe woman he had affair with was spy",
+      "excerpt": "The visit will be Nvidia CEO Jensen Huang's first to the U.S. Congress after a tumultuous month for the chipmaking giant's co-founder.",
+      "published": "2026-12-01T13:38:20.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Jensen-Huang-Congress.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
       "id": "bc98af80f377f2a0",
       "guid": "https://globalnews.ca/?p=12171821",
       "link": "https://globalnews.ca/news/12171821/margaret-thatcher-auction-jewelry-berlin-wall-uk/",

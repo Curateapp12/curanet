@@ -3,6 +3,127 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "5876b16a3c95e13c",
+      "guid": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "title": "Google upgrades Android security and scam protection features",
+      "excerpt": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "published": "2026-12-02T08:54:02.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "b685aab28bc33f94",
+      "guid": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "excerpt": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "published": "2026-12-01T21:59:05.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "55646f42a8eb4530",
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "excerpt": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "published": "2026-12-01T20:35:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "4939d779215ebe12",
+      "guid": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "excerpt": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "published": "2026-12-01T19:59:41.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "5e84e990510ace5b",
+      "guid": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "excerpt": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "published": "2026-12-01T18:07:57.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "45b0dd984ab14c1c",
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "excerpt": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "published": "2026-12-01T17:50:15.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "e7cc222a91a1def9",
+      "guid": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "excerpt": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "published": "2026-12-01T16:10:33.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "ffb1310ae17ec04d",
+      "guid": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "excerpt": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      "published": "2026-12-01T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "61209818faef07ea",
+      "guid": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "excerpt": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "published": "2026-12-01T14:18:36.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "574375ba0b11aae2",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "published": "2026-12-01T13:08:08.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
+      "id": "bb161343e76599c7",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "excerpt": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "published": "2026-12-01T11:56:28.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-02T08:59:14.943Z"
+    },
+    {
       "id": "29001f8b8f4941da",
       "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
