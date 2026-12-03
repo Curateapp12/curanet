@@ -3,6 +3,116 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "02f7fb7446fd5b5f",
+      "guid": "a126a0f4bafc308fb09799c4d4e20664",
+      "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-03/transports-en-direct/rien-a-signaler.php",
+      "title": "Transports en direct | Rien à signaler",
+      "excerpt": "Quelque chose à signaler sur les routes ou sur les rails ? La Presse examine le réseau en cette heure de pointe matinale et précise la couleur des feux de circulation.",
+      "published": "2026-12-03T11:05:13.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/65a5fd9743f93a0fa68125e36181b657.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "e3f1309b94211fb5",
+      "guid": "3fd8116ad82f3009a0e32d92a3f90646",
+      "link": "https://www.lapresse.ca/actualites/2026-12-03/ce-qu-on-suit-ce-jeudi/salaire-des-elus-protecteur-du-citoyen-canadien.php",
+      "title": "Ce qu’on suit ce jeudi | Salaire des élus, protecteur du citoyen, Canadien",
+      "excerpt": "Voici les évènements au programme aujourd’hui.",
+      "published": "2026-12-03T11:04:51.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/438aee924193343f8f65dd8954ea0c88.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "37c1353b3119b875",
+      "guid": "147f08804d2434d7a278b46cda373d2f",
+      "link": "https://www.lapresse.ca/actualites/2026-12-03/la-revue-de-presse-de-paul-arcand/negligence-a-l-hopital-epicerie-hausse-moderee-des-prix-une-fille-trans-pourra-bloquer-sa-puberte.php",
+      "title": "La revue de presse de Paul Arcand | Négligence à l’hôpital, épicerie : hausse modérée des prix, une fille trans pourra bloquer sa puberté",
+      "excerpt": "À l’occasion de sa revue de presse, jeudi, Paul Arcand commente un autre cas de négligence survenu récemment à l’hôpital Charles-Le Moyne de Longueuil.",
+      "published": "2026-12-03T10:56:05.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/af5002d52e043fe692ad53450eec76e4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "0bf178493dd92000",
+      "guid": "22bd93e3c377335bb4b0fa43a4b39d8b",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-03/ex-enfant-de-la-dpj/le-filet-social.php",
+      "title": "Ex-enfant de la DPJ | Le filet social",
+      "excerpt": "J’ai cogné à la porte de l’appartement 107, au milieu d’un dédale de couloirs à la moquette vieillotte.",
+      "published": "2026-12-03T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/aefed4b2318e333a80e109da33cd7e1f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "183469e0ee55324f",
+      "guid": "8f296c883b543cca91c709d8f02a851b",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-03/discours-d-ouverture-du-premier-ministre/deux-mains-tendues.php",
+      "title": "Discours d’ouverture du premier ministre | Deux mains tendues",
+      "excerpt": "Il y a un passage du discours de Paul St-Pierre Plamondon que tous les élus devraient méditer.",
+      "published": "2026-12-03T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/14ee1466a0f039abaa3160308e9d1a65.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "587838ebba6ad592",
+      "guid": "dfcf93b5be913e4295939faf3f2e09f6",
+      "link": "https://www.lapresse.ca/actualites/2026-12-03/balado-en-immersion/les-anges-gardiens-de-la-rue.php",
+      "title": "Balado En immersion | Les anges gardiens de la rue",
+      "excerpt": "Le balado En immersion vous entraîne au cœur des problèmes de notre époque, dans quatre lieux inaccessibles au grand public qui se trouvent au confluent d’une actualité brûlante. Aujourd’hui : la Mission Old Brewery.",
+      "published": "2026-12-03T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/c198584ec01b397dab3c049ef2da27b1.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "deffa1bca08f0be4",
+      "guid": "ffd57e1f3fea354d83261580234f2b0e",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-03/guichets-de-cryptomonnaie/des-fraudes-par-milliers.php",
+      "title": "Guichets de cryptomonnaie | Des fraudes par milliers",
+      "excerpt": "Les guichets de cryptomonnaie jouent un rôle clé pour faciliter des fraudes et transférer hors du pays l’argent des victimes, selon une vaste fuite d’information issue d’un centre d’appels d’escrocs dans le Caucase. Les données révèlent aussi que les cybercriminels ont leurs machines préférées au…",
+      "published": "2026-12-03T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/76934ab4c7933b1eb51d19f96ba0b93f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "2cce09a9266e0a4f",
+      "guid": "9bd95bcabecf3f7b98308a5f6a453057",
+      "link": "https://www.lapresse.ca/actualites/2026-12-02/en-immersion-episode-7/mission-old-brewery-le-desespoir-droit-dans-les-yeux.php",
+      "title": "En immersion, épisode 7 | Mission Old Brewery : le désespoir, droit dans les yeux",
+      "excerpt": "Travailler à la Mission Old Brewery, c’est regarder le désespoir droit dans les yeux, au quotidien. Mais c’est aussi remporter de beaux succès, en permettant à des gens de sortir de la rue. Comme Windshell Vilma, qui nous raconte son bouleversant parcours.",
+      "published": "2026-12-03T04:31:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/64448e7d9a983d94964eff24fa7c2cab.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "3471857834505978",
+      "guid": "18b45c652fcd3fffa9b7283cbc17cc0b",
+      "link": "https://www.lapresse.ca/actualites/2026-12-02/en-immersion-episode-6/mission-old-brewery-les-anges-gardiens-de-la-rue.php",
+      "title": "En immersion, épisode 6 | Mission Old Brewery : les anges gardiens de la rue",
+      "excerpt": "La mission Old Brewery est un organisme qui se retrouve à l’épicentre de la crise de l’itinérance à Montréal, et la halte-chaleur en est la porte d’entrée. Chaque soir, deux intervenants qui y travaillent gèrent avec un calme impressionnant un chaos constant, des surdoses, des gens en détresse.",
+      "published": "2026-12-03T04:30:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/64448e7d9a983d94964eff24fa7c2cab.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
+      "id": "72bbb0089c86942b",
+      "guid": "7696c2999469316a9d28d6265eba43bc",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-02/climat-de-travail-toxique/la-cmq-reproche-au-maire-de-joliette-des-propos-denigrants-a-caractere-sexuel.php",
+      "title": "« Climat de travail toxique » | La CMQ reproche au maire de Joliette des propos dénigrants à caractère sexuel",
+      "excerpt": "Le maire de Joliette et préfet de la MRC du même nom, Pierre-Luc Bellerose, est dans la ligne de mire des autorités municipales. La Commission municipale du Québec (CMQ) demande à ce qu’il soit déclaré inhabile à pratiquer ses fonctions à cause de propos et de gestes allégués dénigrants, dont…",
+      "published": "2026-12-03T00:23:05.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/64425490/656af254085935d491f3b4e18132c3fa.jpg",
+      "type": "article",
+      "addedAt": "2026-12-03T11:32:20.080Z"
+    },
+    {
       "id": "750d2f1973368197",
       "guid": "d937ba581b143212ac812d9d9a240b47",
       "link": "https://www.lapresse.ca/actualites/insolite/2026-12-01/las-vegas/un-ontarien-condamne-pour-vol-d-un-flamant-rose.php",
