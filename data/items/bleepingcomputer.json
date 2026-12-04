@@ -3,6 +3,72 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "23bfdd1f01f90530",
+      "guid": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "published": "2026-12-04T15:00:10.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "1d8e19e4666eaa51",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "published": "2026-12-04T14:15:23.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "a2bf04cb1348a148",
+      "guid": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "published": "2026-12-04T13:05:24.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "05b2285dfdce93b4",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "published": "2026-12-04T10:50:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "f1026d54089f90ed",
+      "guid": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "excerpt": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "published": "2026-12-04T09:44:22.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "e4c28b463b9e6f42",
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "published": "2026-12-04T08:38:40.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
       "id": "924e41f241bd22b9",
       "guid": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
