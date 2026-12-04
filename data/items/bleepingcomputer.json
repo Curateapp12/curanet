@@ -3,6 +3,116 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "924e41f241bd22b9",
+      "guid": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "excerpt": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "published": "2026-12-04T07:37:14.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "c7c62d4ce62d0947",
+      "guid": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "published": "2026-12-04T01:08:48.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "8d874a183ff43976",
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "excerpt": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+      "published": "2026-12-03T22:14:03.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "7545287f0d708230",
+      "guid": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+      "published": "2026-12-03T21:39:06.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "9f890f5790486a08",
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "excerpt": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+      "published": "2026-12-03T21:04:26.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "13f39e10910aca65",
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "excerpt": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+      "published": "2026-12-03T19:21:39.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "47ce23f970db817c",
+      "guid": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "excerpt": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+      "published": "2026-12-03T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "aee3105fdb0ad521",
+      "guid": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "excerpt": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "published": "2026-12-03T14:14:17.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "63552b4885e779a1",
+      "guid": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "excerpt": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+      "published": "2026-12-03T13:30:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "0042b773395af905",
+      "guid": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "excerpt": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "published": "2026-12-03T11:33:14.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
       "id": "52f54d8d9db38679",
       "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
