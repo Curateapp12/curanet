@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "cc4bed883a1cfc83",
+      "guid": "https://ici.radio-canada.ca/article/info/2305032/coalition-activistes-moncton-cout-de-la-vie",
+      "link": "https://ici.radio-canada.ca/article/info/2305032/coalition-activistes-moncton-cout-de-la-vie",
+      "title": "Coût de la vie : un bilan nuancé des efforts du gouvernement de Susan Holt",
+      "excerpt": "La situation des gens à faibles revenus ne s'améliore pas, selon la Coalition des activistes du Grand Moncton.",
+      "published": "2026-12-04T20:30:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/coalition-activistes-grand-moncton-manifestation.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "b9a6b5a5ffea6bd2",
+      "guid": "https://ici.radio-canada.ca/article/info/2305076/agression-sexuelle-camp-ete-jennifer-abbott-johnston-point",
+      "link": "https://ici.radio-canada.ca/article/info/2305076/agression-sexuelle-camp-ete-jennifer-abbott-johnston-point",
+      "title": "Agression dans un camp d’été près de Shemogue : l’accusée plaide non coupable",
+      "excerpt": "Les faits allégués se seraient produits au Camp Ta-Wa-Si, près de Shemogue dans le sud-est du N.-B.",
+      "published": "2026-12-04T20:25:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/camp-ta-wa-si-johnston-point-agression-sexuelle.png",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "4d839a6ce14a30dd",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2547520/heure-pointe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2547520/heure-pointe",
+      "title": "Edmundston crée un organisme communautaire indépendant pour lutter contre l’itinérance",
+      "excerpt": "La Ville d'Edmundston met en place Chez soi pour tous et toutes, Edmundston incorporé, un organisme communautaire indépendant voué à la prévention de l'itinérance, au logement avec soutien et à l'accompagnement des personnes en situation de précarité.",
+      "published": "2026-12-04T20:07:08.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/edmundston-centre-rechauffement-sans-abri-itinerance.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
       "id": "3b280e9a06060044",
       "guid": "https://ici.radio-canada.ca/article/info/2305051/blackpoint-port-belledune-poursuite-munitions",
       "link": "https://ici.radio-canada.ca/article/info/2305051/blackpoint-port-belledune-poursuite-munitions",
@@ -12,6 +45,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/belledune-port-industrie-nb-nouveau-brunswick-entree-charbon.jpeg",
       "type": "article",
       "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "debbf4179449bab0",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2547628/urgences-protection-territoire-et-tourisme-hivernal-panel-sens-large",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2547628/urgences-protection-territoire-et-tourisme-hivernal-panel-sens-large",
+      "title": "Le panel | Pourquoi le temps d’attente ne diminue pas dans les urgences?",
+      "excerpt": "Les analystes du panel de Sens large, Louis Léger et Kevin Arseneau, reviennent sur les grands dossiers de l'actualité de la semaine. Le temps d'attente stagne dans les urgences des hôpitaux du Nouveau-Brunswick, pourquoi? À Tracadie, le dossier de l'ancien champ de tir refait surface. Et, quel…",
+      "published": "2026-12-04T16:33:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/infirmiere-urgence-course-hopital-generique-20022.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
     },
     {
       "id": "e180af70b8c0e8fc",
@@ -815,6 +859,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/femme-violence-conjugale-partenaires-intimes-journee.jpg",
       "type": "article",
       "addedAt": "2026-11-26T05:00:13.205Z"
+    },
+    {
+      "id": "68f45ab7a5e569d8",
+      "guid": "https://ici.radio-canada.ca/en-bref/90-18002/pont-miramichi-travaux-detour-reouverture",
+      "link": "https://ici.radio-canada.ca/en-bref/90-18002/pont-miramichi-travaux-detour-reouverture",
+      "title": "Le pont du Centenaire à Miramichi rouvre… provisoirement",
+      "excerpt": "Le pont du Centenaire, à Miramichi, rouvre provisoirement à la circulation le 1er décembre, après huit mois de travaux. Les entreprises accusent le coup.",
+      "published": "2026-11-25T18:20:44.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-centennial-miramichi-hiver.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
     },
     {
       "id": "8629ef828a02f7f7",

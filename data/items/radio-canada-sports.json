@@ -3,6 +3,105 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "e23a215b8fff805c",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305199/ski-alpin-suisse-marco-odermatt-remporte-premiere-descente-saison",
+      "link": "https://ici.radio-canada.ca/article/sports/2305199/ski-alpin-suisse-marco-odermatt-remporte-premiere-descente-saison",
+      "title": "Le Suisse Marco Odermatt remporte la première descente de la saison",
+      "excerpt": "Le skieur alpin suisse Marco Odermatt a entamé la saison de Coupe du monde de descente par une victoire, vendredi, lui qui est en quête d'un quatrième titre consécutif.",
+      "published": "2026-12-04T23:51:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marco-odermatt-beaver-creek.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "1506730935be5111",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305195/canadien-montreal-dylan-larkin-panne-attaque",
+      "link": "https://ici.radio-canada.ca/article/sports/2305195/canadien-montreal-dylan-larkin-panne-attaque",
+      "title": "Le Canadien et Dylan Larkin en terrain inconnu",
+      "excerpt": "Le CH n'a inscrit que quatre buts en cinq matchs depuis son arrivée.",
+      "published": "2026-12-04T23:35:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tellement-hockey-557-larkin-vv.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "73abc6586a32fa8a",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10827882/cameron-alexander-7e-descente-beaver-creek",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10827882/cameron-alexander-7e-descente-beaver-creek",
+      "title": "Cameron Alexander 7e de la descente de Beaver Creek",
+      "excerpt": "Après être revenu de blessure la saison dernière, Cameron Alexander est désormais au sommet de sa forme et le montre avec une 7e place à la descente de Beaver Creek!",
+      "published": "2026-12-04T22:56:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ski-alpin-descente-cameron-alexander-septieme.png",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "7e0eb99ed328cea6",
+      "guid": "https://ici.radio-canada.ca/videos/1-10827796/un-100-metres-sur-glace-bientot-a-quebec",
+      "link": "https://ici.radio-canada.ca/videos/1-10827796/un-100-metres-sur-glace-bientot-a-quebec",
+      "title": "Un 100 mètres sur glace bientôt à Québec?",
+      "excerpt": "Alors que l’épreuve du 100 mètres figure parmi les épreuves les plus courantes en athlétisme, le patinage de vitesse longue piste songe à l’inclure également dans sa liste.",
+      "published": "2026-12-04T21:46:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/patinage-vitesse-100-metres.png",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "9c085b708229275b",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305170/soccer-concacaf-canada-jamaique-finale",
+      "link": "https://ici.radio-canada.ca/article/sports/2305170/soccer-concacaf-canada-jamaique-finale",
+      "title": "Une pointe de Casey Stoney à l’organisation du Championnat de la CONCACAF",
+      "excerpt": "La sélectionneuse du Canada déplore des manquements logistiques à la veille de la finale contre la Jamaïque.",
+      "published": "2026-12-04T21:27:51.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/soccer-championnat-concacaf-canada-casey-stoney-mansfield-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "a962e354136a4752",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305048/hockey-feminin-victoire-marie-philip-poulin-ratera-saison-blessure",
+      "link": "https://ici.radio-canada.ca/article/sports/2305048/hockey-feminin-victoire-marie-philip-poulin-ratera-saison-blessure",
+      "title": "Marie-Philip Poulin ne reviendra pas au jeu cette saison",
+      "excerpt": "La capitaine de la Victoire de Montréal se remet d'une déchirure du ligament croisé antérieur et du ménisque.",
+      "published": "2026-12-04T20:50:20.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-79358.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "fcfeca9c5a25143b",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305129/soccer-lafc-wilfried-nancy-entraineur-chef",
+      "link": "https://ici.radio-canada.ca/article/sports/2305129/soccer-lafc-wilfried-nancy-entraineur-chef",
+      "title": "Le LAFC embauche Wilfried Nancy comme entraîneur-chef",
+      "excerpt": "Il était sans emploi depuis qu’il a été congédié par le Celtic.",
+      "published": "2026-12-04T19:36:41.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/wilfried-nancy-celtic-cf-montreal.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "2c2d04ad782d7ca1",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10827520/deux-joueurs-carabins-celebrent-leur-victoire",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10827520/deux-joueurs-carabins-celebrent-leur-victoire",
+      "title": "Deux joueurs des Carabins célèbrent leur victoire",
+      "excerpt": "Quel est le sentiment de gagner la Coupe Vanier sur le terrain du Rouge et Or, à Québec? Les sourires de Merton Theagene et Nelson Kameni, deux joueurs des Carabins de Montréal, en disent long.",
+      "published": "2026-12-04T18:30:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/merton-theagene-et-nelson-kameni-tum.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "c087a44d7d1c9559",
+      "guid": "https://ici.radio-canada.ca/article/info/2304916/atletico-ottawa-juniors-academie-reserve-soccer",
+      "link": "https://ici.radio-canada.ca/article/info/2304916/atletico-ottawa-juniors-academie-reserve-soccer",
+      "title": "L’Atlético Ottawa aura finalement son académie et une équipe réserve",
+      "excerpt": "Dix ans après la disparition de l’Académie du Fury, l’Atlético Ottawa aura finalement sa propre académie.",
+      "published": "2026-12-04T17:29:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/atletico-ottawa-juniors-ottawa-cpl-soccer.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
       "id": "2b7a2ed605276b86",
       "guid": "https://ici.radio-canada.ca/article/sports/2305050/soccer-juan-guerra-entraineur-chef-cf-montreal",
       "link": "https://ici.radio-canada.ca/article/sports/2305050/soccer-juan-guerra-entraineur-chef-cf-montreal",

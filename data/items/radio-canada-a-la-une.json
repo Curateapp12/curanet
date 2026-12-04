@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "8b15a1053ec28ea0",
+      "guid": "https://ici.radio-canada.ca/article/info/2305201/porter-airlines-pilotes-mandat-greve",
+      "link": "https://ici.radio-canada.ca/article/info/2305201/porter-airlines-pilotes-mandat-greve",
+      "title": "Les pilotes de Porter votent en faveur d’une grève si aucun accord n’est trouvé",
+      "excerpt": "Les quelque 900 pilotes pourront légalement entamer des moyens de pression à compter du 14 décembre.",
+      "published": "2026-12-04T22:41:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/porter-airlines-vol-annule-enfant.png",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "7fd7e070f8cf0d54",
+      "guid": "https://ici.radio-canada.ca/article/info/2305173/cour-supreme-execution-nidal-hasan-fort-hood",
+      "link": "https://ici.radio-canada.ca/article/info/2305173/cour-supreme-execution-nidal-hasan-fort-hood",
+      "title": "L’exécution de Nidal Hasan autorisée par la Cour suprême américaine",
+      "excerpt": "L'auteur d'un attentat contre des militaires au Texas en 2009 doit être fusillé samedi.",
+      "published": "2026-12-04T21:42:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/nidal-malik-hasan.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "ff54ef994c60ff9c",
+      "guid": "https://ici.radio-canada.ca/article/info/2305108/john-bolton-securite-nationale-prison-retention-documents",
+      "link": "https://ici.radio-canada.ca/article/info/2305108/john-bolton-securite-nationale-prison-retention-documents",
+      "title": "John Bolton, ex-conseiller de Trump devenu son adversaire, condamné à six mois de prison",
+      "excerpt": "Il avait plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale.",
+      "published": "2026-12-04T21:24:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/john-bolton-donald-trump.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "dc35a5184ae952a6",
+      "guid": "https://ici.radio-canada.ca/article/info/2305118/russie-ukraine-conflit-royaume-uni-france-europe",
+      "link": "https://ici.radio-canada.ca/article/info/2305118/russie-ukraine-conflit-royaume-uni-france-europe",
+      "title": "Ukraine : un échange diplomatique allégué provoque une dispute Russie-Europe",
+      "excerpt": "Le Kremlin juge « problématique » une participation européenne aux pourparlers sur le conflit en Ukraine.",
+      "published": "2026-12-04T19:57:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vladimir-poutine-shenzhen.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "7bdcdbf0502df531",
+      "guid": "https://ici.radio-canada.ca/article/info/2305097/israel-gadi-eisenkot-gouvernement",
+      "link": "https://ici.radio-canada.ca/article/info/2305097/israel-gadi-eisenkot-gouvernement",
+      "title": "Israël : Gadi Eisenkot espère présenter un gouvernement dans les prochains jours",
+      "excerpt": "Il a refusé un compromis de dernière minute proposé par Benyamin Nétanyahou.",
+      "published": "2026-12-04T18:45:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/israel-eisenkot-netanyahou.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "721f42d1d378cd5f",
+      "guid": "https://ici.radio-canada.ca/article/info/2305054/gel-salaires-hauts-fonctionnaires-pspp-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2305054/gel-salaires-hauts-fonctionnaires-pspp-quebec",
+      "title": "Le gel des salaires à Québec pourrait être élargi aux hauts fonctionnaires",
+      "excerpt": "Éric Duhaime a questionné le premier ministre à ce sujet, vendredi.",
+      "published": "2026-12-04T17:12:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-paul-st-pierre-plamondon-photo-prise-a-lassemblee-nationale-quebec-canada-le-04-decembre-2026_04122026-photo-sylvain-roy-rouss-90732.jpg",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
       "id": "065287e25f34a2e4",
       "guid": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf",
       "link": "https://ici.radio-canada.ca/article/info/2304999/rapport-verificatrice-generale-quebec-gmf",
@@ -45,6 +111,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/emploi-chomage-canada-novembre-2026-sapin.jpg",
       "type": "article",
       "addedAt": "2026-12-04T16:58:36.446Z"
+    },
+    {
+      "id": "dfee7d8493b47561",
+      "guid": "https://ici.radio-canada.ca/article/info/2304997/guatemala-tombes-royales-mayas",
+      "link": "https://ici.radio-canada.ca/article/info/2304997/guatemala-tombes-royales-mayas",
+      "title": "Des tombes royales mayas découvertes au Guatemala",
+      "excerpt": "Ces sépultures datent des années 300 à 350 après J.-C.",
+      "published": "2026-12-04T13:32:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guatemala-sepultures-decouverte.png",
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
     },
     {
       "id": "0581425a7504ac30",

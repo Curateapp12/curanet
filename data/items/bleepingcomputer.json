@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "524e2ebfc0379675",
+      "guid": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "published": "2026-12-04T21:56:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "53cd409a3d55a833",
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "published": "2026-12-04T19:18:19.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "7697a23da5fab55c",
+      "guid": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "excerpt": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "published": "2026-12-04T18:09:49.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
       "id": "23bfdd1f01f90530",
       "guid": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
       "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
