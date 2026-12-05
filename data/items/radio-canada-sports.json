@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "235005aa51f3aaff",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305266/a-abou-dhabi-isack-hadjar-signe-sa-premiere-pole",
+      "link": "https://ici.radio-canada.ca/article/sports/2305266/a-abou-dhabi-isack-hadjar-signe-sa-premiere-pole",
+      "title": "À Abou Dhabi, Isack Hadjar signe sa première pole",
+      "excerpt": "C'est le dernier Grand Prix de l'année, dimanche à Abou Dhabi.",
+      "published": "2026-12-05T15:48:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/isack-hadjar-pole-position-abou-dhabi-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "1a4616eac8b35de6",
+      "guid": "https://ici.radio-canada.ca/article/info/2305260/val-dor-lhjmq-hockey-junior-tigres",
+      "link": "https://ici.radio-canada.ca/article/info/2305260/val-dor-lhjmq-hockey-junior-tigres",
+      "title": "L’indiscipline coule les Foreurs à Victoriaville",
+      "excerpt": "Cette défaite empêche la formation abitibienne de déloger les Remparts de Québec du premier rang.",
+      "published": "2026-12-05T14:55:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/maxime-sauthier-foreurs-val-dor-lhjmq-hockey-junior-1.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "8842a488a6d0494d",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305258/aurelie-moisan-slalom-geant-chine",
+      "link": "https://ici.radio-canada.ca/article/sports/2305258/aurelie-moisan-slalom-geant-chine",
+      "title": "Aurélie Moisan 6e au slalom géant en parallèle de la Coupe du monde en Chine",
+      "excerpt": "La Québécoise a atteint les quarts de finale du slalom géant en parallèle de la Coupe du monde de Mylin.",
+      "published": "2026-12-05T14:33:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/aurelie-moisan-coupe-du-monde-chine-surf-des-neiges.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "68388f9f3fe1b6b9",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828149/william-dandjinou-en-or-au-1500-m-pekin",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828149/william-dandjinou-en-or-au-1500-m-pekin",
+      "title": "William Dandjinou en or au 1500 m de Pékin",
+      "excerpt": "La voici! William Dandjinou remporte l’or au 1500 m de Pékin, sa première victoire de la saison.",
+      "published": "2026-12-05T14:16:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/patinage-vitesse-courte-piste-william-dandjinou.png",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "215cb9e3798b0be0",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/culture-et-confiture/segments/rattrapage/2547887/peche-au-feminin-roselle-turenne",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/culture-et-confiture/segments/rattrapage/2547887/peche-au-feminin-roselle-turenne",
+      "title": "La pêche au féminin",
+      "excerpt": "Une pêche plus accessible et inclusive",
+      "published": "2026-12-05T14:06:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/cc-roselle-turenne.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "7d200febb9bea716",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305256/william-dandjinou-renoue-or-pekin",
+      "link": "https://ici.radio-canada.ca/article/sports/2305256/william-dandjinou-renoue-or-pekin",
+      "title": "William Dandjinou renoue avec l’or à Pékin",
+      "excerpt": "La Canadienne Courtney Sarault a également décroché l'or au 1000 m, de son côté.",
+      "published": "2026-12-05T14:05:19.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/william-dandjinou-courte-piste-patinage-vitesse-89700.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
+      "id": "e657d1e1cb3c8a4d",
+      "guid": "https://ici.radio-canada.ca/article/info/2305169/charge-ottawa-quatrieme-saison-lphf",
+      "link": "https://ici.radio-canada.ca/article/info/2305169/charge-ottawa-quatrieme-saison-lphf",
+      "title": "La Charge d’Ottawa veut se montrer « implacable »",
+      "excerpt": "L'équipe lance sa quatrième saison, dimanche après-midi, à son nouveau domicile du Centre Canadian Tire.",
+      "published": "2026-12-05T13:26:23.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/rebecca-leslie-ottawa-charge-43767.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T17:11:55.727Z"
+    },
+    {
       "id": "9e4e4c6d4ff4d6b0",
       "guid": "https://ici.radio-canada.ca/en-bref/1-10828082/un-spectacle-drones-pour-retour-soiree-hockey",
       "link": "https://ici.radio-canada.ca/en-bref/1-10828082/un-spectacle-drones-pour-retour-soiree-hockey",
