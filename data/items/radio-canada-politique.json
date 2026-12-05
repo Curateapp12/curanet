@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "01555ebc9b07873b",
+      "guid": "https://ici.radio-canada.ca/article/info/2305234/quebec-ottawa-investissent-usine-camions-paccar-sainte-therese",
+      "link": "https://ici.radio-canada.ca/article/info/2305234/quebec-ottawa-investissent-usine-camions-paccar-sainte-therese",
+      "title": "Québec et Ottawa investissent dans l’usine de camions de Paccar à Sainte-Thérèse",
+      "excerpt": "Cette aide permettra d’assembler des camions qui étaient fabriqués au Mexique et aux États-Unis.",
+      "published": "2026-12-05T03:01:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paccar-usine-sainte-therese.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "faf12c3a8bb9d100",
+      "guid": "https://ici.radio-canada.ca/article/info/2305222/budget-vancouver-2027",
+      "link": "https://ici.radio-canada.ca/article/info/2305222/budget-vancouver-2027",
+      "title": "Vancouver propose une hausse de l’impôt foncier de 10,5 % en 2027",
+      "excerpt": "Ken Sim avait gelé les taxes foncières en 2026 et proposé le même gel en 2027 lors de la campagne électorale.",
+      "published": "2026-12-05T01:10:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouveaux-conseillers-vancouver.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "d9b6f46094bafeae",
+      "guid": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2305224/rapport-cybersecurite-numerique-verificatrice-generale-quebec",
+      "title": "Rapport de la VGQ : des approbations à l’aveugle au ministère du Numérique",
+      "excerpt": "Il faudrait un état de santé plus complet des systèmes informatiques, selon la vérificatrice générale.",
+      "published": "2026-12-05T00:49:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ordinateurs-appareils-electroniques-desuets-uni-recycle-recyclage.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "e0211b9a3955ad29",
+      "guid": "https://ici.radio-canada.ca/article/info/2305213/financement-universite-sainte-anne-jean-chretien",
+      "link": "https://ici.radio-canada.ca/article/info/2305213/financement-universite-sainte-anne-jean-chretien",
+      "title": "En présence de Jean Chrétien, l’Université Sainte-Anne annonce une collecte de 10 M$",
+      "excerpt": "La majorité financera des bourses d’études, dit la seule université francophone de Nouvelle-Écosse.",
+      "published": "2026-12-05T00:21:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-chretien-halifax.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "e228ef0804c3c6b4",
+      "guid": "https://ici.radio-canada.ca/videos/1-10827945/verificatrice-provinciale-auditera-centre-willowview",
+      "link": "https://ici.radio-canada.ca/videos/1-10827945/verificatrice-provinciale-auditera-centre-willowview",
+      "title": "La vérificatrice provinciale auditera le centre de Willowview",
+      "excerpt": "Le centre Edgewood Health Network (EHN) Willoview est au cœur d’une controverse à la suite d'allégations de fraude. Le bureau de la vérificatrice provinciale a annoncé jeudi qu’elle procèdera à un audit sur la supervision exercée par l’Autorité de la santé de la Saskatchewan (SHA) sur le centre de…",
+      "published": "2026-12-05T00:21:19.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lumsden-willowview-recovery-centre.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "bd59f914eb006c69",
+      "guid": "https://ici.radio-canada.ca/videos/1-10827977/clarence-rockland-consulte-ses-citoyens-pour-amenager-ses-rives",
+      "link": "https://ici.radio-canada.ca/videos/1-10827977/clarence-rockland-consulte-ses-citoyens-pour-amenager-ses-rives",
+      "title": "Clarence-Rockland consulte ses citoyens pour aménager ses rives",
+      "excerpt": "La Cité de Clarence-Rockland a tenu jeudi soir une séance publique afin de présenter deux options pour le futur plan directeur de son secteur riverain. Alors que certains résidents se réjouissent des aménagements envisagés sur un horizon de plus de 20 ans, d’autres s’inquiètent des coûts ou…",
+      "published": "2026-12-05T00:04:42.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/julian-lenhart-directeur-communautaire-clarence-rockland.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
       "id": "eafeab090dbc859b",
       "guid": "https://ici.radio-canada.ca/article/info/2305196/dependance-toxico-therapie-fraudes",
       "link": "https://ici.radio-canada.ca/article/info/2305196/dependance-toxico-therapie-fraudes",

@@ -3,6 +3,182 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "ee055e2dd834a970",
+      "guid": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
+      "excerpt": "Some 30 people were reportedly taken hostage at the Reko Diq copper mine in southwestern Pakistan.",
+      "published": "2026-12-05T07:13:38.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7728/live/a0b82770-f071-11f1-99b6-a35a62fa4264.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "5be331ecdca19c78",
+      "guid": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o#1",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "excerpt": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "published": "2026-12-05T06:57:02.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "8c16c41c8f21087f",
+      "guid": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#2",
+      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
+      "title": "Meet the face behind a viral AI chatbot",
+      "excerpt": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "published": "2026-12-05T06:56:25.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "cf7dcd62857ee0f7",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#8",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "excerpt": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "published": "2026-12-05T06:47:58.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "00bf33190746e4e8",
+      "guid": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "excerpt": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "published": "2026-12-05T06:05:01.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "5e38eacbfc3fac8f",
+      "guid": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "excerpt": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "published": "2026-12-05T06:02:51.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "f69bd537bb707474",
+      "guid": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo#4",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo",
+      "title": "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
+      "excerpt": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
+      "published": "2026-12-05T06:02:09.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9170/live/2e740e00-ef17-11f1-ac3d-8f9cc99cd63e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "d8cbfbbd7b271726",
+      "guid": "https://www.bbc.co.uk/news/articles/c6894k714nelo#4",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "excerpt": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "published": "2026-12-05T05:25:10.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "97cbd53d486a6c77",
+      "guid": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o",
+      "title": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+      "excerpt": "A mix of stories make up Saturday's papers.",
+      "published": "2026-12-05T05:18:05.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1952/live/0eb8d250-f041-11f1-87e2-4b6f4d70ace7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "5ac187afe10c2e6e",
+      "guid": "https://www.bbc.co.uk/news/articles/ck987q5vj585o#4",
+      "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o",
+      "title": "Mayor Luke Campbell quits Reform UK",
+      "excerpt": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
+      "published": "2026-12-05T05:10:55.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c0b/live/99ed1470-d21a-11f1-8f84-ebd3099fed63.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "3f9d7fb8df029ad6",
+      "guid": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o#1",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "excerpt": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "published": "2026-12-05T03:57:42.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "649c86a4c4c82e4b",
+      "guid": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno#1",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "excerpt": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "published": "2026-12-05T03:44:06.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "7c6e299596d450cb",
+      "guid": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o#2",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "excerpt": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "published": "2026-12-05T01:32:28.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "130cba086919337a",
+      "guid": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo#2",
+      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "excerpt": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "published": "2026-12-05T01:00:02.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "b4c8c4fb1cb0f520",
+      "guid": "https://www.bbc.co.uk/news/articles/crgqxlq810glo#2",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "excerpt": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "published": "2026-12-05T00:11:33.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "f714691cfb0ef7a0",
+      "guid": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no#8",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no",
+      "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+      "excerpt": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
+      "published": "2026-12-05T00:05:29.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
       "id": "778bc5ec2246de09",
       "guid": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o#1",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o",
@@ -23,6 +199,39 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg",
       "type": "article",
       "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "21da5f5b89768982",
+      "guid": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo#8",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo",
+      "title": "Biting row in heavyweight bout before McKenna defends title",
+      "excerpt": "Vladyslav Sirenko says he was bitten by former heavyweight champion Charles Martin during their fight in Riyadh, while Ireland's Aaron McKenna defends his middleweight title.",
+      "published": "2026-12-04T22:18:42.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d849/live/cff7e3c0-f02d-11f1-baaf-215dc37ff506.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "3a1bb890c08480f2",
+      "guid": "https://www.bbc.co.uk/news/articles/cje39g12rprwo#4",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "excerpt": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "published": "2026-12-04T21:55:57.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "861e5fed9ed9087c",
+      "guid": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o#8",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o",
+      "title": "Bristol hold off Bath to clinch impressive win",
+      "excerpt": "Bristol hold-off a Bath comeback to seal an impressive 38-26 victory and leapfrog their rivals in the Prem table and move up to second.",
+      "published": "2026-12-04T21:40:02.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cd1/live/eea7f9e0-f028-11f1-baaf-215dc37ff506.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
     },
     {
       "id": "c0dcd4ffc0295a51",
@@ -89,6 +298,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
       "type": "article",
       "addedAt": "2026-12-04T23:54:39.911Z"
+    },
+    {
+      "id": "c9557db69b9a40f3",
+      "guid": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go#2",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "excerpt": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "published": "2026-12-04T19:02:19.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
     },
     {
       "id": "66caca8e3ca46c9b",

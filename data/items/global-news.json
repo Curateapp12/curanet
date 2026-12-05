@@ -3,6 +3,94 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "77e797e7edd1737e",
+      "guid": "https://globalnews.ca/?p=12180356&preview=true&preview_id=12180356",
+      "link": "https://globalnews.ca/news/12180356/benson-scores-twice-sabres-down-canucks-6-4/",
+      "title": "Benson scores twice, Sabres down Canucks 6-4",
+      "excerpt": "Zach Benson scored twice — including an empty-net strike — and contributed a pair of assists on Friday as his Buffalo Sabres downed the struggling Vancouver Canucks 6-4.",
+      "published": "2026-12-05T04:46:36.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/487b142fdaa7c6bbdb780607e6882f9bb0a880a7c885ca62a578dc9824dbfd1e.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "13c851d614c739d9",
+      "guid": "https://globalnews.ca/?p=12180251",
+      "link": "https://globalnews.ca/news/12180251/hamilton-amber-alert-december-4/",
+      "title": "Hamilton Amber Alert cancelled after 2 young girls found safe",
+      "excerpt": "Police issued the Amber Alert after investigators said a mother, who does not have custody of her two young daughters, took them from a Hamilton shopping plaza.",
+      "published": "2026-12-05T02:15:12.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/73809c731e7e2ba605707fa4499e003d5bc0938b8f9e5c41faec9a35b97fc18b.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "f684e00e789058f2",
+      "guid": "https://globalnews.ca/?p=12179719",
+      "link": "https://globalnews.ca/news/12179719/porch-pirates-strike-holiday-deliveries-okanagan-doorsteps/",
+      "title": "Porch pirates strike as holiday deliveries pile up at Okanagan doorsteps",
+      "excerpt": "RCMP say they typically see an increase in parcel thefts starting in November, as many people shop online ahead of Christmas.",
+      "published": "2026-12-05T01:37:25.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/package-stolen-dec-4.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "1718969aa206554b",
+      "guid": "https://globalnews.ca/?p=12180155",
+      "link": "https://globalnews.ca/news/12180155/calgary-landfill-fire-bill-ecco-recycling/",
+      "title": "Calgary Fire Department bills operator $4.2M for landfill fire response",
+      "excerpt": "Calgary Fire Department crews have remained on scene since the landfill fire at the ECCO Recycling facility in the city's southeast was first reported on Sept. 6.",
+      "published": "2026-12-05T01:31:20.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/ecco-fire.png",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "e7117861a132621b",
+      "guid": "https://globalnews.ca/?p=12180213",
+      "link": "https://globalnews.ca/news/12180213/manitoba-government-to-take-control-of-southern-first-nations-network-of-care/",
+      "title": "Manitoba government to take control of Southern First Nations Network of Care",
+      "excerpt": "Manitoba's families minister says the government has lost faith in the ability of the Southern First Nations Network of Care to protect children and is taking over control.",
+      "published": "2026-12-05T01:29:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/FONTAINE.bmp",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "d57bf7922e2bf6e4",
+      "guid": "https://globalnews.ca/?p=12179914",
+      "link": "https://globalnews.ca/news/12179914/openai-tumbler-ridge-shooter-chatgpt-logs-court/",
+      "title": "OpenAI loses bid to keep Tumbler Ridge shooter’s ChatGPT logs secret",
+      "excerpt": "In September, U.S.-based magazine Mother Jones reported that ChatGPT advised Van Rootselaar how to get around its own safeguards to obtain information about violent scenarios.",
+      "published": "2026-12-05T01:00:44.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/08/b9289094a98b0bcbeac733d6777b654ffbfdd5b95fb93e7d16376bbb348852fd_d6c9f0.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "a2ff5b897845d196",
+      "guid": "https://globalnews.ca/?p=12179923",
+      "link": "https://globalnews.ca/news/12179923/manitoba-real-estate-workers-hopes-for-consultation-as-government-crafts-ai-ban/",
+      "title": "Manitoba real estate workers hope for consultation as government crafts AI ban",
+      "excerpt": "Manitoba realtors and real estate photographers say the province's move to ban artificial intelligence could impact their workflow as tools and software already have AI built in.",
+      "published": "2026-12-05T00:59:47.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/realtor.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
+      "id": "04e1ab7d6e4f567b",
+      "guid": "https://globalnews.ca/?p=12179487",
+      "link": "https://globalnews.ca/news/12179487/calgary-counter-tariff-exemption-request/",
+      "title": "Calgary calls for exemptions from Canadian counter-tariffs amid cost concerns",
+      "excerpt": "Calgary Transit is delaying the shipment of 28 new light rail vehicles from the United States due to $49 million in Canadian counter tariff costs.",
+      "published": "2026-12-05T00:20:01.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/transit-tariff00000001.png",
+      "type": "article",
+      "addedAt": "2026-12-05T07:41:33.515Z"
+    },
+    {
       "id": "87efa61e5ab7998e",
       "guid": "https://globalnews.ca/?p=12179839",
       "link": "https://globalnews.ca/news/12179839/alberta-nurse-practitioner-primary-care-program/",
