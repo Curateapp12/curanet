@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "8483b137831ad3cf",
+      "guid": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "published": "2026-12-05T20:33:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "9b8de0da4a23b9c1",
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published": "2026-12-05T19:29:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
       "id": "3a40f2d15c4d6348",
       "guid": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",

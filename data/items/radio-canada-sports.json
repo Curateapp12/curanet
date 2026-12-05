@@ -3,6 +3,94 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "21e4f27c408a56f6",
+      "guid": "https://ici.radio-canada.ca/en-bref/90-18117/hockey-soiree-lphf-match-emission",
+      "link": "https://ici.radio-canada.ca/en-bref/90-18117/hockey-soiree-lphf-match-emission",
+      "title": "La soirée du hockey ressuscitée grâce à la Victoire de Montréal",
+      "excerpt": "La soirée du hockey, diffusée sur les ondes de Radio-Canada jusqu’en 1997, est de retour en ondes pour suivre les matchs de la Victoire de Montréal dans la LPHF.",
+      "published": "2026-12-05T22:29:39.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/la-soiree-du-hockey.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "bf990e07cb2e9516",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305329/tarasenko-contrat-rangers-lnh",
+      "link": "https://ici.radio-canada.ca/article/sports/2305329/tarasenko-contrat-rangers-lnh",
+      "title": "Tarasenko accepte un contrat d’un an avec les Rangers",
+      "excerpt": "L'attaquant Vladimir Tarasenko a accepté un contrat d'un an avec les Rangers de New York, samedi.",
+      "published": "2026-12-05T22:26:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/vladimir-tarasenko-12802.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "7306baa1de9e7386",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305313/canadiennes-championnes-monde-rugby-fauteuil-roulant",
+      "link": "https://ici.radio-canada.ca/article/sports/2305313/canadiennes-championnes-monde-rugby-fauteuil-roulant",
+      "title": "Les Canadiennes sont championnes du monde de rugby en fauteuil roulant",
+      "excerpt": "Les Canadiennes ont vaincu les Britanniques 52-43 en finale, samedi, à Paris.",
+      "published": "2026-12-05T21:09:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/melanie-labelle-rugby-fauteuil-roulant.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "547ab1fcc598b8ed",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305298/raphael-haaser-remporte-super-g-beaver-creek",
+      "link": "https://ici.radio-canada.ca/article/sports/2305298/raphael-haaser-remporte-super-g-beaver-creek",
+      "title": "L’Autrichien Raphael Haaser remporte le super-G de Beaver Creek",
+      "excerpt": "L'Autrichien Raphael Haaser a décroché samedi sa première victoire en Coupe du monde.",
+      "published": "2026-12-05T20:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/raphael-haasar-ski-alpin-beaver-creek.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "9c9212457375a084",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305280/liliane-gagnon-ski-de-fond-trondheim",
+      "link": "https://ici.radio-canada.ca/article/sports/2305280/liliane-gagnon-ski-de-fond-trondheim",
+      "title": "Liliane Gagnon atteint les quarts de finale à la Coupe du monde de Trondheim",
+      "excerpt": "La Québécoise avait pris le 5e rang des qualifications, son meilleur résultat en carrière à cette étape.",
+      "published": "2026-12-05T18:43:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/liliane-gagnon-ski-fond-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "1d99c0a7eefda952",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305281/judoka-kyle-reyes-medaille-bronze-tokyo",
+      "link": "https://ici.radio-canada.ca/article/sports/2305281/judoka-kyle-reyes-medaille-bronze-tokyo",
+      "title": "Kyle Reyes de retour sur le podium au grand chelem de Tokyo",
+      "excerpt": "Kyle Reyes a décroché une médaille de bronze chez les moins de 100 kg, samedi.",
+      "published": "2026-12-05T18:16:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/kyle-reyes-judo-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "31f968d7f4572a38",
+      "guid": "https://ici.radio-canada.ca/article/info/2305285/mont-video-montkanasuta-hiver",
+      "link": "https://ici.radio-canada.ca/article/info/2305285/mont-video-montkanasuta-hiver",
+      "title": "De la neige en Abitibi-Témiscamingue, mais pas encore assez pour skier",
+      "excerpt": "Environnement Canada s'attend d'ailleurs à un hiver au-dessus des normales de saison.",
+      "published": "2026-12-05T17:54:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canon-neige-mont-video-barraute.jpg",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "04edf0fb4f98bb65",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828251/victoire-joue-a-ou-est-walter",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828251/victoire-joue-a-ou-est-walter",
+      "title": "La Victoire joue à « Où est Walter? »",
+      "excerpt": "Après avoir été égarée à deux reprises cet été, la coupe Walter continue de se cacher! L’avez-vous trouvée avant les joueuses de la Victoire?",
+      "published": "2026-12-05T17:29:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/vv-victoire-montreal-ou-est-walter.png",
+      "type": "article",
+      "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
       "id": "235005aa51f3aaff",
       "guid": "https://ici.radio-canada.ca/article/sports/2305266/a-abou-dhabi-isack-hadjar-signe-sa-premiere-pole",
       "link": "https://ici.radio-canada.ca/article/sports/2305266/a-abou-dhabi-isack-hadjar-signe-sa-premiere-pole",
