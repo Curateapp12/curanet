@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "e5f3c2f42c10d89e",
+      "guid": "https://ici.radio-canada.ca/article/info/2305352/gaza-israel-mort-chef-hamas",
+      "link": "https://ici.radio-canada.ca/article/info/2305352/gaza-israel-mort-chef-hamas",
+      "title": "Le chef militaire du Hamas à Gaza tué dans une frappe israélienne",
+      "excerpt": "Six personnes, dont deux enfants, ont aussi perdu la vie dans cette attaque.",
+      "published": "2026-12-06T12:46:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/horizontal-59620.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T13:27:07.871Z"
+    },
+    {
+      "id": "ab91382d25c5db46",
+      "guid": "https://ici.radio-canada.ca/article/info/2304293/canada-autosuffisance-production-importations-exportations-petrole-essence",
+      "link": "https://ici.radio-canada.ca/article/info/2304293/canada-autosuffisance-production-importations-exportations-petrole-essence",
+      "title": "Le Canada pourrait-il être autosuffisant en pétrole?",
+      "excerpt": "Pour donner une réponse courte : non, car l'industrie pétrolière ne fonctionne pas comme ça. Explications.",
+      "published": "2026-12-06T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/petrole-essence-raffineries-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T13:27:07.871Z"
+    },
+    {
+      "id": "bb560d7433367be4",
+      "guid": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois",
+      "link": "https://ici.radio-canada.ca/article/info/2305221/vision-economique-parti-quebecois",
+      "title": "Quelle est la vision économique du Parti québécois?",
+      "excerpt": "Nous savons ce que le PQ ne veut plus, mais sa vision de l’avenir est peut-être un peu moins précise.",
+      "published": "2026-12-06T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-de-la-periode-des-questions-sur-la-photo-paul-st-pierre-plamondon-photo-prise-a-lassemblee-nationale-quebec-canada-le-04-decembre-2026_04122026-photo-sylvain-roy-rouss-88313.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T13:27:07.871Z"
+    },
+    {
+      "id": "bdbc173a94614c43",
+      "guid": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2305283/ruba-ghazal-pq-pspp-quebec",
+      "title": "Ruba Ghazal déplore le début de mandat « chaotique » du PQ",
+      "excerpt": "La solidaire estime que le coût de la vie et l'environnement ont été écartés des priorités du PQ.",
+      "published": "2026-12-06T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ruba-ghazal-entrevue-coulisses-pouvoir-5250.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T13:27:07.871Z"
+    },
+    {
+      "id": "fdbed11ad486056e",
+      "guid": "https://ici.radio-canada.ca/article/info/recit/16441/avalanche-recherche-decouverte-montagne-neige-lebel",
+      "link": "https://ici.radio-canada.ca/article/info/recit/16441/avalanche-recherche-decouverte-montagne-neige-lebel",
+      "title": "Science extrême au pays des avalanches",
+      "excerpt": "Pour mieux prédire les risques d’avalanche, des chercheurs doivent eux-mêmes s’y exposer.",
+      "published": "2026-12-06T05:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/science-avalanche-montagnes-colombie-britanique-chercheur.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T13:27:07.871Z"
+    },
+    {
       "id": "21751d252930025b",
       "guid": "https://ici.radio-canada.ca/article/info/2305301/c-39-senat-environnement-autochtone",
       "link": "https://ici.radio-canada.ca/article/info/2305301/c-39-senat-environnement-autochtone",
