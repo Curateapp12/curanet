@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "3590e17240c8cee5",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305349/ullmark-senateurs-jeu-blanc-lightning",
+      "link": "https://ici.radio-canada.ca/article/sports/2305349/ullmark-senateurs-jeu-blanc-lightning",
+      "title": "Ullmark et les Sénateurs blanchissent le Lightning",
+      "excerpt": "Linus Ullmark a été parfait devant 27 tirs et les Sénateurs ont eu raison du Lightning 4-0, samedi.",
+      "published": "2026-12-06T03:23:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/linus-ullmark-senateurs-lightning.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "b6ddb6073985f63f",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305346/championnat-victoire-banniere-havoc-lphf",
+      "link": "https://ici.radio-canada.ca/article/sports/2305346/championnat-victoire-banniere-havoc-lphf",
+      "title": "La Victoire amorce la défense de son titre avec un gain contre le Havoc",
+      "excerpt": "Une bannière de la Coupe Walter 2026 a été hissée dans les hauteurs de la Place Bell, domicile de la Victoire.",
+      "published": "2026-12-06T03:09:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/victoire-1201.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "d6482eef88a25c0e",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305347/canada-jamaique-championnat-feminin-concacaf",
+      "link": "https://ici.radio-canada.ca/article/sports/2305347/canada-jamaique-championnat-feminin-concacaf",
+      "title": "Le Canada remporte le championnat féminin de la CONCACAF",
+      "excerpt": "Les Canadiennes l'ont emporté 3-1 contre les Jamaïcaines en finale, samedi, à Houston.",
+      "published": "2026-12-06T02:46:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/canada-soccer-concacaf-16795.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "0c73c88e577d7bea",
+      "guid": "https://ici.radio-canada.ca/article/info/2305342/ukrainien-calgary-ovechkin",
+      "link": "https://ici.radio-canada.ca/article/info/2305342/ukrainien-calgary-ovechkin",
+      "title": "Des Ukrainiens manifestent contre Ovechkin à Calgary",
+      "excerpt": "Un peu plus d'une dizaine de manifestants se sont rassemblés près du Saddledome avant le match.",
+      "published": "2026-12-06T01:24:37.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-ovechkin-calgary.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "25d6d18a4e926213",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305343/capitals-victoire-flames-lnh",
+      "link": "https://ici.radio-canada.ca/article/sports/2305343/capitals-victoire-flames-lnh",
+      "title": "Les Capitals signent une victoire écrasante face aux Flames",
+      "excerpt": "Les Capitals de Washington ont pulvérisé les Flames 10-3, samedi, à Calgary.",
+      "published": "2026-12-06T00:19:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/flames-capitals.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "bca9e3c9cd2cdd80",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305336/coupe-parahockey-canadiens-finale-americains",
+      "link": "https://ici.radio-canada.ca/article/sports/2305336/coupe-parahockey-canadiens-finale-americains",
+      "title": "Coupe de parahockey : les Canadiens dominés en finale par les Américains",
+      "excerpt": "Les Canadiens se sont inclinés 7-2 face à leurs éternels rivaux.",
+      "published": "2026-12-05T23:47:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/vincent-boily.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "14b195bbbceb564e",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305334/canadien-montreal-panthers-floride-arber-xhekaj-six-defaites",
+      "link": "https://ici.radio-canada.ca/article/sports/2305334/canadien-montreal-panthers-floride-arber-xhekaj-six-defaites",
+      "title": "À quelque chose malheur est bon",
+      "excerpt": "Arber Xhekaj a brillé dans la victoire du CH contre les Panthers, qui met fin à une série de six défaites.",
+      "published": "2026-12-05T23:34:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/arber-xhekaj-canadien-panthers.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
       "id": "21e4f27c408a56f6",
       "guid": "https://ici.radio-canada.ca/en-bref/90-18117/hockey-soiree-lphf-match-emission",
       "link": "https://ici.radio-canada.ca/en-bref/90-18117/hockey-soiree-lphf-match-emission",

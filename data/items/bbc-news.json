@@ -3,6 +3,160 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "2693352422b02cdd",
+      "guid": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "excerpt": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "published": "2026-12-06T03:04:45.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "807e982399ca0f30",
+      "guid": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo#1",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "excerpt": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
+      "published": "2026-12-06T02:39:16.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "b2a10def7eb85553",
+      "guid": "https://www.bbc.co.uk/news/articles/ck987pe8y623o#2",
+      "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o",
+      "title": "The battle to boost children's speaking skills in the age of screens",
+      "excerpt": "The government says oracy should be the foundation of every lesson in English schools.",
+      "published": "2026-12-06T01:28:11.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7118/live/ac5eed40-efd9-11f1-a14b-41252eb5a417.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "d733f2d831ff13c0",
+      "guid": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do#2",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do",
+      "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+      "excerpt": "Several of the papers look at a police investigation into “apparent inconsistencies\" in evidence given at Lucy Letby’s trial.",
+      "published": "2026-12-06T01:23:24.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e8/live/28200c10-f107-11f1-a6a6-b79a3ea5bc49.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "05a453154abc15de",
+      "guid": "https://www.bbc.co.uk/news/articles/cmlywz07290po#1",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "excerpt": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "published": "2026-12-06T01:04:36.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "0abb4c7d2d6ba6a8",
+      "guid": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo#4",
+      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "excerpt": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "published": "2026-12-06T00:57:49.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "ab42efa6880f91a8",
+      "guid": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#4",
+      "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+      "title": "Five celestial events to look out for this winter",
+      "excerpt": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "published": "2026-12-06T00:49:54.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "60e8cb1e11f104cc",
+      "guid": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro#2",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "excerpt": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "published": "2026-12-06T00:37:46.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "46100c617e46c606",
+      "guid": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "excerpt": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "published": "2026-12-06T00:28:18.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "f214fed5e5b4c71d",
+      "guid": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o",
+      "title": "The Disney star who turned Eurovision setback into pop success",
+      "excerpt": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+      "published": "2026-12-06T00:19:34.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0fa/live/e7ac5540-ef02-11f1-bad7-0745fecd5ac2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "6942fc92e1729624",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro",
+      "title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "excerpt": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+      "published": "2026-12-05T23:50:16.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "96c95cef89e0500a",
+      "guid": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o#9",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o",
+      "title": "Trump to face world champion Wu in UK final",
+      "excerpt": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
+      "published": "2026-12-05T23:43:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "2bfcb7c43be50880",
+      "guid": "https://www.bbc.co.uk/sport/golf/articles/cmge388p13ngo#9",
+      "link": "https://www.bbc.co.uk/sport/golf/articles/cmge388p13ngo",
+      "title": "My senses are starting to come back - Woods",
+      "excerpt": "He may still be propping up the leaderboard after the third day of the Hero World Challenge in the Bahamas but Tiger Woods sees the positives.",
+      "published": "2026-12-05T22:59:05.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/9c665b40-f0fa-11f1-b7f6-516d1600dd8b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
+      "id": "3eb1ce05e918a27d",
+      "guid": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o#1",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "excerpt": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "published": "2026-12-05T22:59:01.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
+    },
+    {
       "id": "e2f09a0193a5829e",
       "guid": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#9",
       "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo",
@@ -78,6 +232,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
       "type": "article",
       "addedAt": "2026-12-05T23:14:40.511Z"
+    },
+    {
+      "id": "b1ad63d5224269fc",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o",
+      "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+      "excerpt": "Bottom-placed Crystal Palace have twice led in stoppage time in the past few days only to not see out a win.",
+      "published": "2026-12-05T18:48:04.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7792/live/7fa37250-f103-11f1-99a1-253766e7ad8b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T03:57:38.374Z"
     },
     {
       "id": "de575fc5c94ada58",
