@@ -3,6 +3,127 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "69605610ed9a14c0",
+      "guid": "https://ici.radio-canada.ca/article/info/2305403/sommet-handisport-saskatoon",
+      "link": "https://ici.radio-canada.ca/article/info/2305403/sommet-handisport-saskatoon",
+      "title": "Le premier Sommet du handisport inspire les athlètes et renforce l’esprit de communauté",
+      "excerpt": "Ce sommet vise à promouvoir l'inclusion et la visibilité des sports adaptés.",
+      "published": "2026-12-06T20:43:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/basket-fauteuil-sommet-handisport-saskatoon.png",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "cf337c2ee0d1aa2d",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305370/valerie-maltais-sur-le-podium-aux-pays-bas-au-depart-groupe",
+      "link": "https://ici.radio-canada.ca/article/sports/2305370/valerie-maltais-sur-le-podium-aux-pays-bas-au-depart-groupe",
+      "title": "Valérie Maltais sur le podium aux Pays-Bas au départ groupé",
+      "excerpt": "La Québécoise a pris le troisième rang de l’épreuve, dimanche, à Heerenveen, aux Pays-Bas.",
+      "published": "2026-12-06T20:31:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/valerie-maltais-entraineuse-patinage-courte-piste.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "a2b686c1694daef9",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828740/raphael-lessard-a-toute-vitesse",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828740/raphael-lessard-a-toute-vitesse",
+      "title": "Raphaël Lessard, à toute vitesse",
+      "excerpt": "Passionné de sports extrêmes depuis l’enfance, Raphaël Lessard revient sur les hauts et les bas de sa jeune carrière en ski alpin.",
+      "published": "2026-12-06T20:19:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/portrait-podium-raphael-lessard-ski.png",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "4d67e338dd5d568c",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828688/valerie-maltais-recolte-bronze-au-depart-groupe",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828688/valerie-maltais-recolte-bronze-au-depart-groupe",
+      "title": "Valérie Maltais récolte le bronze au départ groupé",
+      "excerpt": "Valérie Maltais a eu une frousse en début de course, mais elle a su maintenir son équilibre pour aller chercher la troisième place du départ groupé à Heerenveen, aux Pays-Bas.",
+      "published": "2026-12-06T18:48:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/valerie-maltais-depart-groupe-bronze.png",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "7a96e8eceb48ad7b",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305380/antoine-cyr-skiathlon-trondheim-norvege",
+      "link": "https://ici.radio-canada.ca/article/sports/2305380/antoine-cyr-skiathlon-trondheim-norvege",
+      "title": "Antoine Cyr perce le top 15 au skiathlon en Norvège",
+      "excerpt": "Le Québécois termine 15e de la course, à la Coupe du monde de Trodheim, son premier top 20 de la saison.",
+      "published": "2026-12-06T17:56:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/antoine-cyr-ski-de-fond-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "b04736ea4c9b29f2",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305373/bilan-positif-pour-aurelie-moisan-en-coupe-du-monde",
+      "link": "https://ici.radio-canada.ca/article/sports/2305373/bilan-positif-pour-aurelie-moisan-en-coupe-du-monde",
+      "title": "Bilan positif pour Aurélie Moisan en Coupe du monde",
+      "excerpt": "Aurélie Moisan a connu une bonne journée dimanche à la Coupe du monde de slalom géant en parallèle en Chine.",
+      "published": "2026-12-06T17:23:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/surf-des-neiges-aurelie-moisan-coupe-du-monde.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "6e243e65c7ed754d",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305364/max-verstappen-remporte-le-dernier-gp-de-lannee",
+      "link": "https://ici.radio-canada.ca/article/sports/2305364/max-verstappen-remporte-le-dernier-gp-de-lannee",
+      "title": "Max Verstappen remporte le dernier GP de l’année",
+      "excerpt": "Max Verstappen a devancé Oscar Piastri et Kimi Antonelli.",
+      "published": "2026-12-06T16:29:06.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/max-verstappen-abou-dhabi-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "0804ab32c3ad8cd0",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828598/on-a-rencontre-parents-emma-maltais",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828598/on-a-rencontre-parents-emma-maltais",
+      "title": "On a rencontré les parents d’Emma Maltais!",
+      "excerpt": "Emma Maltais est l’un des nombreux nouveaux visages de la Victoire cette saison, et ses parents sont très fiers de la voir évoluer à Montréal.",
+      "published": "2026-12-06T16:04:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/emma-maltais-parents-victoire-lphf.png",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "8af5979134e6133a",
+      "guid": "https://ici.radio-canada.ca/article/info/2305363/val-dor-rouyn-noranda-lhjmq",
+      "link": "https://ici.radio-canada.ca/article/info/2305363/val-dor-rouyn-noranda-lhjmq",
+      "title": "Les Foreurs blanchissent le Phoenix, les Huskies plient devant les Remparts",
+      "excerpt": "Les Foreurs et les Huskies concluent leur périple sur la route dimanche après-midi.",
+      "published": "2026-12-06T15:29:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/eliot-ogonowski-huskies-rouyn-noranda-hockey-junior-lhjmq-1.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "ee2a1a71c756811c",
+      "guid": "https://ici.radio-canada.ca/article/sports/2305358/le-canada-remporte-deux-medailles-aux-mondiaux-en-petit-bassin",
+      "link": "https://ici.radio-canada.ca/article/sports/2305358/le-canada-remporte-deux-medailles-aux-mondiaux-en-petit-bassin",
+      "title": "Le Canada remporte deux médailles aux mondiaux en petit bassin",
+      "excerpt": "C'était la dernière journée de compétition des Championnats du monde en petit bassin, dimanche, à Pékin.",
+      "published": "2026-12-06T14:15:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ingrid-wilm-pekin-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "6253e816c052d54e",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10828542/courtney-sarault-remporte-or-au-1500-m-a-pekin",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10828542/courtney-sarault-remporte-or-au-1500-m-a-pekin",
+      "title": "Courtney Sarault remporte l’or au 1500 m à Pékin",
+      "excerpt": "Un superbe dépassement par l’extérieur au dernier tour permet à Courtney Sarault de remporter le 1 500 m à Pékin!",
+      "published": "2026-12-06T14:13:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/sskate-horizontal.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
       "id": "2bef12f8c44a514f",
       "guid": "https://ici.radio-canada.ca/article/info/2304346/fermeture-partielle-arena-tom-brown-travaux",
       "link": "https://ici.radio-canada.ca/article/info/2304346/fermeture-partielle-arena-tom-brown-travaux",

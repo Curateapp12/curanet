@@ -3,6 +3,61 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "def52dc26a1174f6",
+      "guid": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "published": "2026-12-06T21:27:55.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "aed2d28d20a6af93",
+      "guid": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "published": "2026-12-06T21:01:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "79b7166fde9a4797",
+      "guid": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "published": "2026-12-06T18:36:49.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "af6bbfa027ecd5ce",
+      "guid": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "published": "2026-12-06T17:23:14.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "3873e33ee28e048a",
+      "guid": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "excerpt": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "published": "2026-12-06T15:13:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
       "id": "8483b137831ad3cf",
       "guid": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",

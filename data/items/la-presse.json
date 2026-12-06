@@ -3,6 +3,61 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "150274820a15c6bc",
+      "guid": "b7f2d71b307236e59409bd6a621020c2",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-06/montreal/un-homme-de-44-ans-poignarde-au-centre-ville.php",
+      "title": "Montréal | Un homme de 44 ans poignardé au centre-ville",
+      "excerpt": "Un homme de 44 ans a subi des blessures sérieuses après avoir été poignardé au centre-ville de Montréal, dans la nuit de samedi à dimanche.",
+      "published": "2026-12-06T18:40:53.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/f42da15b60573954867dee4232ad81a8.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "e20d1e4eef1a5df1",
+      "guid": "21331da759aa396ebeaeb0f915251854",
+      "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-06/saint-laurent/une-poursuite-devoile-des-fissures-critiques-dans-un-centre-de-compostage.php",
+      "title": "Saint-Laurent | Une poursuite dévoile des fissures critiques dans un centre de compostage",
+      "excerpt": "Le centre de compostage flambant neuf de la Ville de Montréal à Saint-Laurent craque de partout, admet dans une poursuite l’entreprise chargée de la construire. Le « jus de compost » peut s’en échapper et risque d’atteindre la nappe phréatique.",
+      "published": "2026-12-06T17:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/3e19f06c/ae2cf0c72e623761b966380ece25bbe3.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "78e5944de4619c8a",
+      "guid": "7c2e47c7c3a93c40912a43e79351dbd5",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-06/tuerie-de-polytechnique/mark-carney-sera-absent-de-la-ceremonie-a-montreal.php",
+      "title": "Tuerie de Polytechnique | Mark Carney sera absent de la cérémonie à Montréal",
+      "excerpt": "Après s’y être montré l’an dernier, Mark Carney sera absent de la cérémonie commémorative annuelle de la tuerie de Polytechnique, dimanche soir à Montréal. Il s’agit de la première absence pour un premier ministre canadien depuis 2017.",
+      "published": "2026-12-06T15:58:18.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/b2040544ec923553b0bd2eb03e3dc6c7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "4d6bf9673b300051",
+      "guid": "28332341576d3e8aad0a5931bd8389d7",
+      "link": "https://www.lapresse.ca/actualites/national/2026-12-06/harcelement-et-mepris/un-rapport-evoque-des-problemes-systemiques-au-scrs.php",
+      "title": "Harcèlement et mépris | Un rapport évoque des problèmes systémiques au SCRS",
+      "excerpt": "Selon un nouveau rapport, des employés du Service canadien du renseignement de sécurité auraient signalé à l’ombudsman de l’agence des problèmes systémiques liés à des comportements non professionnels.",
+      "published": "2026-12-06T15:53:02.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/9a2b62848a0c33ab85f19ccb4613841c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
+      "id": "91508bd7fddb14fd",
+      "guid": "dfaf44056855363eb9575cf28747857e",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-06/bureau-du-quebec-a-tel-aviv/qs-denonce-le-recul-tres-decevant-du-pq.php",
+      "title": "Bureau du Québec à Tel-Aviv | QS dénonce le recul « très décevant » du PQ",
+      "excerpt": "Le Parti québécois (PQ) recule sur sa promesse de suspendre les activités du bureau du Québec à Tel-Aviv, dénonce Québec solidaire (QS).",
+      "published": "2026-12-06T15:32:04.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/ff87e1da338f3ac99265eb882187fb65.jpg",
+      "type": "article",
+      "addedAt": "2026-12-06T21:51:21.514Z"
+    },
+    {
       "id": "7f11bac83ad682a4",
       "guid": "592dd4cab6943aa78a3acd3b721ad6f9",
       "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-06/triple-agression-armee-a-longueuil.php",
