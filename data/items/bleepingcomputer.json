@@ -3,6 +3,72 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "cfee0fa1eeb2844b",
+      "guid": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "excerpt": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "published": "2026-12-07T15:00:10.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "a127ecd0208e7cd4",
+      "guid": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "excerpt": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "published": "2026-12-07T14:51:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "09617e01f3be70cd",
+      "guid": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "excerpt": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "published": "2026-12-07T12:21:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "615ac2f8fed830af",
+      "guid": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "excerpt": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "published": "2026-12-07T11:18:27.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "e7d777eff5f3fd49",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "published": "2026-12-07T09:34:17.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "db9c48056cd7ae76",
+      "guid": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "excerpt": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "published": "2026-12-07T08:30:41.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
       "id": "def52dc26a1174f6",
       "guid": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",

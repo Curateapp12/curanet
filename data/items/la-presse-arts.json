@@ -3,6 +3,50 @@
   "sourceId": "la-presse-arts",
   "items": [
     {
+      "id": "d57671563c485c49",
+      "guid": "b850764931cc370aaf7b77f9a4d7976c",
+      "link": "https://www.lapresse.ca/arts/arts-visuels/2026-12-07/paris/notre-dame-devoile-de-nouveaux-vitraux-sous-l-oeil-d-emmanuel-macron.php",
+      "title": "Paris | Notre-Dame dévoile de nouveaux vitraux sous l’œil d’Emmanuel Macron",
+      "excerpt": "Emmanuel Macron s’est rendu lundi matin à Notre-Dame de Paris pour le dévoilement de six vitraux contemporains, censés incarner la « renaissance » de cet édifice emblématique, après l’incendie dévastateur de 2019, mais qui divisent « Anciens » et « Modernes ».",
+      "published": "2026-12-07T13:34:08.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/4a6f00ce3efa394a81f8410cfba685b9.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "e70c7be0bf221a8b",
+      "guid": "692de4f190c43efebdf20f0dfa59eca7",
+      "link": "https://www.lapresse.ca/arts/chroniques/2026-12-07/vu-lu-entendu/une-garderie-au-theatre.php",
+      "title": "Vu, lu, entendu | Une garderie au théâtre",
+      "excerpt": "Une rubrique qui permet à notre chroniqueur de regarder par-dessus son épaule",
+      "published": "2026-12-07T13:15:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/f8a57f4dafff3e2c9af41db98b63b885.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "f6ac8508b7ea86c9",
+      "guid": "3db4a6e2196f3a7285a7199417ee7192",
+      "link": "https://www.lapresse.ca/arts/chroniques/2026-12-07/la-fureur/a-quand-le-match-revanche.php",
+      "title": "La fureur | À quand le match revanche ?",
+      "excerpt": "Les gars ont remporté le premier match. Les filles ont gagné le deuxième, samedi soir, en direct sur les ondes de Radio-Canada. Il nous aurait donc fallu un troisième affrontement pour déterminer laquelle des équipes mérite le trophée des champions de La fureur 2026.",
+      "published": "2026-12-07T12:15:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/61f31e6053f2371b83d8e64936cc2fd2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "7d7f3c25f546fa85",
+      "guid": "17453ce9fb96371c91caefb0f1f41acc",
+      "link": "https://www.lapresse.ca/arts/musique/2026-12-07/critique/le-quatuor-calidore-et-la-zone-de-controle.php",
+      "title": "Critique | Le Quatuor Calidore et la zone de contrôle",
+      "excerpt": "Calidore signifie « beau cadeau » en grec. Le quatuor états-unien homonyme, de retour au Ladies’ Morning Musical Club (LMMC) dimanche après-midi, nous en a offert un de qualité supérieure.",
+      "published": "2026-12-07T12:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7a12b8f7/70c6d92fbea43368852b66ed360a7384.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
       "id": "cd3f3aff4c863c55",
       "guid": "8c46d69230eb31d78fdd5811275ad4e2",
       "link": "https://www.lapresse.ca/arts/television/2026-12-06/une-saison-brulante/du-sexe-et-des-secrets-sur-fond-de-crise-climatique.php",

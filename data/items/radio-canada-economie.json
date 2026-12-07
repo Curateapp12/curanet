@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "d8efc574d82c9622",
+      "guid": "https://ici.radio-canada.ca/article/info/2305483/bacterie-listeria-fromage-ail-lorrainville-inspection",
+      "link": "https://ici.radio-canada.ca/article/info/2305483/bacterie-listeria-fromage-ail-lorrainville-inspection",
+      "title": "Un produit de Fromage au Village fait l’objet d’un rappel",
+      "excerpt": "Le fromage Fleurs d’ail pourrait être contaminé par la bactérie Listeria monocytogenes.",
+      "published": "2026-12-07T14:57:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fromage-au-village-lorrainville.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "38f015fddbe26c8b",
+      "guid": "https://ici.radio-canada.ca/videos/1-10829030/wall-street-ouverte-23-heures-ce-que-ca-change-selon-pierre-yves-mcsween",
+      "link": "https://ici.radio-canada.ca/videos/1-10829030/wall-street-ouverte-23-heures-ce-que-ca-change-selon-pierre-yves-mcsween",
+      "title": "Wall Street ouverte 23 heures : ce que ça change, selon Pierre-Yves McSween",
+      "excerpt": "Les bourses américaines vont désormais permettre des échanges 23 heures sur 24 afin de répondre aux nouvelles réalités et à la forte demande des investisseurs mondiaux. Notre chroniqueur financier Pierre-Yves McSween nous explique ce que cela change.",
+      "published": "2026-12-07T14:30:33.000Z",
+      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/c7bad723-5a00-494c-a2c9-5e8e46ef4831/HR/2026-1207-1110_01.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "aeb4fd348d86bdae",
+      "guid": "https://ici.radio-canada.ca/article/info/2305460/refection-route-361-batiscan-securite",
+      "link": "https://ici.radio-canada.ca/article/info/2305460/refection-route-361-batiscan-securite",
+      "title": "Est-ce que la réfection de la route 361 a été suffisante à Batiscan?",
+      "excerpt": "Des utilisateurs commentent les améliorations apportées à la route 361 à Sainte-Geneviève-de-Batiscan.",
+      "published": "2026-12-07T13:14:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/courbe-route-361-batiscan-travaux.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "6705c185de2ac58f",
+      "guid": "https://ici.radio-canada.ca/article/info/2304109/oc-transpo-securite-application-mobile",
+      "link": "https://ici.radio-canada.ca/article/info/2304109/oc-transpo-securite-application-mobile",
+      "title": "OC Transpo a maintenant son application pour la sécurité des usagers",
+      "excerpt": "Il est possible de rapporter des incidents de sécurité aux constables spéciaux d'OC Transpo.",
+      "published": "2026-12-07T11:07:06.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/constable-special.png",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "d5265e240d942292",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10827707/plus-cher-chauffer-une-maison-en-abitibi-qu-a-montreal",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10827707/plus-cher-chauffer-une-maison-en-abitibi-qu-a-montreal",
+      "title": "Plus cher de chauffer une maison en Abitibi qu’à Montréal",
+      "excerpt": "Il en coûte environ 600 $ de plus pour le chauffage d’une maison unifamiliale en Abitibi-Témiscamingue qu’à Montréal, selon un comparateur du site Internet Écodici.",
+      "published": "2026-12-07T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-prix-electricite-abitibi-temiscamingue.png",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
       "id": "3d98298a5ea27e65",
       "guid": "https://ici.radio-canada.ca/article/info/2305407/emploi-cb-chomage-novembre-2026",
       "link": "https://ici.radio-canada.ca/article/info/2305407/emploi-cb-chomage-novembre-2026",
@@ -672,6 +727,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/vignette-vv-cadeau-noel-margaud-castadere.jpg",
       "type": "article",
       "addedAt": "2026-12-04T07:54:02.608Z"
+    },
+    {
+      "id": "1c6f1a30e4435bd4",
+      "guid": "https://ici.radio-canada.ca/ohdio/balados/14027/pierre-yves-mcsween-chroniques-et-entrevues/1294491/resultats-financiers-des-grandes-banques-canadiennes",
+      "link": "https://ici.radio-canada.ca/ohdio/balados/14027/pierre-yves-mcsween-chroniques-et-entrevues/1294491/resultats-financiers-des-grandes-banques-canadiennes",
+      "title": "Résultats financiers des grandes banques canadiennes",
+      "excerpt": "",
+      "published": "2026-12-03T17:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/balado/16x9/chroniques-pierre-yves-mcsween-pymcsween.jpg",
+      "type": "article",
+      "addedAt": "2026-12-07T15:15:22.468Z"
     },
     {
       "id": "0d057004c8b3cb17",
