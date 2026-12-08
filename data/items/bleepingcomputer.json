@@ -3,6 +3,61 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "02d9e4e0324b11e5",
+      "guid": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "published": "2026-12-08T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "85e6e5cbc307cf39",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "published": "2026-12-08T11:35:20.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "1163ce3ad3d7df33",
+      "guid": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "published": "2026-12-08T09:57:06.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "dc67830f29270242",
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "excerpt": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "published": "2026-12-08T08:38:40.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "b2fc4fa53f79bd7d",
+      "guid": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "excerpt": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "published": "2026-12-08T07:36:09.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
       "id": "6a72d12fd233fffc",
       "guid": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
       "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",

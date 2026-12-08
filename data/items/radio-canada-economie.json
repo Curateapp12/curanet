@@ -3,6 +3,105 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "4684cb98c8720b29",
+      "guid": "https://ici.radio-canada.ca/article/info/2305807/maniwaki-societe-developpement-economique",
+      "link": "https://ici.radio-canada.ca/article/info/2305807/maniwaki-societe-developpement-economique",
+      "title": "Une société de développement économique voit le jour à Maniwaki",
+      "excerpt": "Le conseil d'administration compte neuf membres, dont cinq entrepreneurs de la région.",
+      "published": "2026-12-08T15:37:57.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/hotel-ville-maniwaki-68123.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "5efff79509c6d85b",
+      "guid": "https://ici.radio-canada.ca/ohdio/balados/14027/pierre-yves-mcsween-chroniques-et-entrevues/1294798/les-subventions-aux-vehicules-electriques",
+      "link": "https://ici.radio-canada.ca/ohdio/balados/14027/pierre-yves-mcsween-chroniques-et-entrevues/1294798/les-subventions-aux-vehicules-electriques",
+      "title": "Les subventions aux véhicules électriques conjugués à la baisse du prix de l’essence",
+      "excerpt": "",
+      "published": "2026-12-08T15:30:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/balado/16x9/chroniques-pierre-yves-mcsween-pymcsween.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "b37d83b5fea31821",
+      "guid": "https://ici.radio-canada.ca/videos/1-10829606/avenir-un-commerce-emblematique-halifax-est-incertain",
+      "link": "https://ici.radio-canada.ca/videos/1-10829606/avenir-un-commerce-emblematique-halifax-est-incertain",
+      "title": "L’avenir d’un commerce emblématique d’Halifax est incertain",
+      "excerpt": "L'avenir du restaurant Tony's World Famous Donair d'Halifax est incertain. La Municipalité a exproprié une partie du terrain de l'établissement qui vient de célébrer ses 50 ans. Héloïse Rodriguez a les détails.",
+      "published": "2026-12-08T15:14:46.000Z",
+      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/b084a4b0-0156-44e8-9b76-c67d1f69252f/HR/2026-1207-1125_01.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "09f59c68d1a37921",
+      "guid": "https://ici.radio-canada.ca/article/info/2305800/domtar-outardes-scierie-emploi",
+      "link": "https://ici.radio-canada.ca/article/info/2305800/domtar-outardes-scierie-emploi",
+      "title": "350 travailleurs de retour avec la réouverture de la scierie Outardes",
+      "excerpt": "Domtar prend la parole publiquement pour la première fois depuis la fermeture évitée de la scierie.",
+      "published": "2026-12-08T15:01:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domtar-scierie-usine-outarde.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "83cedfeefbce412b",
+      "guid": "https://ici.radio-canada.ca/article/info/2305798/technologie-libre-employe-sans",
+      "link": "https://ici.radio-canada.ca/article/info/2305798/technologie-libre-employe-sans",
+      "title": "Un premier dépanneur autonome à Saguenay",
+      "excerpt": "La technologie utilisée pour le dépanneur a été testée dans les hôtels que possède Éric Larouche.",
+      "published": "2026-12-08T13:51:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tourisme-eric-larouche.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "71cf05bc8bd1ae96",
+      "guid": "https://ici.radio-canada.ca/article/info/2305789/panne-metro-stm-arret",
+      "link": "https://ici.radio-canada.ca/article/info/2305789/panne-metro-stm-arret",
+      "title": "Le service est rétabli sur la ligne verte du métro",
+      "excerpt": "Une panne du système de communication est à l'origine de l'arrêt de service sur la ligne verte.",
+      "published": "2026-12-08T13:36:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/metro-de-montreal-images-generiques-pour-illustrer-le-sujet-suivant-societe-de-transport-de-montreal-stm-subway-passagerssecurite-proprete-escouade-proprete-carte-opus-vie-urbaine-transport-en-commun-14403.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "bccd5149ca5172f7",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2550179/distillerie-temiscouata-cesse-ses-activites",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2550179/distillerie-temiscouata-cesse-ses-activites",
+      "title": "La Distillerie Témiscouata cesse ses activités",
+      "excerpt": "La Distillerie Témiscouata, située à Auclair, a déclaré faillite et met ainsi fin au défi lancé par une quarantaine d’acériculteurs du Bas-Saint-Laurent pour valoriser le sirop d’érable déclassé en acerum, une eau-de-vie à base d'eau d'érable.",
+      "published": "2026-12-08T13:07:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/distillerie-temiscouata.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "36fa4aed8a7542e8",
+      "guid": "https://ici.radio-canada.ca/article/info/2305568/train-pollution-diesel-emissions",
+      "link": "https://ici.radio-canada.ca/article/info/2305568/train-pollution-diesel-emissions",
+      "title": "CPKC file à toute vapeur dans le transport à l’hydrogène",
+      "excerpt": "La compagnie ajoute cinq nouvelles locomotives à sa flotte et une installation de ravitaillement.",
+      "published": "2026-12-08T11:53:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/locomotive-hydrogene-cpkc.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "2b59d01c7dfa65cb",
+      "guid": "https://ici.radio-canada.ca/article/info/2305723/hydro-one-ligne-sudbury-barrie-ontario-electrique",
+      "link": "https://ici.radio-canada.ca/article/info/2305723/hydro-one-ligne-sudbury-barrie-ontario-electrique",
+      "title": "Ligne d’électricité Barrie-Sudbury : des citoyens déçus de la séance d’Hydro One",
+      "excerpt": "Le tracé privilégié sera choisi en 2027, avant le début des travaux en 2029.",
+      "published": "2026-12-08T10:30:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-one-ligne-electrique-sudbury-barrie-carte-traces-nicole-steve-pankow-hanmer.jpg",
+      "type": "article",
+      "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
       "id": "410c150831a4b546",
       "guid": "https://ici.radio-canada.ca/videos/1-10829774/un-fabriquant-souffleuses-a-neige-quebec-en-plein-essor",
       "link": "https://ici.radio-canada.ca/videos/1-10829774/un-fabriquant-souffleuses-a-neige-quebec-en-plein-essor",
