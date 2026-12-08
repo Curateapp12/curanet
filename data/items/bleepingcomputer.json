@@ -3,6 +3,61 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "6a72d12fd233fffc",
+      "guid": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "published": "2026-12-08T01:25:53.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
+    },
+    {
+      "id": "6f738bba5922a48e",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "excerpt": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "published": "2026-12-07T22:32:02.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
+    },
+    {
+      "id": "cf2ee3bf2ebd8072",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "published": "2026-12-07T22:15:18.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
+    },
+    {
+      "id": "cc94864bdd52d73a",
+      "guid": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "excerpt": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "published": "2026-12-07T20:30:40.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
+    },
+    {
+      "id": "4f7e68e6c7ce423f",
+      "guid": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "excerpt": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "published": "2026-12-07T18:25:28.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
+    },
+    {
       "id": "cfee0fa1eeb2844b",
       "guid": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
       "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
@@ -45,6 +100,17 @@
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-12-07T15:15:22.468Z"
+    },
+    {
+      "id": "80850f42b87056b6",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "published": "2026-12-07T09:34:17.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-08T04:25:19.555Z"
     },
     {
       "id": "e7d777eff5f3fd49",
