@@ -3,6 +3,138 @@
   "sourceId": "ars-technica",
   "items": [
     {
+      "id": "b9663a9ab3df5da1",
+      "guid": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "excerpt": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "published": "2026-12-08T23:27:28.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "09e522f6756bba1e",
+      "guid": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "excerpt": "Microsoft hands migration control to IT administrators.",
+      "published": "2026-12-08T23:09:00.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "8d2ae22c554b19ce",
+      "guid": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "title": "US government loosens block on wind power approvals",
+      "excerpt": "The recent infrastructure law may be driving the approvals.",
+      "published": "2026-12-08T20:14:43.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "ffe6e2864389756f",
+      "guid": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "excerpt": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "published": "2026-12-08T20:04:38.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "6e5daaebf4abc57b",
+      "guid": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "excerpt": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "published": "2026-12-08T19:53:50.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "a128a6e40500ce4b",
+      "guid": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "excerpt": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "published": "2026-12-08T19:44:47.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "6bc4b238dcdaa989",
+      "guid": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "excerpt": "NYT wants all Grok models trained on its articles destroyed.",
+      "published": "2026-12-08T19:22:29.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "2856f9b624bb40a6",
+      "guid": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "excerpt": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "published": "2026-12-08T17:53:05.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "7d8a393b1d315da2",
+      "guid": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "excerpt": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
+      "published": "2026-12-08T17:42:47.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "14abea20273227bc",
+      "guid": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "excerpt": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "published": "2026-12-08T17:23:27.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "623145ed06b9c7e3",
+      "guid": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "excerpt": "The new model rolls out across Google's Gemini ecosystem today.",
+      "published": "2026-12-08T17:14:00.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
+      "id": "f93d52f0c46a2c70",
+      "guid": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+      "excerpt": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+      "published": "2026-12-08T16:52:35.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-09T02:36:00.515Z"
+    },
+    {
       "id": "fa650ab5206d4b10",
       "guid": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
       "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
