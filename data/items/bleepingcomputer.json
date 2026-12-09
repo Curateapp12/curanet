@@ -3,6 +3,94 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "81dfed710ef942cc",
+      "guid": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "excerpt": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "published": "2026-12-09T15:52:58.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "3d7622148349e9e1",
+      "guid": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "excerpt": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "published": "2026-12-09T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "5f31af369b4cfaf8",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "excerpt": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "published": "2026-12-09T11:56:28.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "53ea0e988448c319",
+      "guid": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "excerpt": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "published": "2026-12-09T11:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "b71f0a258b7b8cca",
+      "guid": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "excerpt": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "published": "2026-12-09T10:50:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "80f8fe46f5250759",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "excerpt": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "published": "2026-12-09T09:44:22.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "27bfce7b1d8fded5",
+      "guid": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "excerpt": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote…",
+      "published": "2026-12-09T09:00:37.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
+      "id": "904d25cbadadeb69",
+      "guid": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "excerpt": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "published": "2026-12-09T08:25:38.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-09T16:37:20.566Z"
+    },
+    {
       "id": "d889040e26031521",
       "guid": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
