@@ -3,6 +3,116 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "52194fe4d0406ae9",
+      "guid": "https://ici.radio-canada.ca/article/info/2306286/sante-francais-commissaire-langues-officielles",
+      "link": "https://ici.radio-canada.ca/article/info/2306286/sante-francais-commissaire-langues-officielles",
+      "title": "Santé en français : des plaintes « de plus en plus inquiétantes », selon Shirley MacLean",
+      "excerpt": "La plus grande proportion des plaintes reçues sont en santé.",
+      "published": "2026-12-09T23:45:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/shirley-maclean-commissaire-langues-officielles-6833.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "25103ea41a811995",
+      "guid": "https://ici.radio-canada.ca/article/info/2306241/menace-cybersecurite-microsoft-gouvernement-nb",
+      "link": "https://ici.radio-canada.ca/article/info/2306241/menace-cybersecurite-microsoft-gouvernement-nb",
+      "title": "Un incident de cybersécurité pourrait perturber des services en ligne du gouvernement",
+      "excerpt": "Certains services en ligne pourraient être interrompus, confirme la province.",
+      "published": "2026-12-09T21:15:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "1362d68848739d23",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2551527/heure-pointe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2551527/heure-pointe",
+      "title": "El Niño n’explique pas seul un hiver plus chaud, selon Patrick Grenier",
+      "excerpt": "Un super El Niño s'installe dans le Pacifique, une phase chaude qui transfère de l'énergie à l'atmosphère, et Environnement Canada prévoit un hiver plus chaud à la grandeur du pays.",
+      "published": "2026-12-09T20:06:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/el-nino-visualisaton-artistique.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "bfb463d22606a46c",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10831447/vih-decriminaliser-non-divulgation",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10831447/vih-decriminaliser-non-divulgation",
+      "title": "VIH : décriminaliser la non-divulgation?",
+      "excerpt": "René Cormier, un sénateur du Nouveau-Brunswick, propose de revoir la non-divulgation du VIH pour les personnes non contagieuses sous traitement.",
+      "published": "2026-12-09T19:55:48.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vignette-vv-sida-rene-cormier.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "78232ceeaad2c6e1",
+      "guid": "https://ici.radio-canada.ca/article/info/2306100/ecole-anglophone-dieppe-claire-johnson",
+      "link": "https://ici.radio-canada.ca/article/info/2306100/ecole-anglophone-dieppe-claire-johnson",
+      "title": "Il y aura une nouvelle école anglophone à Dieppe, tranche la ministre Johnson",
+      "excerpt": "C'est la première fois que la ministre Johnson affirme que le gouvernement construira une école à Dieppe.",
+      "published": "2026-12-09T18:26:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/claire-johnson-ministre-education-nouveau-brunswick-14418.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "5b1a19e9e86d20b4",
+      "guid": "https://ici.radio-canada.ca/article/info/2306089/stephane-leclair-diane-audet-jennifer-wilkins",
+      "link": "https://ici.radio-canada.ca/article/info/2306089/stephane-leclair-diane-audet-jennifer-wilkins",
+      "title": "Langues officielles, élections, intégrité : trois nominations à Fredericton",
+      "excerpt": "Stéphane Leclair succédera à Shirley MacLean comme commissaire aux langues officielles dès le 1er janvier.",
+      "published": "2026-12-09T16:38:29.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/comite-permanent-langues-officielles-nouveau-brunswick-anglais-francais-bilingue-bilinguisme.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "2986456fa3a55d38",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2551697/regard-sur-derniere-annee-en-politique-provinciale-en-atlantique",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2551697/regard-sur-derniere-annee-en-politique-provinciale-en-atlantique",
+      "title": "Atlantique : analyse de la dernière année en politique provinciale",
+      "excerpt": "L’année 2026 a été forte en actualité politique en Atlantique. Les politologues Roger Ouellette et Gabrielle Bardall décortiquent les grands dossiers qui ont dominé les provinces de la région.",
+      "published": "2026-12-09T16:33:08.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steve-legault-sens-large-9-dec.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "75b8e3afe15f2f5d",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10831141/fraude-ce-que-police-peut-faire-sur-terrain",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10831141/fraude-ce-que-police-peut-faire-sur-terrain",
+      "title": "Fraude : ce que la police peut faire sur le terrain",
+      "excerpt": "La constable Tonia Roussel, de la Force policière d’Edmundston, explique le travail d’enquête sur les arnaques et l’importance de signaler rapidement les tentatives de fraude.",
+      "published": "2026-12-09T16:02:38.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-vignette-fraude-police.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "1ae60f44270a51ef",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2551465/immigration-economique-cafi-et-rdee-en-direct-tunis",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2551465/immigration-economique-cafi-et-rdee-en-direct-tunis",
+      "title": "Immigration économique : le CAFi et le RDÉE en rencontre à Tunis",
+      "excerpt": "La 22e édition de Destination Canada - Forum Mobilité 2026 a lieu ces jours-ci, une initiative de l'IRCC - Immigration, réfugiés et citoyenneté Canada. Le Nouveau-Brunswick y est bien représenté.",
+      "published": "2026-12-09T13:09:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/22-destination-canada-saskatchewan-acf-cecs-immigration.jpg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "87d4b86b08f10f2f",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2551458/paul-martin-revient-sur-incoherences-financement-foyers-soins",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2551458/paul-martin-revient-sur-incoherences-financement-foyers-soins",
+      "title": "Financement des foyers de soins : incohérences entre les établissements",
+      "excerpt": "Le vérificateur général du Nouveau-Brunswick, Paul Martin, a présenté des audits de différents secteurs du gouvernement provincial. Il s’est entre autres intéressé au financement des foyers de soins et il note des incohérences.",
+      "published": "2026-12-09T12:42:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/justin-wies-association-foyer-soins-3224.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
       "id": "efe8950df4d5bf69",
       "guid": "https://ici.radio-canada.ca/article/info/2306010/activites-illegales-drones-prisons-federales-drones-atlantique",
       "link": "https://ici.radio-canada.ca/article/info/2306010/activites-illegales-drones-prisons-federales-drones-atlantique",
