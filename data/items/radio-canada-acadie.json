@@ -3,6 +3,149 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "2c00511fd6478d9e",
+      "guid": "https://ici.radio-canada.ca/article/info/2306442/feu-charlo-baie-des-herons-eau",
+      "link": "https://ici.radio-canada.ca/article/info/2306442/feu-charlo-baie-des-herons-eau",
+      "title": "Un incendie ravive les craintes d’approvisionnement en eau à Charlo",
+      "excerpt": "Les pompiers n'ont pas pu utiliser les bornes d'incendie de la municipalité pour éteindre le feu.",
+      "published": "2026-12-10T23:53:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feu-charlo-incendie-maison-approvisionnement-eau-baie-des-herons-45865.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "a36ff70e66ad011a",
+      "guid": "https://ici.radio-canada.ca/article/info/2306468/deces-juge-guy-richard-bouctouche",
+      "link": "https://ici.radio-canada.ca/article/info/2306468/deces-juge-guy-richard-bouctouche",
+      "title": "L’ancien juge acadien Guy A. Richard s’est éteint",
+      "excerpt": "Il a consacré près de 50 ans à la justice, de ses débuts comme avocat jusqu’à son rôle de juge en chef.",
+      "published": "2026-12-10T22:05:23.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ancien-juge-guy-a-richard-nouveau-brunswick.png",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "abbd936c4f9c92b6",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10832603/est-ce-que-nouveau-brunswick-a-ete-victime-une-cyberattaque",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10832603/est-ce-que-nouveau-brunswick-a-ete-victime-une-cyberattaque",
+      "title": "Est-ce que le Nouveau-Brunswick a été victime d’une cyberattaque?",
+      "excerpt": "Environ 70 pages web du gouvernement du Nouveau-Brunswick ont été désactivées mercredi. Pourquoi? Jules François explique.",
+      "published": "2026-12-10T20:51:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/clavier-ordinateur.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "8d374430d4425f36",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10832590/10-000-$-pour-jouer-au-hockey",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10832590/10-000-$-pour-jouer-au-hockey",
+      "title": "10 000 $ pour jouer au hockey",
+      "excerpt": "Jouer au hockey peut coûter très cher. Deux parents de joueurs décortiquent leurs factures pour une saison, des frais d’inscription aux tournois.",
+      "published": "2026-12-10T20:29:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hockey-mineur-flou-generique-jeunes-adolescents.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "5b165e71959979aa",
+      "guid": "https://ici.radio-canada.ca/article/info/2306356/camion-accident-moncton-dieppe-autoroute-transcanadienne",
+      "link": "https://ici.radio-canada.ca/article/info/2306356/camion-accident-moncton-dieppe-autoroute-transcanadienne",
+      "title": "Un camion traverse le garde-fou d’un viaduc et s’écrase sur une autoroute",
+      "excerpt": "La GRC Codiac de Moncton confirme que seule la conductrice du camion a été blessée.",
+      "published": "2026-12-10T20:15:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-moncton-camion-autoroute-route-15.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "0e16adbcc7d3b831",
+      "guid": "https://ici.radio-canada.ca/article/info/2306426/cellulaires-secondaire-interdiction-nouveau-brunswick",
+      "link": "https://ici.radio-canada.ca/article/info/2306426/cellulaires-secondaire-interdiction-nouveau-brunswick",
+      "title": "Cellulaires: les enseignants du N.-B. veulent retarder certaines mesures au secondaire",
+      "excerpt": "L'association des enseignants anglophones veut que l'interdiction complète soit reportée d'au moins sept mois.",
+      "published": "2026-12-10T20:14:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/classe-ecole-sainte-anne-fredericton-nouveau-brunswick.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "59c2c2da5a049278",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2552636/heure-pointe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2552636/heure-pointe",
+      "title": "Comment les jurons évoluent-ils d’une génération francophone à l’autre?",
+      "excerpt": "Des chercheurs de l’Université McMaster, en collaboration avec l’Université de Moncton et l’Université Laurentienne, étudient les jurons dans le français parlé au Canada.",
+      "published": "2026-12-10T20:05:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/emalie-hendel-jurons-sacres-francophonie-mcmaster.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "c3f4a618e828b03d",
+      "guid": "https://ici.radio-canada.ca/article/info/2306460/saisies-cannabis-halifax-saint-jean",
+      "link": "https://ici.radio-canada.ca/article/info/2306460/saisies-cannabis-halifax-saint-jean",
+      "title": "Les ports des Maritimes au cœur d’un trafic de cannabis canadien vers l’Europe",
+      "excerpt": "Les autorités saisissent des quantités croissantes de cannabis destiné au marché noir européen.",
+      "published": "2026-12-10T19:47:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/todd-morash-agent-frontalier-douane-port-halifax-asfc.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "1dba6ea024df1b37",
+      "guid": "https://ici.radio-canada.ca/article/info/2306420/site-gouvernement-nb-cybersecurite-faille-ia",
+      "link": "https://ici.radio-canada.ca/article/info/2306420/site-gouvernement-nb-cybersecurite-faille-ia",
+      "title": "Incident de cybersécurité : la majorité des services rétablis au N.-B.",
+      "excerpt": "Environ 70 pages web ont été touchées, mercredi. La majorité a été rétablie, jeudi.",
+      "published": "2026-12-10T17:33:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/photo-stock-donnees-personnelles-ordinateur-portable-telephone-cellulaire.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "aa85aaa5de7928b0",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2552722/sens-large",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2552722/sens-large",
+      "title": "Jouer au hockey : la facture décortiquée",
+      "excerpt": "Le hockey est le sport national canadien. Des milliers de jeunes partout au pays enfilent les patins. Être membre d'une équipe et monter sur la glace vient cependant avec un prix et la facture est salée.",
+      "published": "2026-12-10T16:33:48.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hockey-mineur-flou.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "d67e72adbadb18d9",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2552546/commissaire-aux-langues-officielles-publie-son-dernier-rapport-annuel",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2552546/commissaire-aux-langues-officielles-publie-son-dernier-rapport-annuel",
+      "title": "Commissariat aux langues officielles : un dernier apport pour Shirley MacLean",
+      "excerpt": "La commissaire aux langues officielles du Nouveau-Brunswick a présenté, hier, son rapport annuel 2025-2026. Soulignons que le mandat de Shirley MaClean se termine dans quelques semaines, le 31 décembre prochain.",
+      "published": "2026-12-10T13:07:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/shirley-maclean.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "448914480366853c",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2552523/province-a-une-dette-record-13-milliard",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2552523/province-a-une-dette-record-13-milliard",
+      "title": "Dette : 1,3 milliards $, un record pour la province",
+      "excerpt": "La santé financière du Nouveau-Brunswick s’affaiblit face à un déficit record de 1,3 milliard $, en raison de la hausse des coûts des soins de santé et de la baisse des recettes provinciales. Ces conclusions sont issues d'un rapport du vérificateur général Paul Martin, publié cette semaine.",
+      "published": "2026-12-10T12:06:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/2026-pierre-marcel-desjardins-economiste-universite-moncton.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "db70326cc679b58f",
+      "guid": "https://ici.radio-canada.ca/article/info/2306221/musee-voitures-autrefois-tourisme-edmundston",
+      "link": "https://ici.radio-canada.ca/article/info/2306221/musee-voitures-autrefois-tourisme-edmundston",
+      "title": "Le Musée des voitures d’autrefois rouvrira l’année prochaine à Edmundston",
+      "excerpt": "L’Office du tourisme a conclu une entente avec le gouvernement pour l’exploitation et la gestion du musée.",
+      "published": "2026-12-10T11:41:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/musee-voitures-autrefois-edmundston-2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
       "id": "52194fe4d0406ae9",
       "guid": "https://ici.radio-canada.ca/article/info/2306286/sante-francais-commissaire-langues-officielles",
       "link": "https://ici.radio-canada.ca/article/info/2306286/sante-francais-commissaire-langues-officielles",
@@ -23,6 +166,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg",
       "type": "article",
       "addedAt": "2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "09d37e4e76002b9f",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2551957/pourquoi-certaines-personnes-n-eprouvent-aucun-plaisir-a-ecouter-musique",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2551957/pourquoi-certaines-personnes-n-eprouvent-aucun-plaisir-a-ecouter-musique",
+      "title": "Pourquoi la musique laisse-t-elle certaines personnes indifférentes ?",
+      "excerpt": "Si la musique suscite de vives émotions chez la majorité des gens, certaines personnes n'en retirent aucun plaisir ou n'y entendent qu'un simple assemblage de bruits. La journaliste de Découverte Mélanie Meloche-Holubowski s'est penchée sur ce qui se passe dans leur cerveau.",
+      "published": "2026-12-09T21:10:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etienne-aumont.png",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
     },
     {
       "id": "1362d68848739d23",
@@ -254,6 +408,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/reunion-municipale-shippagan.jpg",
       "type": "article",
       "addedAt": "2026-12-08T16:41:11.580Z"
+    },
+    {
+      "id": "ac026e9503e85444",
+      "guid": "https://ici.radio-canada.ca/article/info/2305690/stephanie-bourque-sea-lions-san-jose-debuts-lphf",
+      "link": "https://ici.radio-canada.ca/article/info/2305690/stephanie-bourque-sea-lions-san-jose-debuts-lphf",
+      "title": "LPHF : Stéphanie Bourque fait son chemin avec les Sea Lions",
+      "excerpt": "La défenseuse acadienne réalise son rêve de jouer au hockey professionnel, malgré un chemin parsemé de doutes.",
+      "published": "2026-12-08T10:39:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/stephanie-bourque-sea-lions-san-jose.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
     },
     {
       "id": "6c4702bfce3f71c6",

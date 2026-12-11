@@ -3,6 +3,39 @@
   "sourceId": "hospital-news",
   "items": [
     {
+      "id": "38a2a08ff43c3f7a",
+      "guid": "https://www.hospitalnews.com/?p=147241",
+      "link": "https://www.hospitalnews.com/researchers-develop-a-new-countermeasure-to-coronaviruses/",
+      "title": "Researchers develop a new countermeasure to coronaviruses",
+      "excerpt": "Antiviral drug developed at the U of A targets the most common variants affecting humans and animals. University of Alberta researchers have developed an antiviral compound that targets 19 of the most common coronaviruses that affect humans, cats, horses and other animals. In a recent paper in the…",
+      "published": "2026-12-10T13:01:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "f410dbd087e1e436",
+      "guid": "https://www.hospitalnews.com/?p=147225",
+      "link": "https://www.hospitalnews.com/1-7-million-initiative-advances-four-canadian-ai-medical-technologies/",
+      "title": "$1.7-million initiative advances four Canadian AI medical technologies",
+      "excerpt": "Canadian researchers and medical technology developers are targeting improvements in cancer surgery, cardiac resuscitation, wound care and spinal treatments. Four Canadian medical technology projects have been selected to receive new research and development funding aimed at advancing the…",
+      "published": "2026-12-10T12:36:31.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
+      "id": "0ac3482bd287934f",
+      "guid": "https://www.hospitalnews.com/?p=147173",
+      "link": "https://www.hospitalnews.com/b-c-hospital-unveils-5-million-ai-enabled-mri-upgrade/",
+      "title": "B.C. hospital unveils $5-million AI-enabled MRI upgrade",
+      "excerpt": "Peace Arch Hospital in White Rock, British Columbia, has officially opened its modernized magnetic resonance imaging (MRI) suite following a $4.95-million investment in diagnostic imaging technology. The upgraded facility, which officially opened on December 4, incorporates artificial…",
+      "published": "2026-12-09T16:03:44.000Z",
+      "thumbnail": "https://www.hospitalnews.com/wp-content/uploads/2026/12/20261125_PAH_MRI.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T00:07:24.355Z"
+    },
+    {
       "id": "6aff138d2d6b4638",
       "guid": "https://www.hospitalnews.com/?p=147166",
       "link": "https://www.hospitalnews.com/canadian-hospitals-explore-new-approach-to-preventing-ovarian-cancer/",
