@@ -3,6 +3,50 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "66a252309adcfac1",
+      "guid": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "excerpt": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+      "published": "2026-12-11T10:58:58.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "5d221824c4b53e9f",
+      "guid": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "excerpt": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "published": "2026-12-11T09:34:17.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "432a74b117e669b4",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "excerpt": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "published": "2026-12-11T08:23:15.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "f905860283a33988",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "excerpt": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "published": "2026-12-11T07:04:46.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
       "id": "2a67482d8c89ecf2",
       "guid": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
       "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",

@@ -3,6 +3,116 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "e1427479bfff5286",
+      "guid": "https://ici.radio-canada.ca/article/info/2306603/stellantis-usine-brampton-roshel",
+      "link": "https://ici.radio-canada.ca/article/info/2306603/stellantis-usine-brampton-roshel",
+      "title": "La vente de l’usine de Stellantis à Brampton est annulée",
+      "excerpt": "Les gouvernements de l'Ontario et du Canada offriront jusqu'à 159 millions de dollars par année à Stellantis.",
+      "published": "2026-12-11T14:52:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/stellantis-brampton-chrysler-74827.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "7d7dda982d7586ce",
+      "guid": "https://ici.radio-canada.ca/article/info/2306584/interpretation-parlement-cout-probleme-qualite",
+      "link": "https://ici.radio-canada.ca/article/info/2306584/interpretation-parlement-cout-probleme-qualite",
+      "title": "Le fédéral privilégie encore le moins cher pour l’interprétation, malgré les critiques",
+      "excerpt": "Selon l'AIIC Canada, cela décourage les interprètes les plus chevronnés et nuit à la qualité.",
+      "published": "2026-12-11T10:48:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/micro-comite-parlementaire.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "123079b7e442588b",
+      "guid": "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle",
+      "link": "https://ici.radio-canada.ca/article/info/2306138/centres-donnees-himalaya-nepal-intelligence-artificielle",
+      "title": "Des centres de données au pied de l’Himalaya?",
+      "excerpt": "Le Népal pourrait héberger des centres de données, en raison de son potentiel hydroélectrique.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nepal-savoie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "1238252e0f46c46c",
+      "guid": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen",
+      "link": "https://ici.radio-canada.ca/article/info/2306413/projets-informatiques-desuets-quebec-nguyen",
+      "title": "Six projets informatiques du Québec déjà désuets avant d’être terminés",
+      "excerpt": "Le gouvernement du Parti québécois présentera un plan d'action la semaine prochaine.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-26641.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "2573a492e83f4519",
+      "guid": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2306547/accusation-fraude-fonctionnaire-revenu-quebec",
+      "title": "Soupçonnée de fraude envers le gouvernement et engagée par Revenu Québec",
+      "excerpt": "La fonctionnaire a pu être réembauchée malgré une enquête de l'UPAC.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-bureaux-de-revenu-quebec-images-generiques-de-client-qui-vont-au-bureau-de-revenu-quebec-photo-au-5199-rue-sherbrooke-est-a-montreal-quebec-sur-la-photo-gauche-a-droit.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "3b1d7b7dc84b1ed0",
+      "guid": "https://ici.radio-canada.ca/article/info/2306523/viande-cheval-provenance-tracabilite-inspection",
+      "link": "https://ici.radio-canada.ca/article/info/2306523/viande-cheval-provenance-tracabilite-inspection",
+      "title": "D’où vient notre viande de cheval?",
+      "excerpt": "Il est difficile de connaître l'historique des chevaux abattus pour leur viande au Canada.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chevaux-encan.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "744260d1b8667b7d",
+      "guid": "https://ici.radio-canada.ca/article/info/2306214/boissons-energisantes-jeunes-interdiction",
+      "link": "https://ici.radio-canada.ca/article/info/2306214/boissons-energisantes-jeunes-interdiction",
+      "title": "Fini les boissons énergisantes pour les jeunes de moins de 16 ans au Québec",
+      "excerpt": "La loi adoptée dans la foulée du reportage d'Enquête sur la mort de Zachary Miron est entrée en vigueur.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/la-vente-de-boissons-energisantes-sera-interdite-dans-la-province-de-quebec-au-jeunes-de-moins-de-16-ans-a-partir-de-demain-le-11-decembre-2026-sur-la-photo-red-bull-et-autres-produits-energisan-53256.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "b077c9859f79f843",
+      "guid": "https://ici.radio-canada.ca/article/info/2306516/mark-carney-narendra-modi-entente-inde-canada",
+      "link": "https://ici.radio-canada.ca/article/info/2306516/mark-carney-narendra-modi-entente-inde-canada",
+      "title": "Le grand rapprochement entre l’Inde et le Canada",
+      "excerpt": "Il y a quelques années à peine, un froid polaire s'installait entre les deux pays.",
+      "published": "2026-12-11T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-narendra-modi-g7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "97073d3e2a210818",
+      "guid": "https://ici.radio-canada.ca/article/info/2306491/jensen-huang-nvidia-controle-exportation-puces",
+      "link": "https://ici.radio-canada.ca/article/info/2306491/jensen-huang-nvidia-controle-exportation-puces",
+      "title": "Nvidia : Jensen Huang annonce un resserrement des contrôles à l’exportation des puces",
+      "excerpt": "Au cœur d'un scandale de sécurité nationale, le PDG de Nvidia témoignait pour la 3e fois devant des élus.",
+      "published": "2026-12-11T02:03:41.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "19944e13bd68473f",
+      "guid": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees",
+      "link": "https://ici.radio-canada.ca/article/info/2306583/google-accord-special-quebec-energie-centre-donnees",
+      "title": "Centres de données : Google a tenté de conclure un accord spécial avec le Québec",
+      "excerpt": "L’entreprise n'exclut pas d'aller ailleurs si la hausse tarifaire proposée est adoptée.",
+      "published": "2026-12-11T01:45:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-ordinateurs-ia-25725.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
       "id": "2cebfd1dfe71ce91",
       "guid": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause",
       "link": "https://ici.radio-canada.ca/article/info/2306548/consignaction-sorel-tracy-usine-projet-pause",

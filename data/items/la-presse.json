@@ -3,6 +3,116 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "17e123c6d4cc8aa3",
+      "guid": "840661bf26f53fee9534a53ba00e0f07",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-11/le-fil-politique/bilan-de-session-duhaime-se-demande-comment-financer-l-entretien-des-routes.php",
+      "title": "Le fil politique | Bilan de session : Duhaime se demande comment financer l’entretien des routes",
+      "excerpt": "Bienvenue dans Le fil politique de La Presse, alimenté par nos journalistes à Québec, Montréal et Ottawa. Retrouvez tout ce qu’il faut savoir : actualités de dernière heure, explications, bruits de coulisses et plus encore…",
+      "published": "2026-12-11T14:36:16.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d38de7709aeb3b2797818f69358d5fe0.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "ec15c397fa26e598",
+      "guid": "05e520283170368184b11c327548a32a",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-11/bresil/des-pieuvres-naines-vivent-dans-des-dechets.php",
+      "title": "Brésil | Des pieuvres naines vivent dans des déchets",
+      "excerpt": "Avec ses minuscules tentacules, une pieuvre naine tente de tirer vers elle un coquillage à l’intérieur de la bouteille où elle a élu domicile dans la baie de Rio de Janeiro, au Brésil.",
+      "published": "2026-12-11T13:39:31.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/5c73ae3b/c293bf6c68fb3f0a96ac094d2dc1afb8.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "d7b4f1473aefe67d",
+      "guid": "9eb0af830fc5396dae8a8ccf64223626",
+      "link": "https://www.lapresse.ca/actualites/2026-12-11/boissons-energisantes/l-interdiction-de-vente-aux-moins-de-16-ans-entre-en-vigueur.php",
+      "title": "Boissons énergisantes | L’interdiction de vente aux moins de 16 ans entre en vigueur",
+      "excerpt": "Les jeunes de moins de 16 ans ne peuvent plus se procurer des boissons énergisantes au Québec, alors qu’entre en vigueur vendredi une loi adoptée en juin dernier.",
+      "published": "2026-12-11T11:20:18.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/b66b03067ab33865b88bd66d548f46ee.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "e86b7e4338caac92",
+      "guid": "dd91d275878a34bcae7861dc08fe062f",
+      "link": "https://www.lapresse.ca/actualites/2026-12-11/la-revue-de-presse-de-paul-arcand/chiffres-flous-du-ministre-marceau-gicleurs-au-dessus-d-une-piscine-le-vin-n-ameliore-pas-la-sante-cardiaque.php",
+      "title": "La revue de presse de Paul Arcand | Chiffres flous du ministre Marceau, gicleurs au-dessus d’une piscine, le vin n’améliore pas la santé cardiaque",
+      "excerpt": "À l’occasion de sa revue de presse, vendredi, Paul Arcand réagit à la mise à jour économique du ministre québécois des Finances, Nicolas Marceau.",
+      "published": "2026-12-11T11:00:48.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/af5002d52e043fe692ad53450eec76e4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "06503b46e8e39263",
+      "guid": "bbc4c53f350a3fbba0ab7c109eef4fd4",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-11/mise-a-jour-economique/en-attendant-la-tempete.php",
+      "title": "Mise à jour économique | En attendant la tempête",
+      "excerpt": "Le retour au déficit zéro pourra être reporté d’une année, a annoncé le gouvernement péquiste dans sa mise à jour économique. Serait-ce un recul ? Peu importe. C’est mieux que de foncer vers un mur en se vantant d’avoir eu le courage de maintenir la direction promise.",
+      "published": "2026-12-11T11:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/14ee1466a0f039abaa3160308e9d1a65.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "cd82b3b06339159a",
+      "guid": "1994024b0e0732a3b36c69ceff24ccc9",
+      "link": "https://www.lapresse.ca/actualites/2026-12-11/ce-qu-on-suit-ce-vendredi/fin-de-session-parlementaire-frank-stronach-canadien.php",
+      "title": "Ce qu’on suit ce vendredi | Fin de session parlementaire, Frank Stronach, Canadien",
+      "excerpt": "Voici les évènements au programme aujourd’hui.",
+      "published": "2026-12-11T10:59:02.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/f734446fd4d03a23bbf3fa856ccc271a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "e768af62720b6322",
+      "guid": "2f892f78006f3af48f177d649d537bf9",
+      "link": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-11/transports-en-direct/rien-a-signaler.php",
+      "title": "Transports en direct | Rien à signaler",
+      "excerpt": "Quelque chose à signaler sur les routes ou sur les rails ? La Presse examine le réseau en cette heure de pointe matinale et précise la couleur des feux de circulation.",
+      "published": "2026-12-11T10:58:23.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/65a5fd9743f93a0fa68125e36181b657.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "78c0ceb172848360",
+      "guid": "3bc7601faabd3f2491f2bc7d24dd48fe",
+      "link": "https://www.lapresse.ca/actualites/environnement/2026-12-11/elles-l-ont-fait/une-friperie-s-attaque-a-ses-surplus-de-textiles.php",
+      "title": "Elles l’ont fait | Une friperie s’attaque à ses surplus de textiles",
+      "excerpt": "Avec l’accélération de la mode rapide, les friperies croulent sous les dons. Pour détourner de l’enfouissement des tonnes de tissus usés, troués ou salis, la directrice générale d’un organisme de Trois-Pistoles a lancé une collection de coussins, qui, espère-t-elle, n’est que le début d’un projet…",
+      "published": "2026-12-11T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/f279dba9a0f5336d8afcda2a253679b2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "abbbc3cb18d89111",
+      "guid": "28b22953304b34ac896f3a3245ab6c62",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-11/agression-sexuelle-a-longueuil/un-pediatre-prime-aurait-possiblement-fait-plusieurs-victimes.php",
+      "title": "Agression sexuelle à Longueuil | Un pédiatre primé aurait possiblement fait plusieurs victimes",
+      "excerpt": "Un médecin spécialisé dans les soins aux mineurs est accusé d’avoir agressé sexuellement une adolescente lors d’une consultation. Le Service de police de l’agglomération de Longueuil (SPAL) cherche maintenant à savoir si le docteur François Raymond a pu faire d’autres victimes au fil de sa carrière.",
+      "published": "2026-12-11T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/562099cacbb23e22b4aa6967ac7a6f9c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
+      "id": "f512f11a78ec97de",
+      "guid": "cedcdb1956133864ac240cafbbed1cef",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-11/espions-a-l-etranger/une-pratique-deja-bien-repandue.php",
+      "title": "Espions à l’étranger | Une pratique déjà bien répandue",
+      "excerpt": "Si nombre de pays possèdent leur propre service de renseignement extérieur depuis des décennies, le Canada vient de décider d’emboîter le pas, a annoncé le premier ministre Mark Carney jeudi. L’objectif ? Utiliser diverses méthodes pour collecter de l’information sur des menaces à la sécurité…",
+      "published": "2026-12-11T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/1b0acc01f7eb3cbf96ae58f573621490.jpg",
+      "type": "article",
+      "addedAt": "2026-12-11T15:00:26.357Z"
+    },
+    {
       "id": "0425c110ee044a82",
       "guid": "ba9128e3f3c0375bb59fe98b86eff761",
       "link": "https://www.lapresse.ca/actualites/politique/2026-12-10/certains-senateurs-menacent-de-voter-contre-c-39-si-le-projet-de-loi-n-est-pas-amende.php",
