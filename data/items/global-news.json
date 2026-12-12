@@ -3,6 +3,105 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "f4f69b2c01bd2804",
+      "guid": "https://globalnews.ca/?p=12189136",
+      "link": "https://globalnews.ca/news/12189136/calgary-mayor-farkas-budget-property-tax-police-spending/",
+      "title": "Calgary’s mayor defends budget spending while demanding ‘extraordinary results’ from police",
+      "excerpt": "Calgary mayor Jeromy Farkas said the 2027-30 budget aims to fix problems before they become emergencies and \"break the cycle of crisis.\"",
+      "published": "2026-12-12T03:26:51.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/farkas00000010.png",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "418414af412a36a9",
+      "guid": "https://globalnews.ca/?p=12187512",
+      "link": "https://globalnews.ca/the-curator/12187512/weekend-deals-worth-shopping-right-now/",
+      "title": "The Curator: Weekend deals worth shopping right now",
+      "excerpt": "From Simons and Aritzia to Reformation and more, your weekend shopping plans just got a whole lot better.",
+      "published": "2026-12-12T01:42:17.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/deals-8.png",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "ad779a58a045cd0a",
+      "guid": "https://globalnews.ca/?p=12189884",
+      "link": "https://globalnews.ca/news/12189884/the-state-of-personal-care-homes-in-manitoba-aging-population-and-infrastructure/",
+      "title": "The state of personal care homes in Manitoba: aging population and infrastructure",
+      "excerpt": "Manitobans are sounding the alarm for more personal care home beds and renovations to existing decades-old infrastructure as the baby boomer population ages.",
+      "published": "2026-12-12T00:48:54.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/PCH-WAIT-TIMES-3.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "db71bfb6ebb2c045",
+      "guid": "https://globalnews.ca/?p=12189902",
+      "link": "https://globalnews.ca/news/12189902/survivors-outraged-driver-fatal-burnaby-crash-community-sentence/",
+      "title": "Survivors outraged as driver in fatal Burnaby crash seeks community sentence",
+      "excerpt": "Two crash survivors are speaking out after learning the impaired driver who killed their friends may not spend time behind bars.",
+      "published": "2026-12-12T00:22:48.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/IMG_4543.jpeg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "7d3fa9f33abda515",
+      "guid": "https://globalnews.ca/video/12189958/9-year-sentence-for-man-who-sold-gun-to-teen-that-killed-edmonton-police-officers/",
+      "link": "https://globalnews.ca/news/12189959/edmonton-police-deaths-gun-dealer-sentenced/",
+      "title": "Gun dealer gets 9-year prison sentence in deaths of 2 Edmonton police officers",
+      "excerpt": "Dennis Okeymow was found guilty on 10 charges, including three counts of manslaughter and three counts of criminal negligence causing death in the Edmonton police tragedy.",
+      "published": "2026-12-11T23:40:08.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2023/03/TravisJordanBrettRyan.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "379ee934b406a811",
+      "guid": "https://globalnews.ca/?p=12189751",
+      "link": "https://globalnews.ca/news/12189751/south-surrey-community-band/",
+      "title": "When Surrey’s elementary band program was cut, a group of parents stepped up",
+      "excerpt": "With two experienced music teachers, parent volunteers and community support, the South Surrey Community Band was born.",
+      "published": "2026-12-11T23:02:22.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/surrey-band-project.png",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "b1665b2672db7316",
+      "guid": "https://globalnews.ca/?p=12189891",
+      "link": "https://globalnews.ca/news/12189891/milwaukee-mosque-shooting/",
+      "title": "Milwaukee mosque shooting a ‘targeted attack’, police say",
+      "excerpt": "The shooter died from his injuries after being taken to the hospital, Milwaukee Police Chief Jeffrey Norman said.",
+      "published": "2026-12-11T22:59:15.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Milwaukee-e1797029700736.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "8f527985173cfc13",
+      "guid": "https://globalnews.ca/?p=12189824",
+      "link": "https://globalnews.ca/news/12189824/edmonton-killarney-apartment-fire-driver-charges/",
+      "title": "Driver charged in north Edmonton apartment fire that killed elderly couple",
+      "excerpt": "Charges are pending against the driver of a car that crashed into an apartment building, rupturing a high-pressure gas line that exploded and set the property on fire in July 2026.",
+      "published": "2026-12-11T22:54:09.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/07/Photo-4.webp",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "a1841f83dc24f743",
+      "guid": "https://globalnews.ca/?p=12189506",
+      "link": "https://globalnews.ca/news/12189506/msvu-cybersecurity-interruption/",
+      "title": "Halifax university outage highlights growing cybersecurity pressures on IT departments",
+      "excerpt": "Mount Saint Vincent University says the school was not the victim of a cyberattack and the threat was not specific to MSVU, but action had to be taken immediately.",
+      "published": "2026-12-11T22:49:01.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/msvu.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
       "id": "a4bfd5fae8567275",
       "guid": "https://globalnews.ca/news/12188933/raptors-recall-kawhi-leonard-from-g-league/",
       "link": "https://globalnews.ca/news/12188933/raptors-recall-kawhi-leonard-from-g-league/",
