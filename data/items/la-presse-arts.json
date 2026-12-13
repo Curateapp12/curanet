@@ -3,6 +3,72 @@
   "sourceId": "la-presse-arts",
   "items": [
     {
+      "id": "794671d6939c2e23",
+      "guid": "99d89f12f3b0301594fd554123874209",
+      "link": "https://www.lapresse.ca/arts/litterature/2026-12-12/ce-que-la-presse-en-pense/nos-critiques-de-bandes-dessinees-d-ici-et-d-ailleurs.php",
+      "title": "Ce que La Presse en pense | Nos critiques de bandes dessinées d’ici et d’ailleurs",
+      "excerpt": "Parmi les bandes dessinées parues récemment, voici six titres qui ont retenu notre attention.",
+      "published": "2026-12-12T16:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/1034367f/3e006f8de2c43e659e0103f387b1567c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "493d38191611cd91",
+      "guid": "7b91b9c615143a129ec49e82e0b4a195",
+      "link": "https://www.lapresse.ca/arts/litterature/2026-12-12/autoportrait-melomane-de-marc-antoine-k-phaneuf/l-art-salvateur-de-ne-pas-s-encrouter-comme-melomane.php",
+      "title": "Autoportrait mélomane, de Marc-Antoine K. Phaneuf | L’art salvateur de ne pas s’encroûter comme mélomane",
+      "excerpt": "Dans Autoportrait mélomane, Marc-Antoine K. Phaneuf se raconte, une chanson à la fois.",
+      "published": "2026-12-12T14:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d5275bf03c9338fd9db749156deeb35c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "7f496d552f6c487e",
+      "guid": "0eb2ac9fcecf31eaa3ff57b777d22005",
+      "link": "https://www.lapresse.ca/arts/litterature/2026-12-12/revue-estuaire/50-ans-de-poesie-a-bout-de-bras.php",
+      "title": "Revue Estuaire | 50 ans de poésie à bout de bras",
+      "excerpt": "Assurer la survie d’une revue de poésie alors que le lectorat se fait de plus en plus rare, que les coûts d’impressions explosent et que l’aide gouvernementale stagne exige un grand dévouement. Mais les directrices d’Estuaire, le plus ancien périodique québécois consacré à la poésie, maintiennent…",
+      "published": "2026-12-12T13:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7e2e40138f7c332c947d9a94914a6aad.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "63316e237643dd82",
+      "guid": "367f2d75b2f6333eb1c685213f75d582",
+      "link": "https://www.lapresse.ca/arts/musique/2026-12-12/jay-uno/un-apres-concert-dans-le-metro.php",
+      "title": "Jay Uno | Un après-concert dans le métro",
+      "excerpt": "Depuis près de sept ans, la station de métro Lucien-L’Allier prend des allures de karaoké après les concerts du Centre Bell. Fidèle à son poste, saxophone aux lèvres, Jay Uno improvise sur les chansons de l’artiste à l’affiche pour capter l’attention des passants déjà festifs.",
+      "published": "2026-12-12T12:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/6f560200b33230a794396fbf4c3344bb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "f270e9a6e91adca7",
+      "guid": "681966b81ba2391e85775c334025ea2f",
+      "link": "https://www.lapresse.ca/arts/humour/2026-12-12/comme-les-mongols-a-baghdad/adib-alkhalidey-parle-de-paternite-de-poudre-et-de-ponts.php",
+      "title": "Comme les Mongols à Baghdad | Adib Alkhalidey parle de paternité, de poudre et de ponts",
+      "excerpt": "Dans Comme les Mongols à Baghdad, son sixième spectacle, Adib Alkhalidey parle de son insondable fatigue de papa, mais aussi de sa fatigue du racisme, une réalité face à laquelle ses enfants devront être outillés. Il réfléchit aussi au sens profond de la chanson Cocaïnomane de Vulgaires Machins.",
+      "published": "2026-12-12T11:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/2737785c/ad1003359fd73bfead899ce4f2fd5938.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "bf49b5d6174e93f2",
+      "guid": "e2428399c17439fcb73c1fff6ebcf8cf",
+      "link": "https://www.lapresse.ca/arts/arts-visuels/2026-12-12/moratoires-sur-les-acquisitions/les-reserves-des-musees-debordent.php",
+      "title": "Moratoires sur les acquisitions | Les réserves des musées débordent",
+      "excerpt": "Les entrepôts sont pleins et la conservation coûte cher : certaines institutions québécoises ont imposé un moratoire aux acquisitions pour mettre fin à l’ère de l’accumulation et commencent à se défaire de certaines œuvres. Un dossier de Stéphanie Bérubé",
+      "published": "2026-12-12T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/b583b5d002a43b369002918d6b2db0ca.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
       "id": "67cea7d0b163b486",
       "guid": "15e279b67ff8338ba72384f05f716a7c",
       "link": "https://www.lapresse.ca/arts/spectacles/2026-12-11/le-theatre-granada-doit-reduire-sa-capacite-en-raison-de-l-etat-du-batiment.php",

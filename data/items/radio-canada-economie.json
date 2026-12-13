@@ -3,6 +3,105 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "02b7816cec2eea4d",
+      "guid": "https://ici.radio-canada.ca/videos/1-10834231/recoltes-bois-au-ralenti-pour-prochaines-annees-en-outaouais",
+      "link": "https://ici.radio-canada.ca/videos/1-10834231/recoltes-bois-au-ralenti-pour-prochaines-annees-en-outaouais",
+      "title": "Les récoltes de bois au ralenti pour les prochaines années en Outaouais",
+      "excerpt": "Les possibilités de récolte forestière seront diminuées dans les cinq prochaines années au Québec. L'Outaouais est particulièrement touché avec une diminution de 33 % entre 2028 et 2033. Entrevue avec Michel Vincent, président du Conseil de l'industrie forestière du Québec.",
+      "published": "2026-12-12T23:55:39.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arbres-coupes-temiscouata-sepaq-parc-national.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "3cd003e9d69f04bc",
+      "guid": "https://ici.radio-canada.ca/article/info/2306982/movex-innovation-shawinigan-marche-militaire",
+      "link": "https://ici.radio-canada.ca/article/info/2306982/movex-innovation-shawinigan-marche-militaire",
+      "title": "Une PME de Shawinigan veut se tailler une place sur le marché militaire canadien",
+      "excerpt": "Le développement de l'équipement de Movex Innovation est fait en collaboration avec les Forces canadiennes.",
+      "published": "2026-12-12T23:37:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/movex-innovation-shawinigan-militaire.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "9d412b39c4eb72a2",
+      "guid": "https://ici.radio-canada.ca/article/info/2306999/microbrasserie-marche-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2306999/microbrasserie-marche-noel",
+      "title": "« Le 12 du 12, j’achète une 12 » : des microbrasseries veulent encourager l’achat local",
+      "excerpt": "Des microbrasseurs veulent stimuler l'achalandage avec l'initiative « le 12 du 12, j'achète une 12 ».",
+      "published": "2026-12-12T23:29:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/achat-local-microbrasserie-img3815.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "903dd09bc02a95e4",
+      "guid": "https://ici.radio-canada.ca/article/info/2306974/tempete-terre-neuve-pannes",
+      "link": "https://ici.radio-canada.ca/article/info/2306974/tempete-terre-neuve-pannes",
+      "title": "Le centre de Terre-Neuve reçoit sa première tempête de neige de la saison",
+      "excerpt": "Des milliers de personnes sont privées d’électricité.",
+      "published": "2026-12-12T22:53:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gander-tempete-neige-souffleuse.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "7dc21745a262cb52",
+      "guid": "https://ici.radio-canada.ca/article/info/2306964/cueillette-sapin-noel-neige-mauricie",
+      "link": "https://ici.radio-canada.ca/article/info/2306964/cueillette-sapin-noel-neige-mauricie",
+      "title": "La cueillette des sapins de Noël sans neige",
+      "excerpt": "Plusieurs attendaient la neige pour aller cueillir leur sapin.",
+      "published": "2026-12-12T21:27:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sapin-sapiniere-mauricie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "53f7c7f18eb23556",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sauve-qui-peut/segments/rattrapage/2552727/superaubaine-offre-pour-une-duree-limitee-commercants-disent-ils-verite",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sauve-qui-peut/segments/rattrapage/2552727/superaubaine-offre-pour-une-duree-limitee-commercants-disent-ils-verite",
+      "title": "Offre à durée limitée, quantités faibles… Les commerçants disent-ils la vérité?",
+      "excerpt": "Avec le magasinage des fêtes, la saison des achats en ligne bat son plein. Entre les grandes journées de rabais, comme le Vendredi fou ou le Cyberlundi, de nombreux marchands utilisent diverses tactiques de vente pour encourager l’achat, par exemple en indiquant qu’il ne reste que quelques…",
+      "published": "2026-12-12T20:29:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/achat-en-ligne-carte-credit-ordinateur-magasinage.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "5e1ba3a936f71d75",
+      "guid": "https://ici.radio-canada.ca/article/info/2306885/massif-sud-difficulte-financiere",
+      "link": "https://ici.radio-canada.ca/article/info/2306885/massif-sud-difficulte-financiere",
+      "title": "Le Massif du Sud promet d’ouvrir ses pistes, malgré ses difficultés financières",
+      "excerpt": "Les difficultés financières et l'incertitude se confirment pour la station de ski de Saint-Philémon.",
+      "published": "2026-12-12T13:40:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/massif-du-sud-8644.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "a4ffee8b094769bd",
+      "guid": "https://ici.radio-canada.ca/article/info/2306663/arnaques-fraude-festivites-noel-donnees-volees",
+      "link": "https://ici.radio-canada.ca/article/info/2306663/arnaques-fraude-festivites-noel-donnees-volees",
+      "title": "Gare aux arnaques sous le sapin : le Centre antifraude lance l’alerte",
+      "excerpt": "Certaines personnes cherchent à profiter de la générosité et de l’esprit de partage des gens.",
+      "published": "2026-12-12T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/arnaques-fraude-festivites-noel-donnees-volees-thunder-bay.png",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
+      "id": "be6ff214ef303ac3",
+      "guid": "https://ici.radio-canada.ca/article/info/2306730/incendie-magasin-jeu-jouets-fermeture-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2306730/incendie-magasin-jeu-jouets-fermeture-noel",
+      "title": "Un sinistre menace la survie d’un magasin de jouets de Repentigny juste avant les Fêtes",
+      "excerpt": "Un incendie s'est déclaré dans le commerce voisin, mais l'eau et la fumée ont causé d'importants dommages.",
+      "published": "2026-12-12T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/franc-jeu-magasin-jouets-fermeture-noel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-13T00:04:57.577Z"
+    },
+    {
       "id": "b08126de420a517c",
       "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/maison-makonnen/segments/rattrapage/2552029/comment-entretenir-nos-reves-dans-cette-economie",
       "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/maison-makonnen/segments/rattrapage/2552029/comment-entretenir-nos-reves-dans-cette-economie",
