@@ -3,6 +3,105 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "68dd5f9e59850f43",
+      "guid": "https://ici.radio-canada.ca/article/info/2307083/achat-local-hausse-ventes-haute-gaspesie-fetes-inflation",
+      "link": "https://ici.radio-canada.ca/article/info/2307083/achat-local-hausse-ventes-haute-gaspesie-fetes-inflation",
+      "title": "L’achat local a le vent dans les voiles en Haute-Gaspésie",
+      "excerpt": "Certains artisans et commerces de proximité enregistrent une hausse de leurs ventes frôlant les 10 %.",
+      "published": "2026-12-13T23:05:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/marche-local-a-sainte-anne-des-monts-petitmarch.jpg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "ad346cbff0942858",
+      "guid": "https://ici.radio-canada.ca/en-bref/90-18200/petrole-gaz-essence-prix-pompe-hausse-voiture",
+      "link": "https://ici.radio-canada.ca/en-bref/90-18200/petrole-gaz-essence-prix-pompe-hausse-voiture",
+      "title": "L’essence coûte-t-elle toujours et toujours plus cher?",
+      "excerpt": "Les ressources pétrolières se raréfient, le raffinage de l'essence est plus coûteux et la transition énergétique est à nos portes.",
+      "published": "2026-12-13T22:22:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/opep-barils-petrole-23165.jpg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "5abac13779ef976b",
+      "guid": "https://ici.radio-canada.ca/article/info/2307066/motoneigistes-relais-randonnee",
+      "link": "https://ici.radio-canada.ca/article/info/2307066/motoneigistes-relais-randonnee",
+      "title": "Fermeture du sentier de motoneige TQ 93 entre Saint-Ambroise et Saint-Charles-de-Bourget",
+      "excerpt": "Un droit d’accès sur une propriété privée n’a pas été renouvelé.",
+      "published": "2026-12-13T22:03:57.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sentier-motoneige-tq93.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "ca25ef1dd5592882",
+      "guid": "https://ici.radio-canada.ca/article/info/2307082/centre-ville-sherbrooke-magasinage-fetes-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2307082/centre-ville-sherbrooke-magasinage-fetes-noel",
+      "title": "Les Sherbrookois choisissent-ils le centre-ville pour leur magasinage des Fêtes?",
+      "excerpt": "Selon un commerçant, les affaires tournaient au ralenti en novembre, mais l'achalandage a repris en décembre.",
+      "published": "2026-12-13T21:42:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/rue-wellington-centre-ville-sherbrooke-noel-ruewellington3.png",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "0defb84b39a8dddf",
+      "guid": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts",
+      "link": "https://ici.radio-canada.ca/article/info/2307072/carburant-daniel-cote-gaspe-matane-sainte-anne-des-monts",
+      "title": "Daniel Côté dénonce un écart « injustifiable » de 25 ¢/L en Gaspésie",
+      "excerpt": "Le maire dénonce un écart « injustifiable » entre le prix de l'essence à Matane et celui affiché à Gaspé.",
+      "published": "2026-12-13T21:19:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/prix-du-carburant-a-gaspe-en-ce-dimanche-13-decembre-2026-gasp.jpg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "e85e15ff0dea3cd7",
+      "guid": "https://ici.radio-canada.ca/article/info/2307070/gaspillage-noel-fetes-cadeaux-edmonton",
+      "link": "https://ici.radio-canada.ca/article/info/2307070/gaspillage-noel-fetes-cadeaux-edmonton",
+      "title": "Gaspiller moins pendant le temps des Fêtes en quatre conseils",
+      "excerpt": "Edmonton cherche à sensibiliser ses résidents au gaspillage en cette période de l’année.",
+      "published": "2026-12-13T20:32:48.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fetes-noel-alberta.jpg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "265de5c02460117f",
+      "guid": "https://ici.radio-canada.ca/article/info/2307059/fin-booster-standard-journaux-locaux",
+      "link": "https://ici.radio-canada.ca/article/info/2307059/fin-booster-standard-journaux-locaux",
+      "title": "Fermeture de journaux en Saskatchewan : l’amertume et le chagrin des anciens propriétaires",
+      "excerpt": "Le Southwest Booster et le Shaunavon Standard vont cesser d’être publiés.",
+      "published": "2026-12-13T18:40:44.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leslie-et-ron-corrins.png",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "39d0287ab0b1f29c",
+      "guid": "https://ici.radio-canada.ca/article/info/2307036/pont-tunnel-montreal-lafontaine-longueuil",
+      "link": "https://ici.radio-canada.ca/article/info/2307036/pont-tunnel-montreal-lafontaine-longueuil",
+      "title": "Tunnel L.-H.-La Fontaine : deux voies ouvertes dans chaque direction à partir de lundi",
+      "excerpt": "L'ouverture complète des six voies du pont-tunnel est prévue pour l'été 2027.",
+      "published": "2026-12-13T15:53:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/le1518-pont-tunnel-louis-hippolyte-la-fontaine.jpg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
+      "id": "4cfafd15e0d3e2ec",
+      "guid": "https://ici.radio-canada.ca/videos/1-10834376/forestville-se-prepare-a-accueillir-son-nouveau-traversier",
+      "link": "https://ici.radio-canada.ca/videos/1-10834376/forestville-se-prepare-a-accueillir-son-nouveau-traversier",
+      "title": "Forestville se prépare à accueillir son nouveau traversier",
+      "excerpt": "La municipalité veut s'assurer que ses infrastructures peuvent accueillir les camionneurs qui pourront désormais emprunter la traverse.",
+      "published": "2026-12-13T15:09:01.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/perseas-traverse-rimouski-forestville-bateau-navire-journault-traversier-att8w9cppb7e33jdcsluc81dtg8lqfe5qtbl93ypo.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-14T05:03:40.064Z"
+    },
+    {
       "id": "936e6a89d6d95a0e",
       "guid": "https://ici.radio-canada.ca/article/info/2307032/pont-quebec-travaux-reparation",
       "link": "https://ici.radio-canada.ca/article/info/2307032/pont-quebec-travaux-reparation",
