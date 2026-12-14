@@ -3,6 +3,17 @@
   "sourceId": "conversation-canada-science",
   "items": [
     {
+      "id": "a26a32496037f16e",
+      "guid": "tag:theconversation.com,2011:article/297717",
+      "link": "https://theconversation.com/researchers-find-evidence-of-explosive-volcanic-eruptions-deep-in-the-pacific-297717",
+      "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
+      "excerpt": "Deep in the ocean, extreme pressure typically prevents explosive volcanic eruptions. We recovered rocks near the Challenger Deep that challenge this assumption.",
+      "published": "2026-12-14T17:14:18.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-14T22:34:11.535Z"
+    },
+    {
       "id": "1dd455110c574511",
       "guid": "tag:theconversation.com,2011:article/297036",
       "link": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
@@ -669,39 +680,6 @@
       "title": "Advertising is coming to AI chatbots — and it could influence the answers you get",
       "excerpt": "AI companies are turning to advertising to fund expensive systems. But commercial incentives could influence how answers are generated.",
       "published": "2026-09-16T16:49:18.000Z",
-      "thumbnail": null,
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "86c043680066cd1d",
-      "guid": "tag:theconversation.com,2011:article/291965",
-      "link": "https://theconversation.com/russian-team-misused-claude-ai-to-train-a-killer-drone-on-scraped-ukrainian-war-footage-291965",
-      "title": "Russian team ‘misused’ Claude AI to train a killer drone on scraped Ukrainian war footage",
-      "excerpt": "Visual footage — even that created by journalists and civilians to document conflict and hold nations accountable — can now become raw material for weapons development.",
-      "published": "2026-09-15T21:04:31.000Z",
-      "thumbnail": null,
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "bada442cc6106059",
-      "guid": "tag:theconversation.com,2011:article/284554",
-      "link": "https://theconversation.com/how-bacteria-hijack-viruses-to-shuffle-their-own-dna-284554",
-      "title": "How bacteria hijack viruses to shuffle their own DNA",
-      "excerpt": "Bacteria have transformed some viruses —&nbsp;now called gene-transfer agents — into a means of exchanging genetic material among themselves.",
-      "published": "2026-09-15T18:58:26.000Z",
-      "thumbnail": null,
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "5dcdc34b58a791af",
-      "guid": "tag:theconversation.com,2011:article/291240",
-      "link": "https://theconversation.com/ai-music-lawsuits-raise-questions-about-american-companies-and-canadian-arts-291240",
-      "title": "AI music lawsuits raise questions about American companies and Canadian arts",
-      "excerpt": "A recent survey of working musicians in Canada points to a growing discontent about AI in music, and points to how we could gain a music industry that allows Canadian music to flourish.",
-      "published": "2026-09-15T15:32:45.000Z",
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
