@@ -3,6 +3,50 @@
   "sourceId": "hospital-news",
   "items": [
     {
+      "id": "a581a6546220b12f",
+      "guid": "https://www.hospitalnews.com/?p=147369",
+      "link": "https://www.hospitalnews.com/canada-launches-10-million-initiative-to-put-healthcare-ai-to-the-test/",
+      "title": "Canada launches $10-million initiative to put healthcare AI to the test",
+      "excerpt": "New national evaluation lab will examine the safety, reliability and clinical value of artificial intelligence tools used in primary care. As artificial intelligence becomes increasingly integrated into healthcare, Canadian physicians face important questions about which technologies they can…",
+      "published": "2026-12-14T23:44:38.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "ef70b34659b0a17b",
+      "guid": "https://www.hospitalnews.com/?p=147364",
+      "link": "https://www.hospitalnews.com/how-clinical-resource-nurses-strengthen-frontline-patient-care/",
+      "title": "How clinical resource nurses strengthen frontline patient care",
+      "excerpt": "A Nova Scotia nursing initiative highlights the value of bedside mentorship, specialized expertise and professional support in complex healthcare environments. For nurses working in highly specialized hospital departments, having an experienced colleague available to provide guidance can be an…",
+      "published": "2026-12-14T23:37:41.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "61b1843e952dd944",
+      "guid": "https://www.hospitalnews.com/?p=147360",
+      "link": "https://www.hospitalnews.com/canadian-hospital-pioneers-incision-free-treatment-for-uterine-fibroids/",
+      "title": "Canadian hospital pioneers incision-free treatment for uterine fibroids",
+      "excerpt": "Hennick Humber Hospital introduces a new uterus-preserving treatment option for women living with symptomatic fibroids. Toronto’s Hennick Humber Hospital has announced a Canadian first in women’s healthcare, becoming the country’s first hospital to perform transcervical fibroid ablation using the…",
+      "published": "2026-12-14T23:31:46.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "691f31c488d623fb",
+      "guid": "https://www.hospitalnews.com/?p=147355",
+      "link": "https://www.hospitalnews.com/canadas-healthcare-workforce-is-growing-but-critical-staffing-gaps-remain/",
+      "title": "Canada’s healthcare workforce is growing, but critical staffing gaps remain",
+      "excerpt": "New national data reveal persistent workforce shortages in nursing, medical imaging and other essential healthcare professions despite increases in the number of healthcare professionals. Canada continues to face significant challenges in building a healthcare workforce capable of meeting the…",
+      "published": "2026-12-14T13:46:58.000Z",
+      "thumbnail": "https://www.hospitalnews.com/wp-content/uploads/2026/12/vacancies-1024x897.png",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
       "id": "f97f50f33c3c9f60",
       "guid": "https://www.hospitalnews.com/?p=147351",
       "link": "https://www.hospitalnews.com/could-wound-care-champions-help-prevent-pressure-injuries/",

@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "8b6143f6c902a360",
+      "guid": "https://ici.radio-canada.ca/article/info/2307229/demandes-centres-donnes-energie-nb",
+      "link": "https://ici.radio-canada.ca/article/info/2307229/demandes-centres-donnes-energie-nb",
+      "title": "12 centres de données proposés au N.-B. : Bathurst, Edmundston et Saint-André ciblées",
+      "excerpt": "Des entreprises proposent 12 projets dans sept communautés, selon Énergie NB.",
+      "published": "2026-12-15T11:36:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/projet-centre-donnees-voltagrid-lorneville-saint-jean-nb.png",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "91fa2feed9c87922",
+      "guid": "https://ici.radio-canada.ca/article/info/2307303/ccnb-bathurst-250-millions-financement",
+      "link": "https://ici.radio-canada.ca/article/info/2307303/ccnb-bathurst-250-millions-financement",
+      "title": "250 millions $ pour moderniser le CCNB de Bathurst",
+      "excerpt": "Le collège communautaire souhaite augmenter de 40 % sa capacité de formation à Bathurst.",
+      "published": "2026-12-14T23:19:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ccnb-bathurst-rue-du-college.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "396f345d52dc7f4a",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10835487/pourquoi-il-fait-plus-chaud-ces-jours-ci",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10835487/pourquoi-il-fait-plus-chaud-ces-jours-ci",
+      "title": "Pourquoi il fait plus chaud ces jours-ci?",
+      "excerpt": "Environnement Canada prévoit des températures bien au-dessus des moyennes de saison cette semaine. Comment expliquer ça? Une partie de la réponse est El Niño. Les précisions de Jules François.",
+      "published": "2026-12-14T23:01:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-el-nino-nouveau-brunswick-jules-francois.jpg",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "e4f11c388bb17bb2",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2555446/heure-pointe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2555446/heure-pointe",
+      "title": "L’héritage de Paul-Carmel Laporte au Madawaska",
+      "excerpt": "La Société historique du Madawaska reçoit le prix John Bragg, assorti d’une bourse de 50 000 $, pour mettre en lumière l'héritage méconnu de Paul-Carmel Laporte. Philippe Volpé, professeur d’histoire au campus d’Edmundston de l’Université de Moncton, détaille les différentes facettes de ce…",
+      "published": "2026-12-14T20:05:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paul-carmel-laporte-sculpture-arts-visuels-madawaska.png",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
       "id": "692e97597b73b61f",
       "guid": "https://ici.radio-canada.ca/article/info/2307327/projet-mine-sisson-ue",
       "link": "https://ici.radio-canada.ca/article/info/2307327/projet-mine-sisson-ue",
@@ -89,6 +133,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/norma-dube-presidente-association-aines-francophones-nb.jpg",
       "type": "article",
       "addedAt": "2026-12-14T22:34:11.535Z"
+    },
+    {
+      "id": "d24371c9c2d3102b",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-viree/segments/rattrapage/2555358/recensement-oiseaux-noel-a-memramcook",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-viree/segments/rattrapage/2555358/recensement-oiseaux-noel-a-memramcook",
+      "title": "Vingt ans à compter les oiseaux de Noël à Memramcook",
+      "excerpt": "Le recensement des oiseaux de Noël se déroule chaque année dans plusieurs communautés d’Amérique du Nord. À Memramcook, des équipes de citoyens sillonnent différents secteurs depuis près de 20 ans pour dénombrer les espèces observées. Yolande LeBlanc, compilatrice du recensement, présente cette…",
+      "published": "2026-12-14T14:10:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/recensement-noel-oiseaux-vallee-memramcook-45056.jpg",
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
     },
     {
       "id": "c25afb042eb0c91b",

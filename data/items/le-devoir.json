@@ -3,6 +3,259 @@
   "sourceId": "le-devoir",
   "items": [
     {
+      "id": "46fddd727908b0de",
+      "guid": "https://www.ledevoir.com/sports/1032626/famille-weston-engage-verser-122-7-millions-sports-canada",
+      "link": "https://www.ledevoir.com/sports/1032626/famille-weston-engage-verser-122-7-millions-sports-canada",
+      "title": "La famille Weston s’engage à verser 122,7 millions pour les sports au Canada",
+      "excerpt": "Plus de 83 millions permettront de soutenir huit sports d’hiver. Le rugby et le basketball auront aussi leur part.",
+      "published": "2026-12-15T16:21:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "8782eddec66db746",
+      "guid": "https://www.ledevoir.com/politique/quebec/1032623/groupes-aide-itinerants-font-entendre-commission-astous",
+      "link": "https://www.ledevoir.com/politique/quebec/1032623/groupes-aide-itinerants-font-entendre-commission-astous",
+      "title": "Des groupes d’aide aux itinérants se font entendre à la commission D’Astous",
+      "excerpt": "Plusieurs organismes communautaires témoignent à leur tour mardi des excès bureaucratiques qui compliquent leur travail.",
+      "published": "2026-12-15T16:02:45.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "938d8063665b2c4e",
+      "guid": "https://www.ledevoir.com/actualites/immigration/1032611/ministre-catherine-gentilcore-mise-demeure-avoir-reporte-plan-immigration",
+      "link": "https://www.ledevoir.com/actualites/immigration/1032611/ministre-catherine-gentilcore-mise-demeure-avoir-reporte-plan-immigration",
+      "title": "La ministre Catherine Gentilcore mise en demeure pour avoir reporté son plan d’immigration",
+      "excerpt": "L’avocat Maxime Lapointe veut éviter que des immigrants se retrouvent «dans le néant» jusqu’en février.",
+      "published": "2026-12-15T14:26:03.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "281547e3450203f0",
+      "guid": "https://www.ledevoir.com/politique/canada/1032608/entente-washington-necessitera-encore-travail-selon-carney",
+      "link": "https://www.ledevoir.com/politique/canada/1032608/entente-washington-necessitera-encore-travail-selon-carney",
+      "title": "Carney «regrette» l’absence du climat à l’ordre du jour du G20",
+      "excerpt": "Avant une entente commerciale avec les États-Unis, il reste du travail, estime-t-il, à moins d’un mois de nouveaux tarifs.",
+      "published": "2026-12-15T14:19:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "0a6b6861ebd6f69d",
+      "guid": "https://www.ledevoir.com/monde/ameriques/1032605/pres-300-morts-neuf-jours-operation-contre-gangs-haiti-selon-onu",
+      "link": "https://www.ledevoir.com/monde/ameriques/1032605/pres-300-morts-neuf-jours-operation-contre-gangs-haiti-selon-onu",
+      "title": "Près de 300 morts en neuf jours dans une opération contre les gangs en Haïti, selon l’ONU",
+      "excerpt": "L’offensive des autorités contre les gangs implantés à Carrefour, près de Port-au-Prince, fait couler beaucoup de sang.",
+      "published": "2026-12-15T14:06:46.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "62359abba7a7b0ec",
+      "guid": "https://www.ledevoir.com/economie/1032602/utilisez-vous-muse-nouvel-agent-ia-meta",
+      "link": "https://www.ledevoir.com/economie/1032602/utilisez-vous-muse-nouvel-agent-ia-meta",
+      "title": "Utilisez-vous Muse, le nouvel agent d’IA de Meta?",
+      "excerpt": "Vous aimeriez nous faire part de votre expérience avec cette intelligence artificielle? De vos craintes? Écrivez-nous!",
+      "published": "2026-12-15T14:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "1266832f430a6e8c",
+      "guid": "https://www.ledevoir.com/politique/canada/1032590/gouvernement-canada-presentera-excuses-innus-labrador",
+      "link": "https://www.ledevoir.com/politique/canada/1032590/gouvernement-canada-presentera-excuses-innus-labrador",
+      "title": "Le gouvernement du Canada présentera des excuses aux Innus du Labrador",
+      "excerpt": "Une commission d’enquête sur le parcours des Innus au sein du système de protection de l’enfance l’avait recommandé.",
+      "published": "2026-12-15T12:47:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "e6eba90af2db4565",
+      "guid": "https://www.ledevoir.com/economie/1032578/pilotes-porter-airlines-lancent-preavis-greve-72-heures",
+      "link": "https://www.ledevoir.com/economie/1032578/pilotes-porter-airlines-lancent-preavis-greve-72-heures",
+      "title": "Les pilotes de Porter Airlines lancent un préavis de grève de 72 heures",
+      "excerpt": "Les 920 syndiqués pourraient débrayer dès jeudi soir, mais les annulations de vols commenceraient plus tôt.",
+      "published": "2026-12-15T11:53:53.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "1bd933ae4e168dd3",
+      "guid": "https://www.ledevoir.com/economie/1032554/quebec-est-il-pret-tirer-profit-rearmement-canadien",
+      "link": "https://www.ledevoir.com/economie/1032554/quebec-est-il-pret-tirer-profit-rearmement-canadien",
+      "title": "Le Québec est-il prêt à tirer profit du réarmement canadien ?",
+      "excerpt": "Les gains ne peuvent pas être tenus pour acquis, préviennent deux récentes études.",
+      "published": "2026-12-15T10:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "25089a9cfd6853ef",
+      "guid": "https://www.ledevoir.com/lire/1032467/ia-immisce-concours-litteraires",
+      "link": "https://www.ledevoir.com/lire/1032467/ia-immisce-concours-litteraires",
+      "title": "L’IA s’immisce dans les concours littéraires",
+      "excerpt": "Des lauréats ont été accusés d’avoir utilisé l’intelligence artificielle générative. Comment éviter ce genre de situation?",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "37729106654a9ebd",
+      "guid": "https://www.ledevoir.com/opinion/idees/1032479/lutte-classes-appliquee-classes",
+      "link": "https://www.ledevoir.com/opinion/idees/1032479/lutte-classes-appliquee-classes",
+      "title": "La lutte des classes appliquée à nos classes",
+      "excerpt": "Pourquoi faut-il qu’une situation indigne comme celle de l’école de L’Étincelle fasse encore les manchettes?",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "3dfc0ead5ea0a9fc",
+      "guid": "https://www.ledevoir.com/opinion/libre-opinion/1032476/gens-affaires-canadiens-paieront-aussi-prix-espionnage",
+      "link": "https://www.ledevoir.com/opinion/libre-opinion/1032476/gens-affaires-canadiens-paieront-aussi-prix-espionnage",
+      "title": "Les gens d’affaires canadiens paieront aussi le prix de l’espionnage",
+      "excerpt": "Les entreprises devront tenir compte d’un nouveau paramètre : la réputation que leur vaudra leur pavillon canadien.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "3eeae3390cd06088",
+      "guid": "https://www.ledevoir.com/opinion/idees/1032482/si-nous-decidions-investir-durablement-justice",
+      "link": "https://www.ledevoir.com/opinion/idees/1032482/si-nous-decidions-investir-durablement-justice",
+      "title": "Et si nous décidions d’investir durablement dans la justice?",
+      "excerpt": "Lorsqu’elle est accessible, préventive, participative et collaborative, la justice peut agir en amont.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "64b5d7b3cfcfd1fc",
+      "guid": "https://www.ledevoir.com/culture/musique/1032497/jour-15-o-magnum-mysterium-voces8",
+      "link": "https://www.ledevoir.com/culture/musique/1032497/jour-15-o-magnum-mysterium-voces8",
+      "title": "Jour 15: «O Magnum Mysterium», Voces8",
+      "excerpt": "Chaque jour jusqu’au 24 décembre, une chanson à déballer pour invoquer l’esprit de Noël.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "66d09e2fd4aae4e2",
+      "guid": "https://www.ledevoir.com/opinion/editoriaux/1032473/canada-monde",
+      "link": "https://www.ledevoir.com/opinion/editoriaux/1032473/canada-monde",
+      "title": "Le Canada dans le monde",
+      "excerpt": "Puisque les intérêts du Canada priment, ils s’incarnent d’abord dans sa relation avec les États-Unis.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "7036184d0492df8b",
+      "guid": "https://www.ledevoir.com/opinion/chroniques/1032446/delicieux-cauchemar",
+      "link": "https://www.ledevoir.com/opinion/chroniques/1032446/delicieux-cauchemar",
+      "title": "Délicieux cauchemar",
+      "excerpt": "Ne passez pas à côté d’«Un an plus tard», un thriller si prenant qu’on le dévore à grande vitesse.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "aeaa67f2720f7cd3",
+      "guid": "https://www.ledevoir.com/politique/montreal/1032440/montreal-change-strategie-reduire-effectifs-arrondissements",
+      "link": "https://www.ledevoir.com/politique/montreal/1032440/montreal-change-strategie-reduire-effectifs-arrondissements",
+      "title": "Montréal change de stratégie pour réduire les effectifs dans les arrondissements",
+      "excerpt": "En juin, l’administration Martinez Ferrada a décrété l’abolition d’un poste vacant sur deux, avant de reculer en septembre.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "c2f675abb251bf3c",
+      "guid": "https://www.ledevoir.com/actualites/environnement/1032506/scientifiques-demandent-evaluation-independante-projet-carbonrun",
+      "link": "https://www.ledevoir.com/actualites/environnement/1032506/scientifiques-demandent-evaluation-independante-projet-carbonrun",
+      "title": "Des scientifiques demandent une évaluation «indépendante» du projet de CarbonRun",
+      "excerpt": "Une entreprise veut dissoudre jusqu’à 45 000 tonnes de calcaire par année dans le Saint-Maurice pour capter du carbone.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "d36c54e709f2c7ef",
+      "guid": "https://www.ledevoir.com/opinion/chroniques/1032527/sus-bureaucratie",
+      "link": "https://www.ledevoir.com/opinion/chroniques/1032527/sus-bureaucratie",
+      "title": "Sus à la bureaucratie",
+      "excerpt": "Comment déterminer qu’une mission de l’État n’est plus «fondamentale» et qu’un emploi peut être éliminé?",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "e291710554668151",
+      "guid": "https://www.ledevoir.com/economie/1032485/capitaux-minieres-benefice-logements-abordables",
+      "link": "https://www.ledevoir.com/economie/1032485/capitaux-minieres-benefice-logements-abordables",
+      "title": "Les capitaux des minières au bénéfice des logements abordables",
+      "excerpt": "À Val-d’Or, des immeubles destinés à loger des navetteurs deviendront des logements abordables dans 15 ans.",
+      "published": "2026-12-15T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "3e4a61525428dcd4",
+      "guid": "https://www.ledevoir.com/economie/techno/1032566/place-ia-ou-superintelligence-chere-trump-sommet-g20",
+      "link": "https://www.ledevoir.com/economie/techno/1032566/place-ia-ou-superintelligence-chere-trump-sommet-g20",
+      "title": "Place à l’IA, ou à la «superintelligence» chère à Trump au sommet du G20",
+      "excerpt": "Plusieurs dirigeants appellent à réguler l’IA, alors que Donald Trump préfère la laisser largement déréglementée.",
+      "published": "2026-12-15T04:24:29.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "9b58511a3deb4c31",
+      "guid": "https://www.ledevoir.com/economie/techno/1032563/pirates-exploitent-faille-microsoft-cibler-agences-americaines",
+      "link": "https://www.ledevoir.com/economie/techno/1032563/pirates-exploitent-faille-microsoft-cibler-agences-americaines",
+      "title": "Des pirates exploitent une faille de Microsoft pour cibler des agences américaines",
+      "excerpt": "Plus de 80 serveurs du gouvernement américain ont été compromis en environ 13 heures.",
+      "published": "2026-12-15T03:41:22.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "3e2b83a12d98a0de",
+      "guid": "https://www.ledevoir.com/economie/1032509/jour-ou-paul-martin-vaincu-deficits",
+      "link": "https://www.ledevoir.com/economie/1032509/jour-ou-paul-martin-vaincu-deficits",
+      "title": "Le jour où Paul Martin a vaincu les déficits",
+      "excerpt": "Les succès de l’ancien ministre des Finances ont reposé sur l’aide involontaire des provinces et des conservateurs.",
+      "published": "2026-12-15T00:23:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
       "id": "c0f1b53d8a0396fd",
       "guid": "https://www.ledevoir.com/politique/1032503/g20-aucun-signe-progres-entre-ottawa-washington",
       "link": "https://www.ledevoir.com/politique/1032503/g20-aucun-signe-progres-entre-ottawa-washington",
@@ -663,6 +916,17 @@
       "addedAt": "2026-12-13T00:04:57.577Z"
     },
     {
+      "id": "6d00d2026f430b20",
+      "guid": "https://www.ledevoir.com/lire/1031828/ne-mourez-pas-svp-partie-1",
+      "link": "https://www.ledevoir.com/lire/1031828/ne-mourez-pas-svp-partie-1",
+      "title": "Ne mourez pas, SVP – Partie 1",
+      "excerpt": "À l’approche des Fêtes, je veux écrire sur les artistes qui ont pensé à se suicider, mais qui ne l’ont pas fait.",
+      "published": "2026-12-12T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
       "id": "2ba2c8416ac35326",
       "guid": "https://www.ledevoir.com/monde/moyen-orient/1032023/je-veux-simplement-corps-fils-impossible-deuil-gaza",
       "link": "https://www.ledevoir.com/monde/moyen-orient/1032023/je-veux-simplement-corps-fils-impossible-deuil-gaza",
@@ -881,6 +1145,17 @@
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-12-12T07:43:02.302Z"
+    },
+    {
+      "id": "9eb61723de2053c8",
+      "guid": "https://www.ledevoir.com/culture/1032071/theatre-granada-doit-reduire-capacite-raison-etat-batiment",
+      "link": "https://www.ledevoir.com/culture/1032071/theatre-granada-doit-reduire-capacite-raison-etat-batiment",
+      "title": "Le Théâtre Granada doit réduire sa capacité en raison de l’état du bâtiment",
+      "excerpt": "La programmation de la salle devra être revue, mais la majorité des événements pourront être maintenus.",
+      "published": "2026-12-11T19:35:35.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
     },
     {
       "id": "4b3c24aa6e2e9cd9",

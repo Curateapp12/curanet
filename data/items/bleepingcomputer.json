@@ -3,6 +3,94 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "5ba57fb4012e04d1",
+      "guid": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "published": "2026-12-15T16:18:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "af19ba0e8c96608c",
+      "guid": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "excerpt": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "published": "2026-12-15T16:00:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "b5ee0d0d921da30f",
+      "guid": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "excerpt": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships…",
+      "published": "2026-12-15T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "c6540ec126c03928",
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "excerpt": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "published": "2026-12-15T11:14:19.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "8a136bc71d88d984",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "excerpt": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "published": "2026-12-15T09:54:27.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "25c4a64832dec183",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "excerpt": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "published": "2026-12-15T08:55:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "b45df9eb988083a7",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "excerpt": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "published": "2026-12-15T08:47:51.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "4941ee6ec4763a8e",
+      "guid": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "excerpt": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "published": "2026-12-15T07:29:12.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
       "id": "a0ba47e25fe0a8bf",
       "guid": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
