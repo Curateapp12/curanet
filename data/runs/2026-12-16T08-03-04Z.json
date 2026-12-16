@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "startedAt": "2026-12-16T08:03:04.060Z",
+  "finishedAt": "2026-12-16T08:03:08.203Z",
+  "totals": {
+    "sources": 60,
+    "fetched": 45,
+    "unchanged": 3,
+    "added": 470,
+    "pruned": 4,
+    "blocked": 0,
+    "errors": 5,
+    "skipped": 10
+  },
+  "sources": [
+    {
+      "id": "globe-and-mail-canada",
+      "result": "ok",
+      "added": 12,
+      "pruned": 0,
+      "ms": 370,
+      "error": null
+    },
+    {
+      "id": "global-news",
+      "result": "ok",
+      "added": 10,
+      "pruned": 0,
+      "ms": 114,
+      "error": null
+    },
+    {
+      "id": "the-tyee",
+      "result": "ok",
+      "added": 4,
+      "pruned": 0,
+      "ms": 278,
+      "error": null
+    },
+    {
+      "id": "globe-and-mail-politics",
+      "result": "ok",
+      "added": 2,
+      "pruned": 0,
+      "ms": 249,
+      "error": null
+    },
+    {
+      "id": "ctv-news-politics",
+      "result": "ok",
+      "added": 5,
+      "pruned": 0,
+      "ms": 312,
+      "error": null
+    },
+    {
+      "id": "national-observer",
+      "result": "ok",
+      "added": 2,
+      "pruned": 0,
+      "ms": 154,
+      "error": null
+    },
+    {
+      "id": "global-news-world",
+      "result": "ok",
+      "added": 2,
+      "pruned": 0,
+      "ms": 71,
+      "error": null
+    },
+    {
+      "id": "rabble",
+      "result": "ok",
+      "added": 3,
+      "pruned": 0,
+      "ms": 1848,
+      "error": null
+    },
+    {
+      "id": "national-post-opinion",
+      "result": "error",
+      "added": 0,
+      "pruned": 0,
+      "ms": 1004,
+      "error": "HTTP 404 Not Found"
+    },
+    {
+      "id": "halifax-examiner",
+      "result": "ok",
+      "added": 0,
+      "pruned": 0,
+      "ms": 311,
+      "error": null
+    },
+    {
+      "id": "winnipeg-free-press",
+      "result": "ok",
+      "added": 10,
+      "pruned": 0,
+      "ms": 320,
+      "error": null
+    },
+    {
+      "id": "calgary-herald",
+      "result": "error",
+      "added": 0,
+      "pruned": 0,
+      "ms": 563,
+      "error": "document is an HTML page, not a feed"
+    },
+    {
+      "id": "times-colonist",
+      "result": "ok",
+      "added": 19,
+      "pruned": 0,
+      "ms": 157,
+      "error": null
+    },
+    {
+      "id": "nunatsiaq-news",
+      "result": "error",
+      "added": 0,
+      "pruned": 0,
+      "ms": 100,
+      "error": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "id": "sootoday",
+      "result": "ok",
+      "added": 19,
+      "pruned": 0,
+      "ms": 128,
+      "error": null
+    },
+    {
+      "id": "radio-canada-a-la-une",
+      "result": "ok",
+      "added": 14,
+      "pruned": 0,
+      "ms": 219,
+      "error": null
+    },
+    {
+      "id": "le-devoir",
+      "result": "ok",
+      "added": 25,
+      "pruned": 0,
+      "ms": 121,
+      "error": null
+    },
+    {
+      "id": "la-presse",
+      "result": "ok",
+      "added": 7,
+      "pruned": 0,
+      "ms": 248,
+      "error": null
+    },
+    {
+      "id": "radio-canada-politique",
+      "result": "ok",
+      "added": 39,
+      "pruned": 0,
+      "ms": 269,
+      "error": null
+    },
+    {
+      "id": "pivot",
+      "result": "unchanged",
+      "added": 0,
+      "pruned": 0,
+      "ms": 227,
+      "error": null
+    },
+    {
+      "id": "noovo-info-international",
+      "result": "ok",
+      "added": 12,
+      "pruned": 0,
+      "ms": 481,
+      "error": null
+    },
+    {
+      "id": "le-devoir-opinion",
+      "result": "ok",
+      "added": 0,
+      "pruned": 0,
+      "ms": 10,
+      "error": null
+    },
+    {
+      "id": "radio-canada-acadie",
+      "result": "ok",
+      "added": 9,
+      "pruned": 0,
+      "ms": 239,
+      "error": null
+    },
+    {
+      "id": "journal-de-quebec",
+      "result": "ok",
+      "added": 24,
+      "pruned": 0,
+      "ms": 193,
+      "error": null
+    },
+    {
+      "id": "radio-canada-economie",
+      "result": "ok",
+      "added": 28,
+      "pruned": 0,
+      "ms": 210,
+      "error": null
+    },
+    {
+      "id": "la-presse-arts",
+      "result": "ok",
+      "added": 2,
+      "pruned": 0,
+      "ms": 133,
+      "error": null
+    },
+    {
+      "id": "radio-canada-sports",
+      "result": "ok",
+      "added": 11,
+      "pruned": 0,
+      "ms": 98,
+      "error": null
+    },
+    {
+      "id": "globe-and-mail-business",
+      "result": "ok",
+      "added": 14,
+      "pruned": 0,
+      "ms": 99,
+      "error": null
+    },
+    {
+      "id": "financial-post-investing",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "blocked since 2026-12-10T06:51:10.577Z"
+    },
+    {
+      "id": "globe-and-mail-personal-finance",
+      "result": "ok",
+      "added": 0,
+      "pruned": 0,
+      "ms": 97,
+      "error": null
+    },
+    {
+      "id": "the-logic",
+      "result": "ok",
+      "added": 0,
+      "pruned": 0,
+      "ms": 102,
+      "error": null
+    },
+    {
+      "id": "betakit",
+      "result": "ok",
+      "added": 3,
+      "pruned": 3,
+      "ms": 143,
+      "error": null
+    },
+    {
+      "id": "conversation-canada-science",
+      "result": "ok",
+      "added": 0,
+      "pruned": 1,
+      "ms": 161,
+      "error": null
+    },
+    {
+      "id": "spaceq",
+      "result": "ok",
+      "added": 2,
+      "pruned": 0,
+      "ms": 57,
+      "error": null
+    },
+    {
+      "id": "all-lit-up",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "blocked since 2026-11-18T21:55:06.640Z"
+    },
+    {
+      "id": "canadian-beats",
+      "result": "unchanged",
+      "added": 0,
+      "pruned": 0,
+      "ms": 124,
+      "error": null
+    },
+    {
+      "id": "the-hockey-news",
+      "result": "ok",
+      "added": 6,
+      "pruned": 0,
+      "ms": 208,
+      "error": null
+    },
+    {
+      "id": "canadian-soccer-daily",
+      "result": "ok",
+      "added": 5,
+      "pruned": 0,
+      "ms": 1009,
+      "error": null
+    },
+    {
+      "id": "3downnation",
+      "result": "ok",
+      "added": 7,
+      "pruned": 0,
+      "ms": 84,
+      "error": null
+    },
+    {
+      "id": "hospital-news",
+      "result": "unchanged",
+      "added": 0,
+      "pruned": 0,
+      "ms": 168,
+      "error": null
+    },
+    {
+      "id": "daily-hive-dished",
+      "result": "ok",
+      "added": 5,
+      "pruned": 0,
+      "ms": 96,
+      "error": null
+    },
+    {
+      "id": "vacay",
+      "result": "error",
+      "added": 0,
+      "pruned": 0,
+      "ms": 113,
+      "error": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "id": "the-narwhal",
+      "result": "ok",
+      "added": 0,
+      "pruned": 0,
+      "ms": 88,
+      "error": null
+    },
+    {
+      "id": "bbc-news",
+      "result": "ok",
+      "added": 28,
+      "pruned": 0,
+      "ms": 130,
+      "error": null
+    },
+    {
+      "id": "npr-politics",
+      "result": "ok",
+      "added": 4,
+      "pruned": 0,
+      "ms": 354,
+      "error": null
+    },
+    {
+      "id": "ars-technica",
+      "result": "ok",
+      "added": 6,
+      "pruned": 0,
+      "ms": 130,
+      "error": null
+    },
+    {
+      "id": "guardian-football",
+      "result": "ok",
+      "added": 6,
+      "pruned": 0,
+      "ms": 155,
+      "error": null
+    },
+    {
+      "id": "le-figaro",
+      "result": "ok",
+      "added": 17,
+      "pruned": 0,
+      "ms": 266,
+      "error": null
+    },
+    {
+      "id": "france-24",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "blocked since 2026-10-21T12:51:28.161Z"
+    },
+    {
+      "id": "tagesschau",
+      "result": "ok",
+      "added": 18,
+      "pruned": 0,
+      "ms": 822,
+      "error": null
+    },
+    {
+      "id": "el-pais",
+      "result": "ok",
+      "added": 86,
+      "pruned": 0,
+      "ms": 298,
+      "error": null
+    },
+    {
+      "id": "bleepingcomputer",
+      "result": "ok",
+      "added": 4,
+      "pruned": 0,
+      "ms": 292,
+      "error": null
+    },
+    {
+      "id": "yt-cbc-news",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-cbc-news-the-national",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-global-news",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-ctv-news",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-radio-canada-info",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-noovo-info",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "yt-tva-nouvelles",
+      "result": "skipped",
+      "added": 0,
+      "pruned": 0,
+      "ms": 0,
+      "error": "waiting for key"
+    },
+    {
+      "id": "national-post-entertainment",
+      "result": "error",
+      "added": 0,
+      "pruned": 0,
+      "ms": 545,
+      "error": "HTTP 404 Not Found"
+    }
+  ]
+}

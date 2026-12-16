@@ -3,6 +3,83 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "b2e1f08df33312a2",
+      "guid": "f0b11a4259ea3a15a6a56966237e160a",
+      "link": "https://www.lapresse.ca/actualites/2026-12-16/crise-de-l-itinerance-dans-le-metro-de-montreal/quebec-tend-la-main-a-la-stm.php",
+      "title": "Crise de l’itinérance dans le métro de Montréal | Québec tend la main à la STM",
+      "excerpt": "La ministre déléguée à la Santé mentale et aux Services sociaux Camille Pellerin-Forget s’engage à rencontrer les dirigeants de la Société de transport de Montréal (STM) « pour trouver des pistes de solution concrètes » à la suite des révélations de La Presse à l’effet que ses constables spéciaux…",
+      "published": "2026-12-16T05:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7e684ae81bf737be927f28c3661ceb8c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "6675cae3a18e3467",
+      "guid": "db3b38fc867c380490c078fdc5b39e44",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-15/une-serie-de-recommandations-pour-qu-ottawa-s-attaque-a-la-montee-de-la-haine.php",
+      "title": "Une série de recommandations pour qu’Ottawa s’attaque à la montée de la haine",
+      "excerpt": "Le Conseil consultatif sur les droits, l’égalité et l’inclusion du gouvernement fédéral a demandé à Ottawa de créer un comité de pilotage sur la lutte contre le racisme et d’organiser davantage de réunions pour faire face à la montée de la haine antisémite.",
+      "published": "2026-12-16T01:23:08.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d45232f1e17c38afa16f6e24d629888a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "6eb81c1ae0662762",
+      "guid": "c86b539b6372371eb1beb6ec935e3989",
+      "link": "https://www.lapresse.ca/actualites/environnement/2026-12-15/evenements-meteorologiques-de-2026/au-canada-une-annee-de-tous-les-extremes.php",
+      "title": "Évènements météorologiques de 2026 | Au Canada, une année de tous les extrêmes",
+      "excerpt": "L’année 2026 a été celle de tous les extrêmes, montre le classement annuel des 10 évènements météorologiques, dévoilé mardi par Environnement et Changement climatique Canada (ECCC). Si le Québec a été plutôt épargné, l’Ontario et l’Ouest canadien ont été fortement touchés.",
+      "published": "2026-12-16T00:15:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/0cc123bcfeb3348dbb612c59b19d8755.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "cb94d890c4d86b24",
+      "guid": "ba60ad99619638f8803eae0808a11a32",
+      "link": "https://www.lapresse.ca/actualites/2026-12-15/periodes-de-service-allongees/des-pilotes-se-disent-en-danger-en-raison-d-un-assouplissement-des-regles.php",
+      "title": "Périodes de service allongées | Des pilotes se disent en danger en raison d’un assouplissement des règles",
+      "excerpt": "La plus grande association de pilotes aériens au pays dénonce avec véhémence un nouvel assouplissement aux règles visant à prévenir la fatigue des pilotes, affirmant que la mesure d’Ottawa pourrait mettre la sécurité des passagers en péril.",
+      "published": "2026-12-15T22:20:50.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/4d68b539a71e3331a9782a5e8cf27303.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "d5f9114e4fef2d40",
+      "guid": "f96727e6951d399abf4676fd11d1a6ae",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-15/la-cheffe-nationale-de-l-apn-rend-hommage-a-paul-martin.php",
+      "title": "La cheffe nationale de l’APN rend hommage à Paul Martin",
+      "excerpt": "La cheffe nationale de l’Assemblée des Premières Nations (APN) a rendu hommage à l’ancien premier ministre Paul Martin, qu’elle décrit comme un dirigeant ayant ouvert les portes du pouvoir à toute une génération de jeunes autochtones.",
+      "published": "2026-12-15T22:08:29.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/1b1da829fc5e3da1aee250b0858528f3.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "c3c9c96c3bf03962",
+      "guid": "4eedd49a246336dc9c45192fdfb7d9b6",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-12-15/canada/le-nombre-de-personnes-ayant-beneficie-de-l-aide-medicale-a-mourir-a-augmente-de-8.php",
+      "title": "Canada | Le nombre de personnes ayant bénéficié de l’aide médicale à mourir a augmenté de 8 %",
+      "excerpt": "Le nombre de personnes ayant bénéficié d’une aide médicale à mourir a augmenté de plus de 8 % l’année dernière, selon un rapport annuel du gouvernement.",
+      "published": "2026-12-15T21:45:07.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/8443b6ecea3038a6a1c04b0fd022ac09.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "5dfb0e995772dc85",
+      "guid": "4de57104f964373b9da0b6912417444c",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-15/hausse-des-cyberattaques/ottawa-conseille-aux-canadiens-de-conserver-de-l-argent-comptant.php",
+      "title": "Hausse des cyberattaques | Ottawa conseille aux Canadiens de conserver de l’argent comptant",
+      "excerpt": "Les Canadiens devraient conserver de l’argent comptant et des copies papier de leurs documents en cas d’urgence. Le gouvernement fédéral tente de se prémunir contre des cyberattaques de plus en plus fréquentes et sophistiquées et il recommande à la population de le faire aussi.",
+      "published": "2026-12-15T20:40:46.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/8d8cc04b159530a098029739528c4aaf.jpg",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
       "id": "4f3aa1d583bf1686",
       "guid": "9f991841c5243e56a879e3417c7cfbcd",
       "link": "https://www.lapresse.ca/actualites/education/2026-12-15/etats-generaux-sur-l-education/l-enseignement-superieur-doit-etre-au-menu-selon-les-liberaux.php",

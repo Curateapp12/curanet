@@ -3,6 +3,116 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "e2e83d6df509022b",
+      "guid": "https://globalnews.ca/?p=12194100",
+      "link": "https://globalnews.ca/news/12194100/kelownas-top-cop-replaced/",
+      "title": "Kelowna’s top cop replaced following public dispute over policing resources",
+      "excerpt": "The city also requested a meeting with senior RCMP officials in B.C. following the publication of Goebel's op-ed.",
+      "published": "2026-12-16T04:41:11.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/goebel-dec-15.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "b1f69df0ae9afff9",
+      "guid": "https://globalnews.ca/?p=12194217",
+      "link": "https://globalnews.ca/news/12194217/bjorck-scores-shootout-winner-skinner-stands-tall-in-net-as-winnipeg-jets-edge-blues-2-1/",
+      "title": "Björck scores shootout winner, Skinner stands tall in net as Winnipeg Jets edge Blues 2-1",
+      "excerpt": "Alex Iafallo scored Winnipeg's lone goal in regulation, Viggo Björck scored the only goal in the shootout and Stuart Skinner made 34 saves in his first start in over a week.",
+      "published": "2026-12-16T04:04:02.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/CP177452067.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "2cdb435a5dc21832",
+      "guid": "https://globalnews.ca/?p=12194270",
+      "link": "https://globalnews.ca/news/12194270/laguardia-controllers-fired-air-canada-crash/",
+      "title": "2 air traffic controllers fired after deadly Air Canada crash at LaGuardia",
+      "excerpt": "Six air traffic controllers have been fired for timecard fraud after an ​investigation sparked by a deadly Air Canada ground collision at New York's LaGuardia airport ‌in March.",
+      "published": "2026-12-16T01:36:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/08/MTL-plane-crash-e1787863341324.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "62b67d2b2a5b0271",
+      "guid": "https://globalnews.ca/?p=12193298",
+      "link": "https://globalnews.ca/news/12193298/enmax-surprised-by-74m-city-of-calgary-contract-for-billing-services/",
+      "title": "Enmax ‘surprised’ by $74M City of Calgary contract for billing services",
+      "excerpt": "Enmax, which is owned by the City of Calgary, has handled billing since 2001 for several services like water, waste and stormwater, electricity, as well as garbage and recycling.",
+      "published": "2026-12-16T00:22:24.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/CITY-HALL-DUPLICATION-THUMBNAIL.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "3c578f54afbab7c8",
+      "guid": "https://globalnews.ca/?p=12194077",
+      "link": "https://globalnews.ca/news/12194077/icemakers-film-explores-challenges-of-making-outdoor-rinks-in-time-of-changing-climate/",
+      "title": "“Icemakers” film explores challenges of making outdoor rinks in time of changing climate",
+      "excerpt": "A Winnipeg-based filmmaker explores the dedication of these volunteers as well as the uncertain future thanks to our changing environment.",
+      "published": "2026-12-15T23:59:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2022/01/outdoor-rink-pic.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "a4480ef485584005",
+      "guid": "https://globalnews.ca/?p=12194087",
+      "link": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/",
+      "title": "Trump says U.S. will ‘probably’ make Canada deal as Carney says no progress",
+      "excerpt": "Earlier in the day, Prime Minister Mark Carney told reporters that the two countries were no closer to finalizing a new trade deal than they had been in China a month ago.",
+      "published": "2026-12-15T23:55:16.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/trump-carney-dec-15.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "d96a4e2075ca5bb1",
+      "guid": "https://globalnews.ca/?p=12194073",
+      "link": "https://globalnews.ca/news/12194073/stanley-park-storm-20-years/",
+      "title": "20 years since damaging storm levelled 41 hectares of Stanley Park forest",
+      "excerpt": "The storm that hit Stanley Park in 2006 was the third blast of strong winds to hit that week and it packed gusts of nearly 160 kilometres per hour — leveling 41 hectares of forest.",
+      "published": "2026-12-15T23:44:06.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2016/12/stanleyparkdamage.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "90f497b1073f2e8d",
+      "guid": "https://globalnews.ca/?p=12194112",
+      "link": "https://globalnews.ca/news/12194112/indigo-cyberattack/",
+      "title": "Indigo says some personal information accessed in recent cyberattack",
+      "excerpt": "Indigo says no financial or payment information was accessed and that it involved access to one of the website service providers.",
+      "published": "2026-12-15T23:26:10.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2024/05/20240524140532-df6657995972f42dab6055c9b00f9b5211ba53cb7008b746ab4b2f139004ff9a_8f6af6.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "f28edcb46e0942f7",
+      "guid": "https://globalnews.ca/?p=12193576",
+      "link": "https://globalnews.ca/the-curator/12193576/best-amazon-canada-christmas-gifts-under-100-that-will-arrive-before-christmas/",
+      "title": "The Curator: Best Amazon Canada gifts under $100 that will arrive before Christmas",
+      "excerpt": "From Summer Fridays and OUAI to JBL, UGG and more, these Amazon finds are worth adding to your shopping list.",
+      "published": "2026-12-15T23:14:30.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/gifts-under-100.png",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "a57ee12ff824b284",
+      "guid": "https://globalnews.ca/?p=12193838",
+      "link": "https://globalnews.ca/news/12193838/opp-seek-teenage-horse-and-buggy-driver-who-fled-ontario-crash/",
+      "title": "OPP seek teenage horse-and-buggy driver who allegedly fled crash in Ontario",
+      "excerpt": "Police say the buggy driver fled in an unknown direction shortly after the collision, while the horse ran into a nearby field.",
+      "published": "2026-12-15T23:10:42.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/MountForest-crash-OPP-Dec15.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
       "id": "2a1ae816a742afd6",
       "guid": "https://globalnews.ca/?p=12193233",
       "link": "https://globalnews.ca/news/12193233/hydro-quebec-data-centre-hike/",
