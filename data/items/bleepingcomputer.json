@@ -3,6 +3,94 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "d48dfdfb3e97620c",
+      "guid": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "published": "2026-12-16T18:15:05.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "b11e4ef71bd8d2d6",
+      "guid": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "published": "2026-12-16T16:46:07.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "bded8154ecec102d",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "published": "2026-12-16T15:28:51.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "d258602b7feeb718",
+      "guid": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "published": "2026-12-16T15:00:10.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "795c2344da1972c6",
+      "guid": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "published": "2026-12-16T13:01:09.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "caa85775738d75e6",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "published": "2026-12-16T10:54:04.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "a8fd15d0d40951bc",
+      "guid": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "published": "2026-12-16T09:34:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "cebddd228adceee1",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "published": "2026-12-16T08:29:14.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
       "id": "1a7483ef2441f018",
       "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
       "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
