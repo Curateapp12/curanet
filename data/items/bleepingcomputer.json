@@ -3,6 +3,72 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "2dd4c3192c332eab",
+      "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "excerpt": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "published": "2026-12-17T19:24:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "099115c88672f3f0",
+      "guid": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "excerpt": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "published": "2026-12-17T17:32:37.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "4c405e0a3b38b9bd",
+      "guid": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "excerpt": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "published": "2026-12-17T16:38:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "9620e9e43540e5d5",
+      "guid": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "excerpt": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "published": "2026-12-17T15:29:51.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "0a2deefea7204723",
+      "guid": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "excerpt": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "published": "2026-12-17T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "4c83a0ad4a3da12a",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "published": "2026-12-17T14:27:54.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
       "id": "6183de788c54d1c2",
       "guid": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
       "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
