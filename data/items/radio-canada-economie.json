@@ -3,6 +3,17 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "e79f211c1f82d217",
+      "guid": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees",
+      "link": "https://ici.radio-canada.ca/article/info/2307983/google-regie-energie-centre-donnees",
+      "title": "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données",
+      "excerpt": "Hydro-Québec fait valoir que ce nouveau tarif est nécessaire pour protéger les consommateurs.",
+      "published": "2026-12-17T03:35:42.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-5049.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T07:16:25.734Z"
+    },
+    {
       "id": "5a9a3a6d101522c0",
       "guid": "https://ici.radio-canada.ca/en-bref/1-10837679/catalogue-eaton-quand-employes-faisaient-vos-emplettes",
       "link": "https://ici.radio-canada.ca/en-bref/1-10837679/catalogue-eaton-quand-employes-faisaient-vos-emplettes",
@@ -100,6 +111,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-manitoba-perte-finances-secheresse.jpg",
       "type": "article",
       "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "47733783f932319e",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/ca-vaut-le-retour/segments/rattrapage/2557660/agriculture-une-nouvelle-production-oeufs-a-sainte-germaine-boule",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/ca-vaut-le-retour/segments/rattrapage/2557660/agriculture-une-nouvelle-production-oeufs-a-sainte-germaine-boule",
+      "title": "Un éleveur de bovins d’Abitibi-Ouest se lance dans la production d’œufs",
+      "excerpt": "À Saint-Germain-Boulay, le producteur bovin Alexandre Bégin se lance dans la production d’œufs.",
+      "published": "2026-12-16T22:10:45.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/poules-cage-installation-industrielle.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T07:16:25.734Z"
     },
     {
       "id": "8dac886f23cd8795",
