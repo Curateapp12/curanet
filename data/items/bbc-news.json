@@ -3,6 +3,248 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "f0062fbd7562e547",
+      "guid": "https://www.bbc.co.uk/news/articles/cry866qv85q1o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
+      "title": "What's in the prime minister's 10-year plan?",
+      "excerpt": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+      "published": "2026-12-17T14:24:29.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "7accc93d5140cd9b",
+      "guid": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "published": "2026-12-17T14:04:59.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "2ee5b77e099423a3",
+      "guid": "https://www.bbc.co.uk/news/articles/cqe8770kw60go#2",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "published": "2026-12-17T14:03:48.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "ad1c3c418fe4c3ce",
+      "guid": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o#5",
+      "link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o",
+      "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+      "excerpt": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+      "published": "2026-12-17T13:59:53.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b19/live/ec658650-fa20-11f1-a380-ff5aea4ad335.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "7619a5c6999f0fe4",
+      "guid": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#5",
+      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "excerpt": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "published": "2026-12-17T13:52:29.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "222ba50f0e5de3fb",
+      "guid": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o",
+      "title": "Flu warning ahead of Christmas parties",
+      "excerpt": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+      "published": "2026-12-17T13:38:04.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "a1a60620268e8a94",
+      "guid": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo#5",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo",
+      "title": "Jail and health board fined £460,000 over prisoner Covid death",
+      "excerpt": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
+      "published": "2026-12-17T13:23:20.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d645/live/92a2c890-d9d1-11f1-a701-fddedf244c16.png",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "3291bd54cd9e9490",
+      "guid": "https://www.bbc.co.uk/news/articles/cmx200le009lo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo",
+      "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+      "excerpt": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+      "published": "2026-12-17T13:23:16.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a233/live/f5728f30-fa1c-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "eff050d0308b67fe",
+      "guid": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo",
+      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+      "excerpt": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+      "published": "2026-12-17T13:22:47.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "83143fad5add5783",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#9",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o",
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "excerpt": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "published": "2026-12-17T13:17:53.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "9339b1419a606123",
+      "guid": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo#1",
+      "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo",
+      "title": "BBC presses PM following plan announcement",
+      "excerpt": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
+      "published": "2026-12-17T13:16:22.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b004/live/de06b690-fa22-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "dc639fe3eb8307a8",
+      "guid": "https://www.bbc.co.uk/news/articles/c63dgg42vll2o#5",
+      "link": "https://www.bbc.co.uk/news/articles/c63dgg42vll2o",
+      "title": "Man sentenced for punching celebrant at son's funeral",
+      "excerpt": "Gye Worthy was given a 24-month community order at Teesside Magistrates' Court.",
+      "published": "2026-12-17T12:59:44.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55fb/live/e621a600-fa18-11f1-a427-531c3da5830f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "2ed60d49219b3e0b",
+      "guid": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#2",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "excerpt": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "published": "2026-12-17T12:55:51.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "c7bfd98aae7b14e9",
+      "guid": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo#2",
+      "link": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo",
+      "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+      "excerpt": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
+      "published": "2026-12-17T12:42:13.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d89/live/6d9ae140-fa15-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "24944fc205b4b700",
+      "guid": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po#2",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po",
+      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
+      "excerpt": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
+      "published": "2026-12-17T12:34:02.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/588a/live/1fd48d60-f87d-11f1-8195-9b194497d3ab.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "cccc99d0081d110f",
+      "guid": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o",
+      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+      "excerpt": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+      "published": "2026-12-17T12:17:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e5f/live/ec92b600-fa0e-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "9cbd4e38622883e0",
+      "guid": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2",
+      "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo",
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "excerpt": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+      "published": "2026-12-17T11:41:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea37/live/5021b4d0-f967-11f1-aa4a-73337801dd7a.png",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "945737b728910f5a",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "excerpt": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "published": "2026-12-17T11:05:43.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "9169b5175a2bad2e",
+      "guid": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#9",
+      "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o",
+      "title": "McIlroy goes close to hole-in-one with putter",
+      "excerpt": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+      "published": "2026-12-17T10:44:15.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "8648e61c6537d01e",
+      "guid": "https://www.bbc.co.uk/news/articles/cmwy599l73edo#3",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "excerpt": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "published": "2026-12-17T10:07:16.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "9adb9d75d9ba28ef",
+      "guid": "https://www.bbc.co.uk/news/articles/ckqx554110xyo#5",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx554110xyo",
+      "title": "Man charged over 'targeted' hit-and-run death of social media influencer",
+      "excerpt": "Peter Yuill was a self-styled survivalist who posted videos on social media under the name Scottish Survival Expert.",
+      "published": "2026-12-17T08:34:06.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37f3/live/646e3d10-fa06-11f1-9bd3-41cc38a77406.png",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "14ba06aba1ee5ba2",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#3",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "excerpt": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+      "published": "2026-12-17T07:59:07.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
       "id": "05187d1f8e695c8e",
       "guid": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no#9",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no",
@@ -122,6 +364,28 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ace/live/8b170250-f9af-11f1-901a-adff8d55193b.jpg",
       "type": "article",
       "addedAt": "2026-12-17T07:16:25.734Z"
+    },
+    {
+      "id": "20332f047893b083",
+      "guid": "https://www.bbc.co.uk/news/videos/cqe877nn938no#5",
+      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "excerpt": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "published": "2026-12-17T01:51:07.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "310c31f0a90e05da",
+      "guid": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o#3",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "excerpt": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "published": "2026-12-17T01:28:36.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
     },
     {
       "id": "e5070266b58fd47a",
@@ -1323,6 +1587,17 @@
       "addedAt": "2026-12-15T16:47:06.990Z"
     },
     {
+      "id": "6ddf43b35b65bbe0",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News#7",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_audience_id=SS&at_bbc_team=BBC&at_brand=m0035y8g&at_campaign_type=owned&at_creation=News&at_format=image&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_mid=T9sTMMg6eG&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
+      "title": "Flood Ready: Are We Prepared?",
+      "excerpt": "England's flood future: the communities adapting to increasingly extreme weather.",
+      "published": "2026-12-14T23:10:33.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6338/live/084f1660-f940-11f1-a177-cdd300155b36.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
       "id": "d3c88d35cf68a049",
       "guid": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o#4",
       "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
@@ -2113,6 +2388,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
       "type": "article",
       "addedAt": "2026-12-13T13:25:28.551Z"
+    },
+    {
+      "id": "09feca1afc11c3ce",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC#8",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_audience_id=SS&at_bbc_team=BBC&at_brand=m0035mky&at_campaign_type=owned&at_format=image&at_link_title=Chris_Rea_at_the_BBC&at_mid=oPm8nUeBBY&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
+      "title": "Celebrating Chris Rea and his greatest hits",
+      "excerpt": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
+      "published": "2026-12-12T21:24:59.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b62e/live/892a1fa0-f7b0-11f1-8195-9b194497d3ab.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
     },
     {
       "id": "c4d1c8f685184853",

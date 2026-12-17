@@ -3,6 +3,50 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "6183de788c54d1c2",
+      "guid": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "published": "2026-12-17T13:24:48.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "d38ef773975dc9b6",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "excerpt": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "published": "2026-12-17T12:21:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "f5301bb035a0cab9",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "excerpt": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "published": "2026-12-17T11:19:46.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "94b0f5e33b2f4b61",
+      "guid": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "excerpt": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "published": "2026-12-17T10:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
       "id": "25817a02b56c0938",
       "guid": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",

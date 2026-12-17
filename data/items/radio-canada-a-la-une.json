@@ -3,6 +3,127 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "9315ecb879bbef78",
+      "guid": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+      "link": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+      "title": "Affaire Nvidia : le secrétaire au Commerce Howard Lutnick dans la ligne de mire des élus",
+      "excerpt": "L'audience publique, qui s'annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.",
+      "published": "2026-12-17T14:13:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/howard-lutnick-jeffrey-epstein.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "b167080d4f94e73a",
+      "guid": "https://ici.radio-canada.ca/article/info/2307604/canada-partenariats-ia-europe-inde-australie",
+      "link": "https://ici.radio-canada.ca/article/info/2307604/canada-partenariats-ia-europe-inde-australie",
+      "title": "IA : le Canada multiplie les alliances pour s’émanciper de la Silicon Valley",
+      "excerpt": "Le Canada a déjà signé des partenariats avec plusieurs pays européens, l'Inde et l'Australie.",
+      "published": "2026-12-17T13:55:41.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-donnees-serveurs-5049.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "31a5c881823b5cfe",
+      "guid": "https://ici.radio-canada.ca/article/info/2307977/quebec-plafonne-augmentation-droits-scolarite",
+      "link": "https://ici.radio-canada.ca/article/info/2307977/quebec-plafonne-augmentation-droits-scolarite",
+      "title": "Québec plafonne l’augmentation des droits de scolarité à 3 %",
+      "excerpt": "Le gouvernement devait agir à l’approche de l’expiration d’une loi adoptée en 2022.",
+      "published": "2026-12-17T11:03:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/universite-mcgill-montreal-automne-etudiant-ecole-enseignement-superieur-campus.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "0d0ae599401f34e1",
+      "guid": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
+      "link": "https://ici.radio-canada.ca/article/info/2307760/anne-nguyen-cv-ministre-diplomes",
+      "title": "La ministre Anne Nguyen a menti sur ses formations et expériences",
+      "excerpt": "Des CV consultés par Radio-Canada prouvent qu’elle a inventé des diplômes et des réalisations.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-bilan-de-session-pq-sur-la-photo-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-11-decembre-2026_11122026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat066.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "13ef08fbe23ce631",
+      "guid": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
+      "link": "https://ici.radio-canada.ca/article/info/2307944/consignaction-report-reseau-lieux-retour",
+      "title": "Consignaction : Québec repousse l’échéance pour atteindre 400 lieux de retour",
+      "excerpt": "L'organisme aura quatre mois de plus, soit jusqu'au 15 juillet, pour compléter son réseau.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/consignaction-retour-consigne-recuperatrices.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "41cb3571cecc8449",
+      "guid": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
+      "link": "https://ici.radio-canada.ca/article/info/2307909/mark-carney-strategies-2026-resultats-2027",
+      "title": "2026, année des « stratégies », 2027, année des résultats pour Carney?",
+      "excerpt": "Il reste encore au gouvernement Carney à cueillir les fruits de ses stratégies et plans.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/domestic-politics-51798.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "aabff5b2c1dac030",
+      "guid": "https://ici.radio-canada.ca/article/sports/2307906/la-perilleuse-intersaison-de-ferrari",
+      "link": "https://ici.radio-canada.ca/article/sports/2307906/la-perilleuse-intersaison-de-ferrari",
+      "title": "La périlleuse intersaison de Ferrari",
+      "excerpt": "Un peu moins de trois mois nous séparent (déjà) du début de la saison 2027 de formule 1.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ferrari-abou-dhabi-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "d7918029386e716e",
+      "guid": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
+      "link": "https://ici.radio-canada.ca/article/info/2307478/impression-3d-marches-noel-artisans-dragons",
+      "title": "L’impression 3D, l’IA et la contrefaçon s’incrustent dans les marchés d’artisans",
+      "excerpt": "Le Conseil des métiers d’art du Québec se questionne sur de possibles cas de plagiat.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dragons-impression-3d-marches-artisans-noel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "e55df98d1e9e73f0",
+      "guid": "https://ici.radio-canada.ca/article/info/2307938/violence-ecole-portrait-ministere-experte",
+      "link": "https://ici.radio-canada.ca/article/info/2307938/violence-ecole-portrait-ministere-experte",
+      "title": "Le portrait de la violence à l’école doit être manipulé avec prudence, selon une experte",
+      "excerpt": "Québec a rendu public un portrait détaillé des incidents de violence recensés dans les écoles québécoises.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/violence-ecole-augmentation-nouvelle-ecosse.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "f12144496c79ebcd",
+      "guid": "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud",
+      "link": "https://ici.radio-canada.ca/article/info/2307970/el-nino-secheresse-pacifique-sud",
+      "title": "El Niño provoque une sécheresse exceptionnelle dans le Pacifique Sud",
+      "excerpt": "Deux millions de personnes ont besoin d’aide humanitaire dans cette région du monde.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/secheresse-el-nino-fidji-pacifique.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
+      "id": "f1cfe074ccb9e72c",
+      "guid": "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
+      "link": "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
+      "title": "Les supermarchés en état d’alerte face aux cyberattaques",
+      "excerpt": "Des pirates ont fait augmenter la température de réfrigérateurs en Europe cet automne.",
+      "published": "2026-12-17T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/comptoir-viandes-epicerie-refrigerateur.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
+    },
+    {
       "id": "b4bd115b9725bbfd",
       "guid": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein",
       "link": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein",
@@ -34,6 +155,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/ottawa-a-recommande-mardi-aux-canadiens-de-conserver-de-largent-liquide-ou-de-prevoir-une-trousse-durgence-pour-etre-prepares-aux-cyberattaques-liasse-de-billets-de-20-dollars-canadiens-et-de-ca-91954.jpg",
       "type": "article",
       "addedAt": "2026-12-17T07:16:25.734Z"
+    },
+    {
+      "id": "b3c33472bb83671b",
+      "guid": "https://ici.radio-canada.ca/article/info/2307952/conduite-dangereuse-policier-moto-quebec",
+      "link": "https://ici.radio-canada.ca/article/info/2307952/conduite-dangereuse-policier-moto-quebec",
+      "title": "Policier happé : 45 mois de prison pour un chauffard qui a tenté 141 fois son examen",
+      "excerpt": "L'automobiliste de 72 ans a gravement blessé un policier à moto près du Centre Vidéotron en 2025.",
+      "published": "2026-12-16T23:15:37.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/police-quebec-spvq-generique-moto.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-17T14:25:36.005Z"
     },
     {
       "id": "ee05bc1fbc833bf1",
