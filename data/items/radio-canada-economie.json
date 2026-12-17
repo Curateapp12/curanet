@@ -3,6 +3,160 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "5a9a3a6d101522c0",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10837679/catalogue-eaton-quand-employes-faisaient-vos-emplettes",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10837679/catalogue-eaton-quand-employes-faisaient-vos-emplettes",
+      "title": "Catalogue Eaton : quand des employés faisaient vos emplettes",
+      "excerpt": "Le premier catalogue Eaton de 1887-1888 était en noir et blanc et sans illustration. Le personnel préparait les commandes qu’il recevait par lettre.",
+      "published": "2026-12-17T00:43:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/episodique/16x9/catalogue-eaton-1887-1888.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "1a480750cf94526b",
+      "guid": "https://ici.radio-canada.ca/article/info/2307941/elevage-boivin-agriculture-ragueneau-manicouagan",
+      "link": "https://ici.radio-canada.ca/article/info/2307941/elevage-boivin-agriculture-ragueneau-manicouagan",
+      "title": "Un nouveau projet pour élever 100 bœufs à Ragueneau",
+      "excerpt": "L’entreprise derrière ce projet embryonnaire amorce cet hiver une première phase de tests.",
+      "published": "2026-12-17T00:34:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/riviera-boivin-boeufs-ragueneau.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "1d336c71b7ba78fb",
+      "guid": "https://ici.radio-canada.ca/article/info/2307871/logmax-causapscal-quincaillerie-centre-commercial",
+      "link": "https://ici.radio-canada.ca/article/info/2307871/logmax-causapscal-quincaillerie-centre-commercial",
+      "title": "Causapscal aura de nouveau une quincaillerie",
+      "excerpt": "La ville n’avait plus ce service depuis près de trois ans, soit depuis la fermeture du BMR.",
+      "published": "2026-12-17T00:33:46.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logmax-causapscal-machinerie-foresterie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "f96d41746ba209f6",
+      "guid": "https://ici.radio-canada.ca/article/info/2307958/nucleaire-ontario-darlington-reacteurs-modulaires",
+      "link": "https://ici.radio-canada.ca/article/info/2307958/nucleaire-ontario-darlington-reacteurs-modulaires",
+      "title": "Le nucléaire, un nouveau moteur économique pour le Sud de l’Ontario?",
+      "excerpt": "L’expansion du nucléaire ouvre de nouveaux marchés, mais les coûts de cette stratégie soulèvent des critiques.",
+      "published": "2026-12-17T00:07:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/darlington-centrale-nucleaire-ontario-reacteurs.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "4967768648d96523",
+      "guid": "https://ici.radio-canada.ca/videos/1-10837626/un-nouveau-projet-pour-elever-100-boeufs-a-ragueneau",
+      "link": "https://ici.radio-canada.ca/videos/1-10837626/un-nouveau-projet-pour-elever-100-boeufs-a-ragueneau",
+      "title": "Un nouveau projet pour élever 100 bœufs à Ragueneau",
+      "excerpt": "Un nouveau projet d’élevage bovin voit le jour sur la Côte-Nord. À Ragueneau, trois entrepreneurs se sont donné l’objectif d’élever 100 bêtes d’ici deux ans.",
+      "published": "2026-12-16T23:30:04.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/riviera-boivin-boeufs-ragueneau-8214.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "506bb663a4455bb7",
+      "guid": "https://ici.radio-canada.ca/videos/1-10837623/causapscal-aura-nouveau-une-quincaillerie",
+      "link": "https://ici.radio-canada.ca/videos/1-10837623/causapscal-aura-nouveau-une-quincaillerie",
+      "title": "Causapscal aura de nouveau une quincaillerie",
+      "excerpt": "Un investissement de 3 millions de dollars permettra à Causapscal de retrouver un service de quincaillerie d’ici mai 2027.",
+      "published": "2026-12-16T23:29:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logmax-causapscal-machinerie-foresterie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "82cfa364e69168fe",
+      "guid": "https://ici.radio-canada.ca/article/info/2307839/aeroport-calgary-record-millions-passagers",
+      "link": "https://ici.radio-canada.ca/article/info/2307839/aeroport-calgary-record-millions-passagers",
+      "title": "L’aéroport de Calgary franchit le cap des 20 millions de passagers en 2026",
+      "excerpt": "L'aéroport anticipe déjà un autre record en 2027.",
+      "published": "2026-12-16T23:24:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/retards-areoport-calgary-problemes-reseau-2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "07bdb86d2de8c573",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557798/comprendre-alliances-commerciales",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2557798/comprendre-alliances-commerciales",
+      "title": "Accord Canada-Inde : qu’est-ce que ça change réellement?",
+      "excerpt": "Dans le cadre du segment hebdomadaire Comprendre, C’est encore mieux l’après-midi s’est intéressé aux alliances commerciales et leurs implications au niveau des marchés internationaux. Pour décortiquer l’enjeu, Yan Cimon, professeur de stratégie à la Faculté des sciences de l’administration de…",
+      "published": "2026-12-16T23:08:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/poignee-main.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "4990ca6a4fa2a0c6",
+      "guid": "https://ici.radio-canada.ca/article/info/2307942/hydro-manitoba-facture-impayee",
+      "link": "https://ici.radio-canada.ca/article/info/2307942/hydro-manitoba-facture-impayee",
+      "title": "Des milliers de foyers n’ont pas payé leurs factures d’électricité au Manitoba",
+      "excerpt": "Environ 35 000 clients résidentiels d’Hydro-Manitoba sont en retard de plus de 60 jours sur leurs factures.",
+      "published": "2026-12-16T22:19:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-manitoba-perte-finances-secheresse.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "8dac886f23cd8795",
+      "guid": "https://ici.radio-canada.ca/article/info/2307872/manque-employes-arenas-rdl",
+      "link": "https://ici.radio-canada.ca/article/info/2307872/manque-employes-arenas-rdl",
+      "title": "Un manque de main d’œuvre dans les arénas de Rivière-du-Loup",
+      "excerpt": "Faute de personnel suffisant, la Ville a recours à une main-d'œuvre externe à certains moments de l'année.",
+      "published": "2026-12-16T21:09:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/albatros-college-notre-dame-de-riviere-du-loup.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "b972645e42a51865",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/segments/rattrapage/2557008/aujourd-hui-histoire-catalogue-temoin-evolution-notre-societe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/segments/rattrapage/2557008/aujourd-hui-histoire-catalogue-temoin-evolution-notre-societe",
+      "title": "Le catalogue, témoin de l’évolution de notre société de consommation",
+      "excerpt": "Le catalogue nous rappelle de beaux souvenirs. En le feuilletant, bien des gens ont passé des heures à rêver et à espérer les cadeaux de Noël. L’historienne Joanne Burgess raconte de quelle façon cet outil commercial est lié à l’arrivée du transport moderne et au développement des régions au Canada.",
+      "published": "2026-12-16T20:35:42.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/catalogue-dupuis-freres.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "3e464450dd4b5467",
+      "guid": "https://ici.radio-canada.ca/article/info/2307864/alcool-neutre-residus-laitiers-kingsey-falls",
+      "link": "https://ici.radio-canada.ca/article/info/2307864/alcool-neutre-residus-laitiers-kingsey-falls",
+      "title": "De l’alcool neutre produit à Kingsey Falls à partir de résidus laitiers",
+      "excerpt": "Ce liquide est notamment utilisé par l’industrie acéricole pour désinfecter ses équipements.",
+      "published": "2026-12-16T19:52:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/volothanol-alcool-neutre-distillerie.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "aad1390c84da1db6",
+      "guid": "https://ici.radio-canada.ca/article/info/2307842/action-justice-norvege-equinor-bay-du-nord",
+      "link": "https://ici.radio-canada.ca/article/info/2307842/action-justice-norvege-equinor-bay-du-nord",
+      "title": "Un litige en Norvège pourrait contrecarrer le projet Bay du Nord",
+      "excerpt": "Deux groupes environnementaux souhaitent bloquer tout nouveau projet proposé par la pétrolière Equinor.",
+      "published": "2026-12-16T19:45:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bay-du-nord-equinor.png",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "e7e7b4dbf35d4d45",
+      "guid": "https://ici.radio-canada.ca/en-bref/90-18242/hotel-chicoutimi-siml-couture",
+      "link": "https://ici.radio-canada.ca/en-bref/90-18242/hotel-chicoutimi-siml-couture",
+      "title": "Après trois générations, Le Montagnais change de mains",
+      "excerpt": "L’hôtel Le Montagnais, sur le boulevard Talbot à Chicoutimi, passe aux mains de SIML, un groupe immobilier établi à Québec.",
+      "published": "2026-12-16T18:28:41.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-le-montagnais-61455.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
       "id": "86a88a73dd56bce7",
       "guid": "https://ici.radio-canada.ca/article/info/2307803/residences-rouyn-etudiants-familles-finances",
       "link": "https://ici.radio-canada.ca/article/info/2307803/residences-rouyn-etudiants-familles-finances",
@@ -34,6 +188,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/calila-tardif-vignette-vv.png",
       "type": "article",
       "addedAt": "2026-12-16T18:55:54.904Z"
+    },
+    {
+      "id": "c68c105a8cd4794f",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-cafe-show/segments/rattrapage/2557518/que-signifie-baisse-prix-a-pompe-pour-economie-canadienne",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/le-cafe-show/segments/rattrapage/2557518/que-signifie-baisse-prix-a-pompe-pour-economie-canadienne",
+      "title": "L’impact économique de la baisse du prix du carburant",
+      "excerpt": "En entrevue au Café show mercredi, Charles St-Arnaud, économiste en chef chez Servus Credit Union, rappelle que le prix du baril de pétrole a augmenté en 2026, ce qui a réduit les prix à la pompe.",
+      "published": "2026-12-16T15:06:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/un-homme-fait-le-plein-dessence-dans-une-station-service-du-centre-ville-de-vancouver-le-13-aout-2024-65823.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
     },
     {
       "id": "8e46b400451301c1",

@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "4056d928d441b472",
+      "guid": "https://ici.radio-canada.ca/article/info/2307815/terrains-sports-robertville-belle-baie",
+      "link": "https://ici.radio-canada.ca/article/info/2307815/terrains-sports-robertville-belle-baie",
+      "title": "De nouvelles installations sportives et récréatives à Robertville",
+      "excerpt": "De nouvelles installations sportives et récréatives vont être construites à Robertville.",
+      "published": "2026-12-16T23:27:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/robertville.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "d0751ad94ce46910",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10837583/cyberattaque-comment-se-preparer",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10837583/cyberattaque-comment-se-preparer",
+      "title": "Cyberattaque : comment se préparer?",
+      "excerpt": "Ottawa recommande aux Canadiens de garder de l’argent liquide et d’avoir une trousse d’urgence en cas de cyberattaque. Jules François explique.",
+      "published": "2026-12-16T23:03:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/j23wb-cyberattaque-piratage-copie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "66ae6ce2897b67e0",
+      "guid": "https://ici.radio-canada.ca/article/info/2307841/motel-6-moncton-province-logements",
+      "link": "https://ici.radio-canada.ca/article/info/2307841/motel-6-moncton-province-logements",
+      "title": "Itinérance : peu de détails sur un projet de logement dans un ancien motel à Moncton",
+      "excerpt": "Le néon de l’ancien Motel 6 de Moncton est éteint, mais l'établissement pourrait bientôt afficher complet.",
+      "published": "2026-12-16T22:03:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/motel-6-moncton-route-6-bar.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "819507bf8ef26bd8",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2557667/heure-pointe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2557667/heure-pointe",
+      "title": "Recensement des oiseaux de Noël : des bénévoles scrutent le ciel acadien",
+      "excerpt": "Le recensement des oiseaux de Noël bat son plein jusqu'au 5 janvier. Dans le sud-est du Nouveau-Brunswick, l'organisme Les ami.e.s de la nature du sud-est du Nouveau-Brunswick ratisse un cercle de 24 kilomètres le 20 décembre pour documenter les populations aviaires. Guylaine Jean-Gagnon…",
+      "published": "2026-12-16T20:05:37.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/recensement-noel-oiseaux-vallee-memramcook.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "e2f76c474c707e93",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10837357/comment-bien-recycler-dans-temps-fetes",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10837357/comment-bien-recycler-dans-temps-fetes",
+      "title": "Comment bien recycler dans le temps des Fêtes?",
+      "excerpt": "Papier d’emballage, décorations de Noël, bouteille de vin... Qu’est-ce qui va au recyclage et qu’est-ce qui prend le chemin des poubelles. Sabrina Desnoyers explique.",
+      "published": "2026-12-16T19:57:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sabrina-desnoyers-sens-large-recyclage.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "839a8fde47518503",
+      "guid": "https://ici.radio-canada.ca/article/info/2307779/universite-moncton-programme-complets-edmundston-shippagan",
+      "link": "https://ici.radio-canada.ca/article/info/2307779/universite-moncton-programme-complets-edmundston-shippagan",
+      "title": "Nouvelle étape franchie pour des baccalauréats complets à Edmundston et à Shippagan",
+      "excerpt": "Le projet de loi modifiant la Loi sur l’Université de Moncton a reçu la sanction royale.",
+      "published": "2026-12-16T18:57:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-universite-moncton-edmundston.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
       "id": "960c474a5883fed1",
       "guid": "https://ici.radio-canada.ca/article/info/2307739/theatre-restigouche-ecole-roland-pepin",
       "link": "https://ici.radio-canada.ca/article/info/2307739/theatre-restigouche-ecole-roland-pepin",
@@ -133,6 +199,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/art-de-vivre/16x9/cadeaux-noel-achats-locaux-fetes.jpg",
       "type": "article",
       "addedAt": "2026-12-16T08:03:04.060Z"
+    },
+    {
+      "id": "0119e7ef80488f88",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-viree/segments/rattrapage/2556097/rencontre-avec-club-fleurs-et-jardins-dieppe",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-grande-viree/segments/rattrapage/2556097/rencontre-avec-club-fleurs-et-jardins-dieppe",
+      "title": "Le Club de fleurs et jardins de Dieppe reprend vie après une pause",
+      "excerpt": "Après une interruption de quelques années, le Club de fleurs et jardins de Dieppe relance ses activités mensuelles depuis septembre. L'organisme réunit des jardiniers de tous niveaux et de toutes générations pour échanger des semences et partager des astuces.",
+      "published": "2026-12-15T14:09:06.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/club-fleurs-jardins-dieppe-roses-atelier.png",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
     },
     {
       "id": "e43de9920cf79645",

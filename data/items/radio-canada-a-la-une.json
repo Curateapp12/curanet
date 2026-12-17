@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "ee05bc1fbc833bf1",
+      "guid": "https://ici.radio-canada.ca/article/info/2307921/incident-cybersecurite-alberta-gouvernement",
+      "link": "https://ici.radio-canada.ca/article/info/2307921/incident-cybersecurite-alberta-gouvernement",
+      "title": "Le gouvernement albertain répond à une faille de cybersécurité",
+      "excerpt": "L’ampleur et l’impact de l’incident sont en cours d'évaluation.",
+      "published": "2026-12-16T23:00:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "a20df5c5068c3e13",
+      "guid": "https://ici.radio-canada.ca/article/info/2307850/fusillades-toronto-scrs-enquete-iran",
+      "link": "https://ici.radio-canada.ca/article/info/2307850/fusillades-toronto-scrs-enquete-iran",
+      "title": "Tirs contre un consulat et des synagogues : le SCRS pointe l’Iran",
+      "excerpt": "Le directeur du Service canadien du renseignement se garde toutefois d'accuser formellement l'Iran.",
+      "published": "2026-12-16T22:51:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-shooting-us-consulate.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "1ac19b41e812b79f",
+      "guid": "https://ici.radio-canada.ca/article/info/2307849/ministre-anne-nguyen-inexactitudes-cv-defense-parcours",
+      "link": "https://ici.radio-canada.ca/article/info/2307849/ministre-anne-nguyen-inexactitudes-cv-defense-parcours",
+      "title": "Inexactitudes dans son CV : la ministre Anne Nguyen défend son parcours scolaire",
+      "excerpt": "Selon La Presse, son parcours scolaire ne serait peut-être pas aussi prestigieux qu’elle le laissait croire.",
+      "published": "2026-12-16T22:32:46.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-entree-du-conseil-des-ministres-sur-la-photo-gauche-a-droite-anne-nguyen-photo-prise-a-lassemblee-nationale-quebec-canada-le-25-novembre-2026_25112026-photo-sylvain-roy-rouss-69374.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "946b2630dc277335",
+      "guid": "https://ici.radio-canada.ca/article/info/2307933/dune-troisieme-partie-entrevue-denis-villeneuve",
+      "link": "https://ici.radio-canada.ca/article/info/2307933/dune-troisieme-partie-entrevue-denis-villeneuve",
+      "title": "Dune 3 : un film « très enivrant à faire », dit Denis Villeneuve",
+      "excerpt": "Le cinéaste est à Montréal pour présenter la conclusion de la saga Dune, en salles vendredi.",
+      "published": "2026-12-16T22:29:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/denis-villeneuve-dune-3-entrevue-radio-canada.png",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
+      "id": "5fa50b4e84039b32",
+      "guid": "https://ici.radio-canada.ca/article/info/2307797/carte-electorale-quebec-criteres-cre",
+      "link": "https://ici.radio-canada.ca/article/info/2307797/carte-electorale-quebec-criteres-cre",
+      "title": "Redécoupage : le DGEQ invite les élus à agir maintenant s’ils veulent changer les critères",
+      "excerpt": "Les prochaines élections seront suivies d'un autre cycle de révision de la carte électorale, rappelle-t-il.",
+      "published": "2026-12-16T21:21:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-francois-blanchet-dgeq-34448.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T00:56:02.053Z"
+    },
+    {
       "id": "118e95f1fc19f139",
       "guid": "https://ici.radio-canada.ca/article/info/2307736/ontario-vol-domicile-doug-ford-ottawa",
       "link": "https://ici.radio-canada.ca/article/info/2307736/ontario-vol-domicile-doug-ford-ottawa",
