@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "27b050bb50be13da",
+      "guid": "https://ici.radio-canada.ca/videos/1-10838804/vers-une-nouvelle-caserne-incendie-a-gaspe",
+      "link": "https://ici.radio-canada.ca/videos/1-10838804/vers-une-nouvelle-caserne-incendie-a-gaspe",
+      "title": "Vers une nouvelle caserne incendie à Gaspé",
+      "excerpt": "La Ville de Gaspé amorce les démarches pour remplacer sa caserne de pompiers du centre-ville, un bâtiment vieillissant où les pompiers devront travailler encore pendant plusieurs années.",
+      "published": "2026-12-17T23:34:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/caserne-incendie-pompiers-gaspe-83951.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "34f1fb9b1cf38a2b",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559021/faillites-franchises-pizza-salvatore-fait-point",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/c-est-encore-mieux-l-apres-midi/segments/rattrapage/2559021/faillites-franchises-pizza-salvatore-fait-point",
+      "title": "Faillites chez Salvatoré : le Groupe Abbatiello se défend",
+      "excerpt": "Dans un reportage du Bureau d'enquête de Québecor, on apprenait que huit restaurants franchisés de Pizza Salvatoré ont déclaré faillite depuis deux ans. Pour faire le point, Élisabeth Abbatiello, associée et vice-présidente aux communications et au rayonnement du Groupe Abbatiello, était au micro…",
+      "published": "2026-12-17T22:15:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/elisabeth-abatiello-entrevue-ceml.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "09d51090cfc36669",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10838639/plats-prepares-se-multiplient-sur-marketplace",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10838639/plats-prepares-se-multiplient-sur-marketplace",
+      "title": "Les plats préparés se multiplient sur Marketplace",
+      "excerpt": "Les plats préparés se multiplient sur Facebook Marketplace, une pratique légale, mais qui demande un permis. Annie-Claude Brisson s’est penchée sur la question.",
+      "published": "2026-12-17T21:38:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marketplace-nourriture-vente-facebook.png",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "98d80ba849eabbb7",
+      "guid": "https://ici.radio-canada.ca/article/info/2308141/debut-fonction-mesgigugjusn2-parc-eolien",
+      "link": "https://ici.radio-canada.ca/article/info/2308141/debut-fonction-mesgigugjusn2-parc-eolien",
+      "title": "Le courant passe au parc éolien Mesgi’g Ugju’s’n 2",
+      "excerpt": "Les 19 nouvelles éoliennes sont entrées officiellement en fonction le 1er décembre.",
+      "published": "2026-12-17T20:44:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/parc-eolien-mesgig-ugjusn-2-neige.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "3175c7b2b40b5550",
+      "guid": "https://ici.radio-canada.ca/article/info/2308107/voitures-electriques-velos-route-169",
+      "link": "https://ici.radio-canada.ca/article/info/2308107/voitures-electriques-velos-route-169",
+      "title": "La MRC de Maria-Chapdelaine planche sur un vaste projet de mobilité durable",
+      "excerpt": "Des voitures électriques en autopartage et des bicyclettes devraient faire leur apparition en 2027.",
+      "published": "2026-12-17T19:47:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/veloroute-bleuet-velo-route-169.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
       "id": "134829e0bba0e93e",
       "guid": "https://ici.radio-canada.ca/article/info/2308101/negociateurs-churchill-falls-tnl-defendent-accord",
       "link": "https://ici.radio-canada.ca/article/info/2308101/negociateurs-churchill-falls-tnl-defendent-accord",
@@ -67,6 +122,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-62452.jpg",
       "type": "article",
       "addedAt": "2026-12-17T19:44:07.975Z"
+    },
+    {
+      "id": "63f6ba5e7e307efd",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/des-matins-en-or/segments/rattrapage/2558860/propair-fait-acquisition-une-division-chrono-aviation",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/des-matins-en-or/segments/rattrapage/2558860/propair-fait-acquisition-une-division-chrono-aviation",
+      "title": "Propair effectue la plus grosse transaction de son histoire",
+      "excerpt": "Le transporteur aérien Propair, basé à Rouyn-Noranda, annonce l’acquisition d’une flotte de neuf aéronefs du transporteur Chrono Aviation, composée de sept Pilatus PC-12 et de deux Beechcraft 1900D.",
+      "published": "2026-12-17T15:13:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/propair-avion-australie-aviation-economie-rouyn-abitibi.jpg",
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
     },
     {
       "id": "b6b467a4b5fea81c",

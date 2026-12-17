@@ -3,6 +3,17 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "03ae1b5cd9473d93",
+      "guid": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "published": "2026-12-17T20:19:23.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
       "id": "2dd4c3192c332eab",
       "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",

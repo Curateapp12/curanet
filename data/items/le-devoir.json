@@ -3,6 +3,94 @@
   "sourceId": "le-devoir",
   "items": [
     {
+      "id": "29b6d66625d84033",
+      "guid": "https://www.ledevoir.com/politique/canada/1033433/poilievre-juge-degueulasse-carney-ne-tire-amende-100",
+      "link": "https://www.ledevoir.com/politique/canada/1033433/poilievre-juge-degueulasse-carney-ne-tire-amende-100",
+      "title": "Poilievre juge «dégueulasse» que Carney ne s’en tire qu’avec une amende de 100 $",
+      "excerpt": "«Il aurait dû payer des dizaines et des dizaines de milliers de dollars», estime le chef conservateur.",
+      "published": "2026-12-17T22:45:32.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "8c19eda67bdd085b",
+      "guid": "https://www.ledevoir.com/economie/techno/1033430/quelque-100-000-clients-energir-affectes-cyberattaque",
+      "link": "https://www.ledevoir.com/economie/techno/1033430/quelque-100-000-clients-energir-affectes-cyberattaque",
+      "title": "Quelque 100 000 clients d’Énergir affectés par une cyberattaque",
+      "excerpt": "L’entreprise a expliqué que les informations bancaires sensibles et les mots de passe n’ont pas été compromis.",
+      "published": "2026-12-17T22:40:25.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "2e3ffdcf23acda02",
+      "guid": "https://www.ledevoir.com/economie/1033412/votre-prochain-vol-air-transat-est-il-menace",
+      "link": "https://www.ledevoir.com/economie/1033412/votre-prochain-vol-air-transat-est-il-menace",
+      "title": "Votre prochain vol avec Air Transat est-il menacé?",
+      "excerpt": "Le transporteur aérien québécois n’est pas certain de survivre à la prochaine année.",
+      "published": "2026-12-17T22:15:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "9d59d3df4a63f375",
+      "guid": "https://www.ledevoir.com/actualites/1033394/trois-actus-17-decembre",
+      "link": "https://www.ledevoir.com/actualites/1033394/trois-actus-17-decembre",
+      "title": "Les trois actus du 17 décembre",
+      "excerpt": "Supercherie littéraire à Radio-Canada, Transat en péril et appels à suspendre la ministre Nguyen: ce qu’il faut retenir.",
+      "published": "2026-12-17T21:19:21.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "820420bf09738bdd",
+      "guid": "https://www.ledevoir.com/monde/etats-unis/1033376/donald-trump-rattrape-veto-affaire-epstein",
+      "link": "https://www.ledevoir.com/monde/etats-unis/1033376/donald-trump-rattrape-veto-affaire-epstein",
+      "title": "Donald Trump rattrapé par son veto dans l’affaire Epstein",
+      "excerpt": "En freinant la divulgation de données sur le trafiquant sexuel, il vient surtout de réveiller une opposition bipartisane",
+      "published": "2026-12-17T20:59:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "7694e3ee5a5587c4",
+      "guid": "https://www.ledevoir.com/actualites/1033367/sq-mene-importantes-frappes-contre-hells-angels-autres-groupes-criminels",
+      "link": "https://www.ledevoir.com/actualites/1033367/sq-mene-importantes-frappes-contre-hells-angels-autres-groupes-criminels",
+      "title": "La SQ a mené d’importantes frappes contre les Hells Angels et d’autres groupes criminels",
+      "excerpt": "Ces opérations, qui ont mené à 69 arrestations, sont en lien avec le conflit des redevances sur le trafic de stupéfiants.",
+      "published": "2026-12-17T20:37:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "8a3552767c9abb11",
+      "guid": "https://www.ledevoir.com/lire/1033349/autrices-innues-indignees-supercherie-ia-prix-poesie-radio-canada",
+      "link": "https://www.ledevoir.com/lire/1033349/autrices-innues-indignees-supercherie-ia-prix-poesie-radio-canada",
+      "title": "Des autrices innues indignées par la supercherie IA au Prix de poésie Radio-Canada",
+      "excerpt": "«C’est une parodie de qui on est», déplore notamment la romancière Naomi Fontaine.",
+      "published": "2026-12-17T20:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "6e958c4f4536a266",
+      "guid": "https://www.ledevoir.com/culture/medias/1033340/radio-canada-veut-faire-lumiere-poete-finaliste-generee-ia",
+      "link": "https://www.ledevoir.com/culture/medias/1033340/radio-canada-veut-faire-lumiere-poete-finaliste-generee-ia",
+      "title": "Radio-Canada veut faire la lumière sur un poème finaliste généré par IA",
+      "excerpt": "Tout manquement aux règlements du prix «entraîne automatiquement les mesures qui s’imposent», selon le diffuseur public.",
+      "published": "2026-12-17T19:37:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
       "id": "47ebbe5763f0fab9",
       "guid": "https://www.ledevoir.com/politique/quebec/1033337/oblige-mettre-gicleurs-balcons-beton",
       "link": "https://www.ledevoir.com/politique/quebec/1033337/oblige-mettre-gicleurs-balcons-beton",
