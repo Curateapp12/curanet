@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "39b0d5d96f63f717",
+      "guid": "https://ici.radio-canada.ca/article/info/2308231/pizza-salvatore-restaurants-faillite",
+      "link": "https://ici.radio-canada.ca/article/info/2308231/pizza-salvatore-restaurants-faillite",
+      "title": "La faillite de trois Pizza Salvatore attribuée à la gestion d’un franchisé",
+      "excerpt": "Un franchiseur de Pizza Salvatore à Trois-Rivières a mis ses trois restaurants en faillite.",
+      "published": "2026-12-18T11:51:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pizza-salvatore-faillite-franchise.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "09a70a14a97cc317",
+      "guid": "https://ici.radio-canada.ca/article/info/2308159/foresterie-coupes-caribou-gaspesie-compensations",
+      "link": "https://ici.radio-canada.ca/article/info/2308159/foresterie-coupes-caribou-gaspesie-compensations",
+      "title": "De l’aide demandée pour les communautés forestières",
+      "excerpt": "Des mesures compensatoires sont réclamées après l'annonce de la diminution des possibilités forestières.",
+      "published": "2026-12-18T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cour-bois-foresterie-gaspesie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "36acdfd19508785f",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10838294/on-a-vole-dans-cet-avion-construit-vers-1947",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10838294/on-a-vole-dans-cet-avion-construit-vers-1947",
+      "title": "On a volé dans cet avion construit vers 1947",
+      "excerpt": "Le pilote Michel Parent explique les subtilités du Beaver. L’entreprise Avionnerie Valdor a obtenu une certification qui ouvre les portes du marché américain pour ces appareils qu’elle transforme.",
+      "published": "2026-12-18T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/avionnerie-valdor-usine-avion-beaver.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
       "id": "9afca23c2a340ede",
       "guid": "https://ici.radio-canada.ca/article/info/2308220/tarif-mensuel-ottawa-gatineau-autobus",
       "link": "https://ici.radio-canada.ca/article/info/2308220/tarif-mensuel-ottawa-gatineau-autobus",

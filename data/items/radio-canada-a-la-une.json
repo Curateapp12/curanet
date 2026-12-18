@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "093cb62f65ef4cfa",
+      "guid": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+      "link": "https://ici.radio-canada.ca/article/info/2308261/suspension-anne-nguyen-ministre-st-pierre-plamondon",
+      "title": "Paul St-Pierre Plamondon suspend Anne Nguyen de ses fonctions de ministre",
+      "excerpt": "Il accepte la demande des partis d'opposition.",
+      "published": "2026-12-18T11:55:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-anne-nguyen-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0228.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "970e8b9f773730e8",
+      "guid": "https://ici.radio-canada.ca/article/info/2307410/delai-attente-recrutement-emploi-fonction-publique-federale",
+      "link": "https://ici.radio-canada.ca/article/info/2307410/delai-attente-recrutement-emploi-fonction-publique-federale",
+      "title": "Huit mois pour recruter? Le fédéral cherche des solutions",
+      "excerpt": "Le nombre de jours pour recruter dans la fonction publique ne cesse d’augmenter.",
+      "published": "2026-12-18T10:47:12.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonctionnaire-federal-gatineau-fonction-publique-51888.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "5b819b4767ac8b6c",
+      "guid": "https://ici.radio-canada.ca/article/info/2307991/chine-economie-deux-vitesses-exportations",
+      "link": "https://ici.radio-canada.ca/article/info/2307991/chine-economie-deux-vitesses-exportations",
+      "title": "La Chine termine l’année avec une économie à deux vitesses",
+      "excerpt": "La Chine va enregistrer un excédent commercial record, mais l’insécurité financière freine la consommation.",
+      "published": "2026-12-18T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chine-economie-exportation-consommateurs.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "6d6760183d3363c1",
+      "guid": "https://ici.radio-canada.ca/article/info/2308049/rapport-prix-billets-alto-tgv",
+      "link": "https://ici.radio-canada.ca/article/info/2308049/rapport-prix-billets-alto-tgv",
+      "title": "TGV d’Alto : Montréal-Toronto pour le prix d’une « pizza »",
+      "excerpt": "Les billets pourraient être 50 % moins chers que ceux proposés par VIA Rail, selon un document de travail.",
+      "published": "2026-12-18T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alto-tgv-train-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "7fd205028f5f2566",
+      "guid": "https://ici.radio-canada.ca/article/autochtones/2305574/mecanisme-consultation-autochtones-pspp-premieres-nations",
+      "link": "https://ici.radio-canada.ca/article/autochtones/2305574/mecanisme-consultation-autochtones-pspp-premieres-nations",
+      "title": "Consultation des Autochtones : les promesses du PQ à l’épreuve des faits",
+      "excerpt": "La main tendue du gouvernement contraste avec l’ère caquiste, mais les Premières Nations attendent des actes.",
+      "published": "2026-12-18T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rencontre-pspp-qpnql.png",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "8663775c4aca0e4c",
+      "guid": "https://ici.radio-canada.ca/article/info/2308188/congediement-injustifies-cnesst-renvoi-estrie",
+      "link": "https://ici.radio-canada.ca/article/info/2308188/congediement-injustifies-cnesst-renvoi-estrie",
+      "title": "Les plaintes à la CNESST pour congédiements injustifiés bondissent de 75 %",
+      "excerpt": "Cette hausse se répercute sur les organismes communautaires de défense des travailleurs.",
+      "published": "2026-12-18T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/les-bureaux-de-la-cnesst-a-quebec-en-hiver-img0132.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "b3d73797aa5b54c4",
+      "guid": "https://ici.radio-canada.ca/article/info/2308138/sorties-culturelles-enfants-montreal-fetes",
+      "link": "https://ici.radio-canada.ca/article/info/2308138/sorties-culturelles-enfants-montreal-fetes",
+      "title": "Quoi faire avec les enfants à Montréal pendant les Fêtes?",
+      "excerpt": "Sur scène ou sur grand écran, voici des idées de sorties culturelles en famille.",
+      "published": "2026-12-18T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/magicien-oz-tohu.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
       "id": "62fd303e67dab8e7",
       "guid": "https://ici.radio-canada.ca/article/info/2308245/accident-laguardia-deux-controleurs-aeriens-suspendus-non-licencies",
       "link": "https://ici.radio-canada.ca/article/info/2308245/accident-laguardia-deux-controleurs-aeriens-suspendus-non-licencies",

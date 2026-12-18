@@ -3,6 +3,50 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "6536eaddc32dd109",
+      "guid": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "excerpt": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "published": "2026-12-18T11:24:48.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "f23de44869f1aeda",
+      "guid": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "excerpt": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "published": "2026-12-18T10:20:40.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "3a41d3cb0e15f7b3",
+      "guid": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "excerpt": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "published": "2026-12-18T09:16:32.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "d188e5713effe4b4",
+      "guid": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "title": "1Password links November security breach to fake job interview",
+      "excerpt": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "published": "2026-12-18T08:13:51.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
       "id": "03ae1b5cd9473d93",
       "guid": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
