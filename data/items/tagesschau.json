@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "3591cd24394544b6",
+      "guid": "982e00de-6d86-40bb-8825-d06a79ed1b86",
+      "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+      "title": "Börsenskandale: Was können die Anleger daraus lernen?",
+      "excerpt": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
+      "published": "2026-12-18T05:08:12.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/df045155-5838-4a01-9742-57add1fa8dc0/AAABooRRokA/AAABnSSvrFg/16x9-big/schwarzbuch-boerse-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
+      "id": "e0c7acfb4cf43465",
+      "guid": "5a83f078-d6ce-4cad-9ff0-2f4cc593b2ca",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+      "excerpt": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
+      "published": "2026-12-18T04:00:39.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ea8cd65f-7783-43e9-9a68-c40cfd947488/AAABoocyu0U/AAABnSSvrFg/16x9-big/trump-5488.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
+      "id": "7a7229273bfc8e5a",
+      "guid": "3ff3316a-d08a-4044-88b3-8c7afa86afc4",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
+      "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
+      "excerpt": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Zukünftig werden auch nachträgliche Korrekturen berücksichtigt. Altersarmut, insbesondere bei Frauen, soll damit bekämpft werden.",
+      "published": "2026-12-18T03:51:55.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/6129f3e6-9ae0-4413-ba57-2a7322fd2873/AAABoocEgW0/AAABnSSvrFg/16x9-big/bundestag-1534.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
+      "id": "8bd8ccce2fe4be9e",
+      "guid": "886c8c53-4405-4c74-a212-3dd375da1b13",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+      "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+      "excerpt": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
+      "published": "2026-12-18T02:03:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ecbe9d19-8ec5-4676-aba8-0275bb2cb1e9/AAABooboGGY/AAABnSSvrFg/16x9-big/bundesrat-496.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
+      "id": "15ef646b0a502d1e",
+      "guid": "b15c81de-2801-470d-a8c8-38fc74a7163a",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+      "excerpt": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+      "published": "2026-12-18T00:07:46.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
       "id": "49fc3397a161bba2",
       "guid": "4cf41bd6-45a1-4248-a13c-e9cda82aa4e7",
       "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",

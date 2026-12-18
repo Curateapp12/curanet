@@ -3,6 +3,28 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "9afca23c2a340ede",
+      "guid": "https://ici.radio-canada.ca/article/info/2308220/tarif-mensuel-ottawa-gatineau-autobus",
+      "link": "https://ici.radio-canada.ca/article/info/2308220/tarif-mensuel-ottawa-gatineau-autobus",
+      "title": "La STO veut qu’OC Transpo réserve son laissez-passer à 95 $ « à sa clientèle »",
+      "excerpt": "Il pourrait bientôt y avoir un écart de prix important entre les tarifs mensuels d'Ottawa et de Gatineau.",
+      "published": "2026-12-18T00:33:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/titre-transport-oc-transpo-autobus-ottawa.png",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
+      "id": "1ae0740d115e7d10",
+      "guid": "https://ici.radio-canada.ca/article/info/2308212/pont-transport-preissac-travaux-charge",
+      "link": "https://ici.radio-canada.ca/article/info/2308212/pont-transport-preissac-travaux-charge",
+      "title": "Le ministère des Transports déploie des solutions pour le pont de Preissac",
+      "excerpt": "Les travaux de renforcement permettent des charges de 15, 22 et 30 tonnes selon le véhicule.",
+      "published": "2026-12-17T23:53:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mairesse-preissac-manon-viens.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
+    },
+    {
       "id": "27b050bb50be13da",
       "guid": "https://ici.radio-canada.ca/videos/1-10838804/vers-une-nouvelle-caserne-incendie-a-gaspe",
       "link": "https://ici.radio-canada.ca/videos/1-10838804/vers-une-nouvelle-caserne-incendie-a-gaspe",
@@ -34,6 +56,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marketplace-nourriture-vente-facebook.png",
       "type": "article",
       "addedAt": "2026-12-17T23:37:25.234Z"
+    },
+    {
+      "id": "141a48197d7c9da9",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2558935/faillites-franchises-pizza-salvatore-groupe-abbatiello",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-retour/segments/rattrapage/2558935/faillites-franchises-pizza-salvatore-groupe-abbatiello",
+      "title": "Pizza Salvatoré : des faillites et 5,4 M$ de dettes",
+      "excerpt": "Plusieurs succursales de la chaîne Pizza Salvatoré ont fermé ou fait faillite dans la dernière année. Les propriétaires de franchises insolvables ont accumulé près de 5,4 millions de dollars en dettes. Jacques Nantel, professeur émérite à HEC Montréal, explique les risques associés avec le modèle…",
+      "published": "2026-12-17T21:07:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/generateur-images/16x9/salvatore-pizza-trois-rivieres-votre-retour-ohdio.jpg",
+      "type": "article",
+      "addedAt": "2026-12-18T05:18:00.935Z"
     },
     {
       "id": "98d80ba849eabbb7",
