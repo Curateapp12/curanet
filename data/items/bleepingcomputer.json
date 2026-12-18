@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "96d4e41f6a10f0a7",
+      "guid": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "published": "2026-12-18T21:11:31.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T21:56:57.127Z"
+    },
+    {
+      "id": "8e65929329f3caa9",
+      "guid": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "published": "2026-12-18T20:12:09.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T21:56:57.127Z"
+    },
+    {
+      "id": "80944e86e4239b54",
+      "guid": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "excerpt": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "published": "2026-12-18T19:54:51.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-18T21:56:57.127Z"
+    },
+    {
       "id": "21ab7510fabbc415",
       "guid": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
