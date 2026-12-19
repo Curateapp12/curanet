@@ -3,6 +3,72 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "ec54ec2d3c303ebc",
+      "guid": "9ef9220deff73a43a209c487e4fd4f91",
+      "link": "https://www.lapresse.ca/actualites/caricatures/2026-12-19/ca-prend-combien-de-credits.php",
+      "title": "Ça prend combien de crédits ?",
+      "excerpt": "",
+      "published": "2026-12-19T12:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/57649b0e/68d68638abb638ad9230b7ee17618ca1.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
+      "id": "6cc120d1def96fdd",
+      "guid": "d0112e557177321881866637772e4a8f",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-19/qu-est-ce-qu-on-fait-avec-la-bouillie-ia.php",
+      "title": "Qu’est-ce qu’on fait avec la « bouillie IA » ?",
+      "excerpt": "Depuis que l’intelligence artificielle (IA) est apparue dans nos vies, son impact environnemental est sur toutes les lèvres. Nos enfants sont préoccupés, à juste titre, par ce lien qu’il faut établir entre le fait de générer une image avec l’IA et la consommation de ce liquide sans lequel la vie…",
+      "published": "2026-12-19T11:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/c6af7822e92c38e398ba11d29e1b5384.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
+      "id": "503def51d7b6ce2e",
+      "guid": "86371f6c74863e77a138c21e53e0c6d3",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-19/le-pouvoir-de-profiler-et-de-discriminer.php",
+      "title": "Le pouvoir de « profiler » et de discriminer",
+      "excerpt": "Le débat porte depuis vendredi sur les pouvoirs d’arrestation des policiers. C’est évidemment important.",
+      "published": "2026-12-19T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/0e170558b2e334f0bc219376aaf23035.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
+      "id": "5f82c80601927d69",
+      "guid": "39cc011af03030669413188976709fa7",
+      "link": "https://www.lapresse.ca/actualites/editoriaux/2026-12-19/contrer-les-cybermenaces-comme-au-royaume-du-pere-noel.php",
+      "title": "Contrer les cybermenaces… comme au royaume du père Noël",
+      "excerpt": "",
+      "published": "2026-12-19T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/40895a41739e3e8290bffe1e9f5c2453.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
+      "id": "86ababf6189f6bda",
+      "guid": "269d536065da375cb551858271e47975",
+      "link": "https://www.lapresse.ca/actualites/2026-12-19/cybermenaces/serez-vous-pret-si-tout-s-arrete.php",
+      "title": "Cybermenaces | Serez-vous prêt si tout s’arrête ?",
+      "excerpt": "Face à la multiplication des cyberattaques, Ottawa presse les citoyens de garder de l’argent comptant et une trousse d’urgence à la maison. L’avertissement a frappé les esprits. Se préparer à être autosuffisant quelques jours en cas de crise devrait pourtant aller de soi, rappellent des experts…",
+      "published": "2026-12-19T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/2d7d0fba77f03b4bab707518f3b29bf7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
+      "id": "93bc59d021158c10",
+      "guid": "0ad44c6b319e3bc08a9583f382273e35",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-12-19/les-cesariennes-sont-en-hausse-doit-on-s-en-inquieter.php",
+      "title": "Les césariennes sont en hausse. Doit-on s’en inquiéter ?",
+      "excerpt": "En 2000, le taux de césariennes au Québec était de 18,5 %. Il est passé à 28,4 % l’an dernier*. Est-ce grave, docteur ? Entrevue avec la Dre Violaine Marcoux, présidente désignée de la Société des obstétriciens et gynécologues du Canada.",
+      "published": "2026-12-19T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7e785c327cc035babd142e88508ecb76.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T13:13:19.148Z"
+    },
+    {
       "id": "9d9e8149628234e7",
       "guid": "6549392169e33d5f834e222688797e0c",
       "link": "https://www.lapresse.ca/actualites/2026-12-19/conseils/a-faire-en-cas-de-perturbation-numerique.php",
