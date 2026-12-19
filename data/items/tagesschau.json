@@ -3,6 +3,83 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "f30e8efd9b36b4ee",
+      "guid": "04b87ac6-47c4-4b2f-a1bd-8b406afe0e3b",
+      "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
+      "title": "Bayern: Neue Doppelspitze der Freien Wähler",
+      "excerpt": "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt: Digitalminister Mehring und Landrätin Rahm bilden das neue Führungsduo.",
+      "published": "2026-12-19T17:23:07.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c68d1d64-90a2-4c29-a13e-5793775f7aa6/AAABoo9UKeI/AAABnSSvrFg/16x9-big/freie-waehler-148.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "dd5363c334d95132",
+      "guid": "c3e50219-8a24-4af2-92d1-4bd0d972689f",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+      "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+      "excerpt": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
+      "published": "2026-12-19T16:08:54.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/2aca0bba-f512-4a64-9749-d04d4f7215ae/AAABoLB65dA/AAABnSSvrFg/16x9-big/spd-logo-128.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "53fe845d8cc1412c",
+      "guid": "tagesschau_fm-story-rbb_berlin-weihnachtsmarkt-islamismus-festnahme",
+      "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+      "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+      "excerpt": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breitscheidplatz.",
+      "published": "2026-12-19T15:58:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/d0a6c6d3-3c21-4ad8-b929-4bf4ef763010/AAABoo8J-XE/AAABnSSvrFg/16x9-big/rbb-polizei-168.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "5e6c21edd508cf64",
+      "guid": "cbdc1092-4f98-4efd-87b9-5b206dcb3590",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+      "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+      "excerpt": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
+      "published": "2026-12-19T15:53:12.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/b0d1782f-d166-4389-b3ba-196b09ab2a84/AAABoo75hz4/AAABnSSvrFg/16x9-big/paris-demonstration-polizei-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "35cab88998155513",
+      "guid": "a1152655-8504-4840-befe-1c6a1429c704",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+      "excerpt": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+      "published": "2026-12-19T15:33:42.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "42d12b07da2fd4a3",
+      "guid": "cc7b8d42-6d20-48e2-bd3e-1072c7f53178",
+      "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+      "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+      "excerpt": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
+      "published": "2026-12-19T14:36:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/7907d5c6-53e9-4b9a-8acb-8f5ef0d59fba/AAABoogAlNU/AAABnSSvrFg/16x9-big/epstein-186.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "6745647bfc89eeb4",
+      "guid": "8757bc6b-593c-45e6-8920-b0ff332d8ebe",
+      "link": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+      "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
+      "excerpt": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
+      "published": "2026-12-19T14:31:49.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/54809198-a175-493f-b6fe-2e587ae6f76a/AAABoomWGHk/AAABnSSvrFg/16x9-big/strassenmarkt-bethlehem-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
       "id": "486d269db4c51a98",
       "guid": "d8ad6421-791f-44b5-9305-bf3808fa77ba",
       "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
