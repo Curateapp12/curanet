@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "0c262c676119cdcd",
+      "guid": "https://ici.radio-canada.ca/article/info/2308540/secousse-mine-val-dor-goldex",
+      "link": "https://ici.radio-canada.ca/article/info/2308540/secousse-mine-val-dor-goldex",
+      "title": "Événement sismique à la mine Goldex de Val-d’Or",
+      "excerpt": "La secousse s'est produite à 17 h 22 et a été ressentie en surface et en milieu résidentiel.",
+      "published": "2026-12-19T00:45:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mine-goldex-agnico-eagle-valdor-2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "34d96010f06e124d",
+      "guid": "https://ici.radio-canada.ca/article/info/2308532/mr-fab-groupe-tyt-reservoir-logistique",
+      "link": "https://ici.radio-canada.ca/article/info/2308532/mr-fab-groupe-tyt-reservoir-logistique",
+      "title": "Un imposant réservoir de lait conçu à Saguenay a pris la route pour l’Ontario",
+      "excerpt": "Le silo d’environ 23 tonnes est la plus grosse pièce jamais fabriquée par l’entreprise MR FAB.",
+      "published": "2026-12-19T00:02:12.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mr-fab-reservoir-acier.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "a3e16404f1b639b5",
+      "guid": "https://ici.radio-canada.ca/videos/1-10839919/tgv-quebec-toronto-societe-etat-alto-vise-billets-50-moins-chers-que-via-rail",
+      "link": "https://ici.radio-canada.ca/videos/1-10839919/tgv-quebec-toronto-societe-etat-alto-vise-billets-50-moins-chers-que-via-rail",
+      "title": "TGV Québec-Toronto : la société d'État Alto vise des billets 50 % moins chers que VIA Rail",
+      "excerpt": "Selon un document préparatoire, la société d'État Alto et le consortium Cadence envisagent des tarifs d'entrée environ 50 % inférieurs à ceux de VIA Rail pour le futur TGV, soit près de 30 $ entre Montréal et Toronto.",
+      "published": "2026-12-18T23:51:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/alto-tgv-train-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "f98440e746e35476",
+      "guid": "https://ici.radio-canada.ca/article/info/2308512/ouvertures-stations-neige-artificielle-gaspesie",
+      "link": "https://ici.radio-canada.ca/article/info/2308512/ouvertures-stations-neige-artificielle-gaspesie",
+      "title": "Il sera possible de skier en Gaspésie grâce aux canons à neige",
+      "excerpt": "Malgré la pluie des derniers jours, les stations de ski qui comptent sur des canons à neige pourront ouvrir.",
+      "published": "2026-12-18T23:36:48.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pin-rouge-archives.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "ec977d88cd57da3d",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10839839/aeroports-canadiens-manquent-ils-pompiers",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10839839/aeroports-canadiens-manquent-ils-pompiers",
+      "title": "Les aéroports canadiens manquent-ils de pompiers?",
+      "excerpt": "Philippe Gagnon, président de la section des pompiers de l’aéroport de Montréal, discute du manque de pompiers dans les grands aéroports canadiens.",
+      "published": "2026-12-18T23:01:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/horizontal-accidents-and-disasters-accidents-and-disasters-new-york.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "1bb5aef246e6bb64",
+      "guid": "https://ici.radio-canada.ca/article/info/2308332/pont-tunnel-massey-doerkson",
+      "link": "https://ici.radio-canada.ca/article/info/2308332/pont-tunnel-massey-doerkson",
+      "title": "Pont Massey : une volte-face dénoncée",
+      "excerpt": "Le projet d'agrandissement du tunnel George Massey est abandonné au profit d'un pont sur le fleuve Fraser.",
+      "published": "2026-12-18T22:55:20.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/pont-tunnel-massey.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "1b0dd60669f69efb",
+      "guid": "https://ici.radio-canada.ca/article/info/2308513/air-tindi-acquisition-chorus-aviation",
+      "link": "https://ici.radio-canada.ca/article/info/2308513/air-tindi-acquisition-chorus-aviation",
+      "title": "Aux T.N.-O., la compagnie aérienne Air Tindi vendue pour 149 millions $",
+      "excerpt": "Le transporteur aérien passera aux mains de Chorus Aviation.",
+      "published": "2026-12-18T22:43:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tno-aviation-air-tindi.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
       "id": "dce736d5fb55128b",
       "guid": "https://ici.radio-canada.ca/en-bref/1-10839673/que-reste-t-il-industrie-automobile-canadienne",
       "link": "https://ici.radio-canada.ca/en-bref/1-10839673/que-reste-t-il-industrie-automobile-canadienne",
