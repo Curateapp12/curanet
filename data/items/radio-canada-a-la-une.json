@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "2be18b41be9a2eb3",
+      "guid": "https://ici.radio-canada.ca/article/info/2308599/manifestations-france-cout-de-la-vie",
+      "link": "https://ici.radio-canada.ca/article/info/2308599/manifestations-france-cout-de-la-vie",
+      "title": "Manifestations en France : affluence réduite et tensions dans plusieurs villes",
+      "excerpt": "Au total, 73 000 personnes ont manifesté, dont 5 500 à Paris, a annoncé le ministère de l'Intérieur.",
+      "published": "2026-12-19T20:50:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-19-decembre-paris.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
+      "id": "04c64803f4b8d6f5",
+      "guid": "https://ici.radio-canada.ca/article/info/2308604/tarif-carbone-mark-carney-alberta",
+      "link": "https://ici.radio-canada.ca/article/info/2308604/tarif-carbone-mark-carney-alberta",
+      "title": "Tarification carbone dans l’industriel : le Canada devrait-il s’inspirer d’autres marchés?",
+      "excerpt": "Ottawa prévoit mettre en place des prix de référence actualisés dans le courant de l'année prochaine.",
+      "published": "2026-12-19T19:26:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeau-canadien-ges-pollution-changements-climatiques-environnement-climat-fumee-petrole.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
+      "id": "34198e19b6388e5d",
+      "guid": "https://ici.radio-canada.ca/article/info/2308588/gaza-hamas-israel-cessez-le-feu-eisenkot",
+      "link": "https://ici.radio-canada.ca/article/info/2308588/gaza-hamas-israel-cessez-le-feu-eisenkot",
+      "title": "Gaza : le Hamas dénonce un « mépris flagrant » du cessez-le-feu après les propos d’Eisenkot",
+      "excerpt": "Dans l’enclave palestinienne, les frappes israéliennes ont tué au moins six personnes, samedi.",
+      "published": "2026-12-19T18:39:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-49624.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
       "id": "d7fd44a586e610fb",
       "guid": "https://ici.radio-canada.ca/article/info/2308581/ue-condamne-attaques-russes-navires-marchands",
       "link": "https://ici.radio-canada.ca/article/info/2308581/ue-condamne-attaques-russes-navires-marchands",
@@ -12,6 +45,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-costa-11378.jpg",
       "type": "article",
       "addedAt": "2026-12-19T17:37:37.043Z"
+    },
+    {
+      "id": "5551afe14edc69b9",
+      "guid": "https://ici.radio-canada.ca/article/info/2308578/paniers-noel-poubelle-shawinigan",
+      "link": "https://ici.radio-canada.ca/article/info/2308578/paniers-noel-poubelle-shawinigan",
+      "title": "Des paniers de Noël retrouvés à la poubelle à Shawinigan",
+      "excerpt": "Cinq boîtes de dons contenant des denrées non périssables ont été retrouvées.",
+      "published": "2026-12-19T15:35:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paniers-noel-poubelles-ecole-shawinigan-32578.jpg",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
     },
     {
       "id": "8be8368fc5543365",

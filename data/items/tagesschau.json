@@ -3,6 +3,39 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "2ea0bbf1b306bb2e",
+      "guid": "09b96f76-f261-420b-b24b-4a6db30eb7b2",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "excerpt": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+      "published": "2026-12-19T20:11:20.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
+      "id": "da6873d6da70fc66",
+      "guid": "d06736c6-f023-4f87-8ecf-0016b929a55e",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "excerpt": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner heute berührende Worte gefunden. Der Bundespräsident kritisiert den damaligen Mangel an Hilfsangeboten.",
+      "published": "2026-12-19T20:06:45.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
+      "id": "7fffdf96b4aa479a",
+      "guid": "tagesschau_fm-story-WDR-aa4e934b-b2f6-4e1d-868d-c69ba71506db",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
+      "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
+      "excerpt": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
+      "published": "2026-12-19T18:11:38.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/2ef5d4af-8550-4c84-9dcb-a5ebea70da03/AAABoo9wijw/AAABnSSvrFg/16x9-big/wdr-feuerwehr-bielefeld-evakuiert-ice-nach-kabelbrand-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-19T21:14:49.106Z"
+    },
+    {
       "id": "f30e8efd9b36b4ee",
       "guid": "04b87ac6-47c4-4b2f-a1bd-8b406afe0e3b",
       "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
