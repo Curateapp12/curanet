@@ -3,6 +3,83 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "150610e0a834a19f",
+      "guid": "https://globalnews.ca/?p=12199526",
+      "link": "https://globalnews.ca/news/12199526/who-congo-ebola-response/",
+      "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+      "excerpt": "The head of the World Health Organization said Saturday that Congo’s Ebola outbreak is under control in areas spared by violence but persists in conflict zones.",
+      "published": "2026-12-19T23:46:06.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/World-Health-Org-e1797696188601.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "11c6563cadce09e1",
+      "guid": "https://globalnews.ca/?p=12199831",
+      "link": "https://globalnews.ca/news/12199831/theratears-eyedrop-recall-infection-risk/",
+      "title": "Eyedrops recalled for sterility concerns; Health Canada says serious infection ‘unlikely’",
+      "excerpt": "Advantage Solutions Inc. is recalling all lots of TheraTears Lubricant Eye Drops saying use could run the risk of infection.",
+      "published": "2026-12-19T23:43:46.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/eyedrops.png",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "ef51700cf650c933",
+      "guid": "https://globalnews.ca/?p=12199810",
+      "link": "https://globalnews.ca/news/12199810/bc-winter-driving-preparedness/",
+      "title": "B.C. drivers advised to prepare for winter highway conditions",
+      "excerpt": "The province says a cold front is expected to bring temperatures cold enough for snow as early as Saturday evening and continuing throughout the week.",
+      "published": "2026-12-19T23:40:00.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2022/12/Port-Mann-Bridge-closure.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "822a073fcdefc3f5",
+      "guid": "https://globalnews.ca/news/12199819/oilers-mcdavid-scores-ot-winner-in-3-2-victory/",
+      "link": "https://globalnews.ca/news/12199819/oilers-mcdavid-scores-ot-winner-in-3-2-victory/",
+      "title": "Oilers’ McDavid scores OT winner in 3-2 victory",
+      "excerpt": "Connor McDavid scored the overtime winner and added an assist as the Edmonton Oilers defeated the Utah Mammoth 3-2 on Saturday.",
+      "published": "2026-12-19T23:29:02.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/89ab82932933ac89986e6e8eafa3c119942475f6bb857fbbaf6fe8bdaf96c8e5.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "7bba3c60ff040b80",
+      "guid": "https://globalnews.ca/?p=12199082",
+      "link": "https://globalnews.ca/news/12199082/foothills-multisport-fieldhouse-committee/",
+      "title": "McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
+      "excerpt": "A city committee said Friday shovels could go in the ground on Calgary's long-awaited Foothills Multisport Fieldhouse project sometime in 2028.",
+      "published": "2026-12-19T23:04:40.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/FIELDHOUSE-COMMITTEE-THUMBNAIL.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "929a8c40332fa53e",
+      "guid": "https://globalnews.ca/?p=12199783",
+      "link": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
+      "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "excerpt": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
+      "published": "2026-12-19T22:45:02.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2021/06/20210602140656-1f4c46e2669a6d9797d5067cf67a65a92ae888ad57e77c0804c132c9c1bd1178.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
+      "id": "c33a5e1b97a8eefa",
+      "guid": "https://globalnews.ca/?p=12198248",
+      "link": "https://globalnews.ca/news/12198248/calgary-greyhound-bus-terminal-demolition/",
+      "title": "City of Calgary to demolish former Greyhound bus terminal in downtown west end",
+      "excerpt": "The City of Calgary has owned the shuttered bus terminal since Greyhound ceased operations in 2018, but the site requires environmental testing to determine next steps.",
+      "published": "2026-12-19T22:36:00.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-18-164017.png",
+      "type": "article",
+      "addedAt": "2026-12-19T23:53:03.293Z"
+    },
+    {
       "id": "46b62e542242585f",
       "guid": "https://globalnews.ca/?p=12199702",
       "link": "https://globalnews.ca/news/12199702/queen-shaw-fatal-crash-additional-charges/",
