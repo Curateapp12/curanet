@@ -3,6 +3,50 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "e9d9328889216c81",
+      "guid": "0cdf63d1-440b-41d4-b882-7b066b308d3c",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
+      "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+      "excerpt": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+      "published": "2026-12-20T14:15:49.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/aec76f93-0524-4174-864b-f6ce1d1d6c6c/AAABopPUZq8/AAABnSSvrFg/16x9-big/knobloch-108.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "afbc63e801db978b",
+      "guid": "4e113bdd-2ad5-4230-bf11-ccbb0fdd92f5",
+      "link": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
+      "title": "USA: Schule der Weihnachtsmänner",
+      "excerpt": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Börgers.",
+      "published": "2026-12-20T12:38:56.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/6a9d6be1-39bb-4138-a28b-0c5246561f1f/AAABok-RY4g/AAABnSSvrFg/16x9-big/santa-school-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "200ba6f9b9590936",
+      "guid": "ed5b6459-62a3-4980-abcc-6b9bfee63497",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+      "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+      "excerpt": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
+      "published": "2026-12-20T12:21:16.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/27008c38-26f9-49b1-a826-9cc788d8639c/AAABopNmLQo/AAABnSSvrFg/16x9-big/einzelhandel-weihnachten-112.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "42b208e9e4401909",
+      "guid": "83e35da4-2c29-4951-9075-3d85a2f3f2fc",
+      "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
+      "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+      "excerpt": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
+      "published": "2026-12-20T11:20:24.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
       "id": "4bba73972600e494",
       "guid": "4558758f-27d3-4295-b3ca-ab445f7b75c2",
       "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",

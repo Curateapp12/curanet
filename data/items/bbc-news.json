@@ -3,6 +3,116 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "062ede49f81585e5",
+      "guid": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "excerpt": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "published": "2026-12-20T15:59:49.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "e50ed8007ad345c6",
+      "guid": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published": "2026-12-20T15:50:30.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "e6b6c8abcbf4710c",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#9",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo",
+      "title": "Has Tribe created selection decision? SA-England player ratings",
+      "excerpt": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+      "published": "2026-12-20T15:04:09.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "bc7e7c350878ace3",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#1",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o",
+      "title": "Root leads England to statement win in South Africa",
+      "excerpt": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "published": "2026-12-20T14:42:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "8f75f12f217e1747",
+      "guid": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno#3",
+      "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
+      "title": "Snow is on the way - but will it last until Christmas?",
+      "excerpt": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+      "published": "2026-12-20T13:34:53.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "8591811885aefeca",
+      "guid": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro#1",
+      "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro",
+      "title": "William drags Christmas tree as family laugh in festive photos",
+      "excerpt": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
+      "published": "2026-12-20T13:33:23.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "9c0c78942bc260ac",
+      "guid": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "excerpt": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "published": "2026-12-20T13:11:23.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "e983944584278efe",
+      "guid": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo#3",
+      "link": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo",
+      "title": "Two men held after British man's death in Pakistan",
+      "excerpt": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
+      "published": "2026-12-20T12:48:24.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/785e/live/1606ef20-fc5c-11f1-9f6d-4559d999607c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "48f5e21fa548385a",
+      "guid": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo#3",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "excerpt": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "published": "2026-12-20T12:31:31.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5a3/live/6652ea90-b294-11f1-9b18-ad61bef6e34f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
+      "id": "7dda2a9826a54564",
+      "guid": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#3",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "title": "Jordan executes three men over deadly church shooting",
+      "excerpt": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "published": "2026-12-20T11:32:25.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
+    },
+    {
       "id": "702c436d8695de53",
       "guid": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#3",
       "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
@@ -3400,6 +3510,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f60/live/79f8b040-f7f7-11f1-8195-9b194497d3ab.png",
       "type": "article",
       "addedAt": "2026-12-14T22:34:11.535Z"
+    },
+    {
+      "id": "d48a16519180a7d4",
+      "guid": "https://www.bbc.co.uk/news/articles/c50md74w09eno#4",
+      "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno",
+      "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+      "excerpt": "It is the first time two sightings have been reported there within a week, a wildlife charity says.",
+      "published": "2026-12-14T20:21:18.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5061/live/b9643630-f6d7-11f1-aa8d-818fa8018629.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T16:07:46.907Z"
     },
     {
       "id": "a5e7c3e7d3caf0e4",
