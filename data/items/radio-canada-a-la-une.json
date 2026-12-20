@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "d8c9bf6655e5c428",
+      "guid": "https://ici.radio-canada.ca/article/info/2308710/cyberattaques-nouveaux-incidents-rapportes-dans-plusieurs-pays",
+      "link": "https://ici.radio-canada.ca/article/info/2308710/cyberattaques-nouveaux-incidents-rapportes-dans-plusieurs-pays",
+      "title": "Cyberattaques : nouveaux incidents rapportés dans plusieurs pays",
+      "excerpt": "Des vols de données ont été rapportés dimanche chez Eurostar, en Suisse, en Belgique et en Libye.",
+      "published": "2026-12-20T23:10:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/cybersecurite-entreprises-quebec-preparation-veronique-proulx-manufacturiers-55056.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "43eb5fc243d4fb82",
+      "guid": "https://ici.radio-canada.ca/videos/1-10839906/nous-nous-sommes-rendus-au-venezuela-un-an-apres-capture-president-maduro",
+      "link": "https://ici.radio-canada.ca/videos/1-10839906/nous-nous-sommes-rendus-au-venezuela-un-an-apres-capture-president-maduro",
+      "title": "Nous nous sommes rendus au Venezuela un an après la capture du président Maduro",
+      "excerpt": "Près d'un an après la capture du président Nicolás Maduro et de sa femme par les États-Unis, en janvier 2026, le Venezuela vit une transition complexe. Le pays navigue entre espoir de liberté, tutelle de Washington et crise économique persistante. Aujourd’hui, sans la censure des anciens…",
+      "published": "2026-12-20T23:07:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-michel-leprince-venezuela-10092.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "e718044be960ceeb",
+      "guid": "https://ici.radio-canada.ca/article/info/2308713/liban-appels-unite-apres-mort-partisan-hezbollah",
+      "link": "https://ici.radio-canada.ca/article/info/2308713/liban-appels-unite-apres-mort-partisan-hezbollah",
+      "title": "Liban : le premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
+      "excerpt": "Le groupe a fait une démonstration de force en rassemblant quelque 200 000 personnes.",
+      "published": "2026-12-20T22:25:45.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liban-manifs-hezbollah.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "066b40d392f09310",
+      "guid": "https://ici.radio-canada.ca/article/info/2308701/film-dune-3-succes-public-premiere-semaine",
+      "link": "https://ici.radio-canada.ca/article/info/2308701/film-dune-3-succes-public-premiere-semaine",
+      "title": "Dune 3 connaît un franc succès auprès du public à sa première semaine",
+      "excerpt": "Avengers : docteur Doom et Dune 3 ont déclenché un engouement cinématographique d’une ampleur historique.",
+      "published": "2026-12-20T21:19:23.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dune-troisieme-partie-timothee-chalamet-paul-atreides.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "b8f6092b0eafd151",
+      "guid": "https://ici.radio-canada.ca/article/info/2308690/etats-unis-poursuite-donald-trump-lac-ontario-lac-america",
+      "link": "https://ici.radio-canada.ca/article/info/2308690/etats-unis-poursuite-donald-trump-lac-ontario-lac-america",
+      "title": "Des gouvernements locaux poursuivent Trump pour avoir débaptisé le lac Ontario",
+      "excerpt": "Selon eux, le président américain n’a pas le pouvoir d’ordonner ce changement.",
+      "published": "2026-12-20T19:47:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-ontario-39709.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "31bef447f4434b9b",
+      "guid": "https://ici.radio-canada.ca/article/info/2308682/covid-alberta-vaccination",
+      "link": "https://ici.radio-canada.ca/article/info/2308682/covid-alberta-vaccination",
+      "title": "Les cas de COVID-19 sont en augmentation en Alberta",
+      "excerpt": "Un cas confirmé sur cinq depuis le début de la saison a été recensé du 6 au 12 décembre.",
+      "published": "2026-12-20T18:05:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hospitalisations-covid-19-alberta-11440.png",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "3660da19b7c79d68",
+      "guid": "https://ici.radio-canada.ca/article/info/2308675/tempete-neige-nouvelle-ecosse-avertissement",
+      "link": "https://ici.radio-canada.ca/article/info/2308675/tempete-neige-nouvelle-ecosse-avertissement",
+      "title": "Jusqu’à 30 cm de neige attendus dans l’est de la Nouvelle-Écosse",
+      "excerpt": "Environnement Canada a publié un avertissement jaune pour l'est de la province et le Cap-Breton.",
+      "published": "2026-12-20T17:51:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bordee-neige-est-nouvelle-ecosse.png",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
       "id": "ae4cbb7726a251bb",
       "guid": "https://ici.radio-canada.ca/article/info/2308676/senat-americain-restrictions-exportations-puces",
       "link": "https://ici.radio-canada.ca/article/info/2308676/senat-americain-restrictions-exportations-puces",

@@ -3,6 +3,50 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "03bb5d90738814ce",
+      "guid": "https://globalnews.ca/?p=12200449",
+      "link": "https://globalnews.ca/news/12200449/airbus-a220-tsb-investigation-software-flaw/",
+      "title": "Canada’s TSB says software flaw shut down both engines on Airbus A220",
+      "excerpt": "The July 2021 flight landed safely in Copenhagen but a report found a software error led to both engines automatically being shut down when it landed.",
+      "published": "2026-12-20T22:36:38.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/airplane-tsb.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "87ed47ae68a5dfe8",
+      "guid": "https://globalnews.ca/?p=12200484",
+      "link": "https://globalnews.ca/news/12200484/bc-avalanche-alberta-boy-dead/",
+      "title": "Alberta boy dies after avalanche during B.C. snowmobiling trip",
+      "excerpt": "RCMP said people should keep necessary avalanche safety equipment including a transceiver, probe and shovel, and ensure they have the appropriate training to use that equipment.",
+      "published": "2026-12-20T21:54:50.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/908ad9e4e5d56181aa5208019dc6f0f52c2c2e96d682e92b42859686e35809f7.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "236e4afac74eb7cc",
+      "guid": "https://globalnews.ca/?p=12200462",
+      "link": "https://globalnews.ca/news/12200462/canada-cybersecurity-warnings-reaction/",
+      "title": "Some Canadians ambivalent over Ottawa’s cybersecurity warnings",
+      "excerpt": "Ottawa is recommending people keep a small amount of cash on hand, print out emergency contact information and decide on family meeting locations.",
+      "published": "2026-12-20T21:28:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/2e8c7de8ff91a27b56103b60fab082eb3bdc6abe59d66dcc82ddc3ff86b77160_1e3b41.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
+      "id": "8d49f9f840ea64d9",
+      "guid": "https://globalnews.ca/?p=12200408",
+      "link": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/",
+      "title": "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters",
+      "excerpt": "Romania’s Defense Ministry said Romanian pilots flying F-16 fighter jets shot down a drone that entered the country's airspace over the Black Sea on Saturday afternoon.",
+      "published": "2026-12-20T20:12:37.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/romania.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-20T23:31:10.083Z"
+    },
+    {
       "id": "54b448ef17cd5228",
       "guid": "https://globalnews.ca/news/12200411/scottie-barnes-has-no-structural-damage-in-knee/",
       "link": "https://globalnews.ca/news/12200411/scottie-barnes-has-no-structural-damage-in-knee/",
