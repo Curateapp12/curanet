@@ -3,6 +3,61 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "0a3facfc6bd50f89",
+      "guid": "6cb12d0c36673c2e8c400285b837cbc1",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-20/quand-la-police-arrete-des-enfants-de-12-ans.php",
+      "title": "Quand la police arrête des enfants de 12 ans",
+      "excerpt": "Il me semble qu’à 12 ou 13 ans, on devrait faire des Lego, regarder les films Harry Potter et jouer au hockey dans la rue.",
+      "published": "2026-12-20T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/6fe0431ac2e03c2db67fdbfe7afc2b6e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "269609ae967fa01c",
+      "guid": "c0d07f488c4a3dc8ae64c14732c1c65a",
+      "link": "https://www.lapresse.ca/actualites/2026-12-20/jeu-en-ligne/le-tsunami-des-paris-deferle-sur-le-sport.php",
+      "title": "Jeu en ligne | Le tsunami des paris déferle sur le sport",
+      "excerpt": "Ce joueur de basket prometteur, c’est Benjamin Millaud, en 2011. Il avait 20 ans. Pendant des années, il a mené une double vie d’athlète le jour et de joueur pathologique le soir. Les paris sportifs, auxquels il a été accro, sont d’ailleurs en train de gangrener le monde du sport : des athlètes…",
+      "published": "2026-12-20T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/6b5cb1b2/d6e77f37917d3f03ac44ee5743fe824d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "4406addc89a0e2ff",
+      "guid": "9111d0364ba03e69bf6532b57e2994b9",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-20/gaza/l-archeologie-en-temps-de-guerre.php",
+      "title": "Gaza | L’archéologie en temps de guerre",
+      "excerpt": "Au deuxième étage de l’Organisation des Nations unies (ONU) à New York, une réplique en cuivre du traité de Kadesh est exposée. Conclu en 1269 avant Jésus-Christ entre l’empire hittite, qui dominait l’Anatolie, et le pharaon Ramsès II, il s’agit du premier traité de paix dont on conserve une trace…",
+      "published": "2026-12-20T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/3c5434de832e3507931e4cb31c85912a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "e33309ec88881aea",
+      "guid": "2551d4afe862362a8e5a4ac101cd84eb",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-20/pierre-est-mort.php",
+      "title": "Pierre est mort",
+      "excerpt": "Je vous ai parlé de Pierre en 2016, quasiment à la même date, Pierre ramassait des bouteilles vides pour suppléer au BS. J’ai ouvert ma porte un jour et il m’a dit : « T’habites icitte ! »",
+      "published": "2026-12-20T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/aefed4b2318e333a80e109da33cd7e1f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "f69e150d9d89ef15",
+      "guid": "df8b40c0d4e93a5da998aa6dbc754503",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-12-20/sante/un-pdg-dans-la-peau-d-un-proche-aidant.php",
+      "title": "Santé | Un PDG dans la peau d’un proche aidant",
+      "excerpt": "Quand sa mère de 96 ans s’est fracturé une épaule l’été dernier, le Dr Lawrence Rosenberg savait ce qui l’attendait : une hospitalisation, une attente dans un lit d’hôpital avant d’obtenir une place en réadaptation et un déclin de sa mobilité. Pour le PDG d’un établissement de santé, il fallait…",
+      "published": "2026-12-20T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/a03e7144cfe83e1dac4e1c6bd6ae5533.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
       "id": "7b10f081d91a4a1d",
       "guid": "f061347e65a5310892ca822be2797365",
       "link": "https://www.lapresse.ca/actualites/national/2026-12-19/cyberattaque-menee-contre-l-alberta/les-renseignements-de-350-000-albertains-voles-affirme-le-gouvernement.php",

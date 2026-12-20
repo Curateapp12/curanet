@@ -3,6 +3,83 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "702c436d8695de53",
+      "guid": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#3",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "published": "2026-12-20T09:37:08.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "5db9eac5905beee9",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#9",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
+      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "excerpt": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "published": "2026-12-20T09:05:24.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "4fedf3a4e19c9eac",
+      "guid": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o#9",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "excerpt": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
+      "published": "2026-12-20T09:03:42.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "49c41bfa2e696cb8",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "excerpt": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+      "published": "2026-12-20T07:45:20.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "d1f9923c42da20ca",
+      "guid": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo#3",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
+      "title": "Doctors could have saved my husband's life - but they let him die",
+      "excerpt": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+      "published": "2026-12-20T07:27:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "e12e363343793491",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "excerpt": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "published": "2026-12-20T06:37:35.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "f3e3f99323880688",
+      "guid": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#3",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "excerpt": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "published": "2026-12-20T05:26:43.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
       "id": "157858c07da2b79f",
       "guid": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o#1",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
@@ -1134,6 +1211,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
       "type": "article",
       "addedAt": "2026-12-18T12:40:47.928Z"
+    },
+    {
+      "id": "f5e4fff567408d1a",
+      "guid": "https://www.bbc.co.uk/news/articles/cqx2ww3l07jwo#4",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ww3l07jwo",
+      "title": "'Exceptional' stained-glass windows found in storage to go on display",
+      "excerpt": "Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.",
+      "published": "2026-12-18T05:59:45.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/930c/live/53087f00-fa41-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
     },
     {
       "id": "cbd86ee74f12cf06",
@@ -3193,6 +3281,17 @@
       "addedAt": "2026-12-15T16:47:06.990Z"
     },
     {
+      "id": "4aa02e9d7558e3bc",
+      "guid": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o",
+      "title": "New press-up world record goes to 98-year-old man",
+      "excerpt": "A former engineer becomes the oldest person to do 25 consecutive press-ups.",
+      "published": "2026-12-15T06:57:18.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9217/live/c0b9a3e0-f85b-11f1-a11e-7d1d67700488.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
       "id": "42ed1e26e0f79377",
       "guid": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo#2",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo",
@@ -3202,6 +3301,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e613/live/dc761db0-f870-11f1-8195-9b194497d3ab.jpg",
       "type": "article",
       "addedAt": "2026-12-15T16:47:06.990Z"
+    },
+    {
+      "id": "0a97406e8f1a92be",
+      "guid": "https://www.bbc.co.uk/news/articles/cm36gl35kk98o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cm36gl35kk98o",
+      "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
+      "excerpt": "Farmer Neil had no idea that Annabelle was pregnant until he saw \"two sets of eyes shining back\" at him.",
+      "published": "2026-12-15T06:11:27.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cf5/live/129ffde0-f860-11f1-a177-cdd300155b36.jpg",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
     },
     {
       "id": "cf7833ef198e42c8",

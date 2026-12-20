@@ -3,6 +3,72 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "4bba73972600e494",
+      "guid": "4558758f-27d3-4295-b3ca-ab445f7b75c2",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+      "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+      "excerpt": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
+      "published": "2026-12-20T10:42:44.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a6da8b21-bf33-4ca1-be72-18eaa36c5c8e/AAABomXRrs4/AAABnSSvrFg/16x9-big/weihnachtsmarkt-koeln-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "dcf2668ee1922e3a",
+      "guid": "ac395fb0-b8cc-4773-9e5d-b32e250f9157",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+      "excerpt": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+      "published": "2026-12-20T09:57:16.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "f2a8e36440fe14d7",
+      "guid": "052b9907-3bfb-4c9f-9fc6-402054a443f8",
+      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "excerpt": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+      "published": "2026-12-20T09:43:35.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "cade538153b66a33",
+      "guid": "e5df5e2b-424f-4fff-867f-1cf9cc76663b",
+      "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+      "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+      "excerpt": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+      "published": "2026-12-20T09:35:21.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c4ec899f-6026-41ef-aefc-814447f9f7c8/AAABopLOQzU/AAABnSSvrFg/16x9-big/us-marines-jet-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "8c050e041549e872",
+      "guid": "8c252f13-069c-4d6b-b4fd-901cbe8688ec",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "title": "Neue Welle von Cyberangriffen in Australien",
+      "excerpt": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+      "published": "2026-12-20T08:17:01.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3efc61c2-6295-4214-80ae-88ba4558d293/AAABopKGjhU/AAABnSSvrFg/16x9-big/australien-hackerangriff-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
+      "id": "08d3f00cd2b71d0f",
+      "guid": "11a799fb-7ba6-431b-92a9-c502319fd7cb",
+      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "excerpt": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+      "published": "2026-12-20T07:46:03.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-20T10:48:25.975Z"
+    },
+    {
       "id": "622ac23466e44a62",
       "guid": "550e5337-818f-40d8-9def-788774e105c5",
       "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
