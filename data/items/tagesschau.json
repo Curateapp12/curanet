@@ -3,6 +3,83 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "a8933e1185d99dcd",
+      "guid": "480b9531-97bb-471b-acfe-432e9ecb55eb",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "excerpt": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
+      "published": "2026-12-21T21:55:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "bdb5cd2ac209beb4",
+      "guid": "d37c02cd-a92f-4b06-b2fc-fe32141cc2c3",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "excerpt": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
+      "published": "2026-12-21T20:51:23.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/b5dad209-7d9d-4eda-8609-735146842721/AAABopnDrLU/AAABnSSvrFg/16x9-big/serbien-306.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "f02ea07fb2472f5d",
+      "guid": "7bb1e647-90fe-45b6-9022-d6783e595b76",
+      "link": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+      "title": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "excerpt": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+      "published": "2026-12-21T19:20:02.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/de052622-283e-4e1f-8943-4652e8c6c6cc/AAABoplgxFQ/AAABnSSvrFg/16x9-big/gaza-weihnachten-gottesdienst-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "a4da43ff1743baf0",
+      "guid": "92b0cdbc-351a-448e-8370-207c7d1d1a14",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+      "title": "Kosten für Pflegeheime deutlich gestiegen",
+      "excerpt": "Etwa 800.000 Menschen in Deutschland leben in Pflegeheimen. Nur einen Teil der Kosten für ihre Versorgung übernimmt die Pflegeversicherung, den Rest zahlen sie selbst. Dieser Eigenanteil ist zuletzt deutlich gestiegen.",
+      "published": "2026-12-21T17:26:02.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e81135fc-61b5-4916-9a7b-675687b0df9b/AAABopmDOxM/AAABnSSvrFg/16x9-big/pflegeheim-kosten-120.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "b49cb0e01a86af1e",
+      "guid": "0a0c27ed-2578-4ea1-93b3-d82218d67293",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
+      "title": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
+      "excerpt": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping.",
+      "published": "2026-12-21T16:53:50.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1492f425-c622-47c3-bc6f-7153830706a3/AAABopmGEt4/AAABnSSvrFg/16x9-big/dobrindt-606.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "fe2daa433c398bf1",
+      "guid": "fc3348e7-32bc-4d68-b379-7ade61ec1593",
+      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+      "title": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+      "excerpt": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac.",
+      "published": "2026-12-21T16:35:32.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e58eef63-1ce7-4e0f-9136-f0bd22cd1561/AAABopjcGQk/AAABnSSvrFg/16x9-big/weihnachtsstand-istanbul-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "df7fc3a197cf9412",
+      "guid": "2d3aa357-a6ec-4c60-b2ad-e9e7d8ed1709",
+      "link": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+      "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+      "excerpt": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewerkschaft den Druck mit Warnstreiks erhöhen.",
+      "published": "2026-12-21T15:29:36.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/6db64259-385e-4a9c-9d46-a79fe7a7aaf1/AAABopkYw90/AAABnSSvrFg/16x9-big/volkswagen-demonstration-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
       "id": "0f87f02859f95615",
       "guid": "6790e09d-2db2-4d58-9216-4986afa3a390",
       "link": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",

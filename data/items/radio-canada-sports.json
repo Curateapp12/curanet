@@ -3,6 +3,127 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "5a5d9bdae67f47c4",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308930/ballou-tabla-fc-supra-prodie-retour-maison",
+      "link": "https://ici.radio-canada.ca/article/sports/2308930/ballou-tabla-fc-supra-prodie-retour-maison",
+      "title": "Ballou Tabla, l’enfant prodige de retour « à la maison »",
+      "excerpt": "Autrefois connu comme un prodige du soccer québécois, Ballou Tabla signe avec le FC Supra du Québec.",
+      "published": "2026-12-21T22:22:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ballou-tabla-fc-supra-quebec-92309.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "5000e7957b02724f",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308932/loic-meillard-slalom-alta-badia",
+      "link": "https://ici.radio-canada.ca/article/sports/2308932/loic-meillard-slalom-alta-badia",
+      "title": "Loïc Meillard remporte le slalom d’Alta Badia",
+      "excerpt": "Le Suisse a signé à 30 ans sa dixième victoire en Coupe du monde, sa première depuis janvier 2026.",
+      "published": "2026-12-21T22:01:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/loic-meillard-15371.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1c1aaa7450ab5480",
+      "guid": "https://ici.radio-canada.ca/article/info/2308878/anthony-gosselin-rouge-noir-contrat-2028",
+      "link": "https://ici.radio-canada.ca/article/info/2308878/anthony-gosselin-rouge-noir-contrat-2028",
+      "title": "Anthony Gosselin reste fidèle au Rouge et Noir",
+      "excerpt": "Le centre-arrière québécois jouera à Ottawa pendant deux autres saisons.",
+      "published": "2026-12-21T20:47:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/rouge-et-noir-football-canadien-anthony-gosselin-11442.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "90702f6d062a6330",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308905/mls-cf-montreal-repechage-enabulele",
+      "link": "https://ici.radio-canada.ca/article/sports/2308905/mls-cf-montreal-repechage-enabulele",
+      "title": "Repêchage de la MLS : le CF Montréal choisit Osato Enabulele au 1er rang",
+      "excerpt": "L'Américain, un milieu de terrain, a disputé les deux dernières saisons à l'Université de Washington",
+      "published": "2026-12-21T20:46:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/osato-enabulele-universite-washington-soccer.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "2d0ba10dc6520981",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10841329/s-inscrire-aux-loisirs-communautaires-un-sport-en-soi",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10841329/s-inscrire-aux-loisirs-communautaires-un-sport-en-soi",
+      "title": "S’inscrire aux loisirs communautaires : un sport en soi",
+      "excerpt": "S’inscrire aux activités récréatives offertes dans les centres communautaires peut être un vrai parcours du combattant. Quelle est la meilleure stratégie pour réserver un cours?",
+      "published": "2026-12-21T20:23:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/sport-jeune-volleyball-activite-physique-adolescent.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "81adcdf4500eb10c",
+      "guid": "https://ici.radio-canada.ca/article/info/2308804/tubes-glissade-pente-ville-couts",
+      "link": "https://ici.radio-canada.ca/article/info/2308804/tubes-glissade-pente-ville-couts",
+      "title": "Fin des glissades en tube au Mont-Fortin et ouverture partielle mardi",
+      "excerpt": "La station ouvrira mardi de 9h à 16h. Il n’y aura que le versant de l’arbalète qui sera alors accessible.",
+      "published": "2026-12-21T20:01:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mont-fortin-neige-ski.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "e80e07784737b38c",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308886/fc-supra-quebec-montreal-concordia",
+      "link": "https://ici.radio-canada.ca/article/sports/2308886/fc-supra-quebec-montreal-concordia",
+      "title": "Le FC Supra déménage à Montréal",
+      "excerpt": "Le club jouera la saison prochaine sur le terrain du campus Loyola de l’Université Concordia.",
+      "published": "2026-12-21T19:51:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/dossier/16x9/fc-supra.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "ccf51916b9f5dd81",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10841133/mini-palettes-roses-rencontrent-leurs-idoles",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10841133/mini-palettes-roses-rencontrent-leurs-idoles",
+      "title": "Les Mini-Palettes Roses rencontrent leurs idoles",
+      "excerpt": "Les membres des Mini-Palettes Roses, une ligue de hockey composée de jeunes filles des Laurentides, ont eu la chance de rencontrer leurs idoles de la Victoire de Montréal.",
+      "published": "2026-12-21T17:24:20.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/mini-palettes-roses-victoire-montreal.png",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "48710ca9defe47c1",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308829/baseball-mlb-blue-jays-toronto-bilan",
+      "link": "https://ici.radio-canada.ca/article/sports/2308829/baseball-mlb-blue-jays-toronto-bilan",
+      "title": "Une année difficile pour les Blue Jays après avoir atteint la Série mondiale",
+      "excerpt": "Vladimir Guerrero fils n'a frappé que neuf circuits.",
+      "published": "2026-12-21T17:18:55.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kazuma-okamoto.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "e2bfaaabca679f52",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308792/football-lcf-alouettes-montreal-alexandre-gagne",
+      "link": "https://ici.radio-canada.ca/article/sports/2308792/football-lcf-alouettes-montreal-alexandre-gagne",
+      "title": "Les Alouettes octroient un contrat d’une saison à Alexandre Gagné",
+      "excerpt": "Il est le capitaine des unités spéciales depuis plusieurs années.",
+      "published": "2026-12-21T16:05:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/alexandre-gagne-alouettes-montreal-football-lcf-match.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1c3f158ecda4d43b",
+      "guid": "https://ici.radio-canada.ca/article/sports/2308784/soccer-mls-cf-montreal",
+      "link": "https://ici.radio-canada.ca/article/sports/2308784/soccer-mls-cf-montreal",
+      "title": "Le CF Montréal prolonge les contrats de deux joueurs",
+      "excerpt": "Craig a décroché en novembre le trophée Jason-Di-Tullio.",
+      "published": "2026-12-21T15:38:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/brandan-craig-67788.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
       "id": "763fab0c29b62c4d",
       "guid": "https://ici.radio-canada.ca/article/sports/2308761/football-nfl-lions-detroit-vikings-minnesota",
       "link": "https://ici.radio-canada.ca/article/sports/2308761/football-nfl-lions-detroit-vikings-minnesota",
@@ -320,6 +441,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/tellement-hockey-balado-alexandre-texier-29645.png",
       "type": "article",
       "addedAt": "2026-12-19T01:16:24.191Z"
+    },
+    {
+      "id": "5f8f4ca207310273",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-croisee/segments/rattrapage/2560302/pourquoi-a-t-on-invente-sports-competitifs",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-croisee/segments/rattrapage/2560302/pourquoi-a-t-on-invente-sports-competitifs",
+      "title": "Pourquoi a-t-on inventé les sports compétitifs?",
+      "excerpt": "LNH, Champions league, Euroligue de basket-ball, NFL, NBA, World Surf League, etc…. Voici une courte liste non exhaustive des compétitions sportives en cours en ce moment dans le monde. Dans le cadre de notre segment à l’émission où on reçoit des questions de tout genre, de jeunes en immersion…",
+      "published": "2026-12-18T22:05:41.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jeu-hockey-table-geant-granby.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
     },
     {
       "id": "fd8f59a40458ce5e",

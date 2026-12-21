@@ -3,6 +3,105 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "e5b50538ae4a08e7",
+      "guid": "19b8b264a2b831eba71af5a6cdece6c0",
+      "link": "https://www.lapresse.ca/actualites/national/2026-12-21/defense/les-etats-unis-approuvent-la-vente-de-16-helicopteres-black-hawk-au-canada.php",
+      "title": "Défense | Les États-Unis approuvent la vente de 16 hélicoptères Black Hawk au Canada",
+      "excerpt": "Les États-Unis ont donné leur feu vert à une demande du gouvernement canadien visant l’achat de 16 hélicoptères Black Hawk, dans le cadre d’un contrat d’équipement militaire d’une valeur d’environ 1,8 milliard.",
+      "published": "2026-12-21T21:53:01.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/8a49e1b195b1354c97237aabc6060c02.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "fb1f937982d373ad",
+      "guid": "cb374daef3cc37f0b242b4f5fc100e7f",
+      "link": "https://www.lapresse.ca/actualites/2026-12-21/ce-qu-il-faut-savoir-ce-lundi/cocktail-meteo-saint-constant-et-funerailles-de-paul-martin.php",
+      "title": "Ce qu’il faut savoir ce lundi | Cocktail météo, Saint-Constant et funérailles de Paul Martin",
+      "excerpt": "La journée passe vite. Voici les trois nouvelles qui ont marqué l’actualité jusqu’ici.",
+      "published": "2026-12-21T21:45:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/2f062da3ae773704a8e198f9bdb66dc5.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1f96aa8fc78651dc",
+      "guid": "746f1fe3997c3b5bb056cac9ba31529e",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-adolescents-happes-par-une-conductrice.php",
+      "title": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre adolescents happés par une conductrice",
+      "excerpt": "Quatre piétons adolescents ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
+      "published": "2026-12-21T21:04:07.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/c8220d2ecd613062b6c848551d5460f5.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "0c447515ecfa9e34",
+      "guid": "579ec40dc09237e88d5c6fafbf52406b",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-12-21/le-pic-d-influenza-et-de-covid-19-risque-de-survenir-durant-les-fetes.php",
+      "title": "Le pic d’influenza et de COVID-19 risque de survenir durant les Fêtes",
+      "excerpt": "Moins du tiers des adultes québécois souffrant d’une maladie chronique se sont fait vacciner contre l’influenza et la COVID-19. La directrice nationale de santé publique du Québec leur lance un ultime appel à la vaccination. Le pic d’influenza et de COVID-19 pourrait survenir durant le temps des…",
+      "published": "2026-12-21T18:40:34.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/870df35fc8733bb6a1c3621535a9ece0.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "c748d60f4a25a0cf",
+      "guid": "fa7a5e2195fe3d69b6af478774dee8de",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/les-policiers-mettent-la-main-sur-27-kilos-de-cocaine-a-montreal.php",
+      "title": "Les policiers mettent la main sur 27 kilos de cocaïne à Montréal",
+      "excerpt": "Les policiers montréalais ont frappé fort juste avant Noël : un important coup de filet a permis la saisie de 27 kilogrammes de cocaïne et l’arrestation de cinq suspects.",
+      "published": "2026-12-21T18:11:49.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/753053bdd0863ec2b557220ed0aa8591.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "9c2e22b9f5cb7399",
+      "guid": "67d4698a711d3dcabbca830b3652c830",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-21/21e-premier-ministre-du-canada/paul-martin-aura-des-funerailles-d-etat.php",
+      "title": "21e premier ministre du Canada | Paul Martin aura des funérailles d’État",
+      "excerpt": "Des funérailles d’État seront organisées le 30 janvier prochain, à Ottawa, pour honorer la mémoire de l’ancien premier ministre Paul Martin.",
+      "published": "2026-12-21T17:37:43.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/9786765e/3d4964d1ec093ad2afa65a607e69a965.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "83f4362d0df05ed5",
+      "guid": "190b61affc32397ca54fb4e5adcd1f06",
+      "link": "https://www.lapresse.ca/actualites/environnement/2026-12-21/fortes-pluies-et-rafales/les-deplacements-pourraient-etre-compliques-a-noel.php",
+      "title": "Fortes pluies et rafales | Les déplacements pourraient être compliqués à Noël",
+      "excerpt": "D’importantes quantités de pluie et des rafales sont attendues le jeudi 24 décembre. Ce cocktail météo, qui sera suivi d’un front froid, pourrait jouer les trouble-fête sur les routes du Québec pour Noël.",
+      "published": "2026-12-21T17:00:17.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/31211c5b15713b0a8dbfc2ab99fcc27e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "74798dcad339e28b",
+      "guid": "fa22e23ecf953c6a864b111fdd86ffdd",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cocktails-molotov-et-course-poursuite-dans-le-bas-saint-laurent.php",
+      "title": "Cocktails Molotov et course-poursuite dans le Bas-Saint-Laurent",
+      "excerpt": "Détonations, cocktails Molotov, course-poursuite, voiture volée… La nuit de dimanche a été agitée dans le Bas-Saint-Laurent, où ce qui a commencé comme une apparente attaque ciblée contre une résidence s’est transformé en chasse à l’homme.",
+      "published": "2026-12-21T16:33:25.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/fc99fcb07c4038d796c0a381996f27e8.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1dbe8c7bd2bd06df",
+      "guid": "042218e7f82b353ea62868e76d85f143",
+      "link": "https://www.lapresse.ca/actualites/2026-12-21/selon-la-presse-canadienne/mark-carney-a-nouveau-personnalite-mediatique-de-l-annee.php",
+      "title": "Selon La Presse Canadienne | Mark Carney à nouveau personnalité médiatique de l’année",
+      "excerpt": "Pour la deuxième année consécutive, le premier ministre Mark Carney a été désigné « Personnalité médiatique de l’année » par La Presse Canadienne.",
+      "published": "2026-12-21T15:12:04.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/82252cdd85c330788e36bfacbd597af0.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
       "id": "8a8e8b33b226fe56",
       "guid": "38157b50c5323a5e976fbd851d430954",
       "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/monteregie/mort-suspecte-d-un-enfant-a-saint-constant.php",
