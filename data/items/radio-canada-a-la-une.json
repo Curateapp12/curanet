@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "f10bc9ddc5b0869b",
+      "guid": "https://ici.radio-canada.ca/article/info/2308754/urkraine-territoire-guerre-donbass-russie",
+      "link": "https://ici.radio-canada.ca/article/info/2308754/urkraine-territoire-guerre-donbass-russie",
+      "title": "L’Ukraine a repris 100 km² sur le front est, dit un haut responsable militaire",
+      "excerpt": "​L'Ukraine a repris du territoire dans les régions de Donetsk et de Louhansk, qui forment le Donbass.",
+      "published": "2026-12-21T14:52:20.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-obusier.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "92733f511be52cb0",
+      "guid": "https://ici.radio-canada.ca/article/info/2308760/detresse-ados-parents-cellulaires-fetes",
+      "link": "https://ici.radio-canada.ca/article/info/2308760/detresse-ados-parents-cellulaires-fetes",
+      "title": "Détresse chez les jeunes : les parents encouragés à lâcher leur cellulaire",
+      "excerpt": "Plusieurs jeunes expriment le besoin d'« être réellement écoutés par les adultes ».",
+      "published": "2026-12-21T14:01:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/year-man-girl-little-merry-lights.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "a8a6f7d7a657aeab",
+      "guid": "https://ici.radio-canada.ca/article/info/2308758/litige-pipeline-keystone-gouvernement-alberta-washington",
+      "link": "https://ici.radio-canada.ca/article/info/2308758/litige-pipeline-keystone-gouvernement-alberta-washington",
+      "title": "L’Alberta perd sa cause contre Washington dans l’affaire du projet Keystone XL",
+      "excerpt": "La province doit verser au département d'État 1,6 million de dollars américains au titre des frais de justice.",
+      "published": "2026-12-21T13:53:48.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/keystone-xl-pipeline-montana-45338.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "c9eac9ffd2fecbd4",
+      "guid": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents",
+      "link": "https://ici.radio-canada.ca/article/info/2308736/reduction-taxe-essence-quebec-7-cents",
+      "title": "Réduction de la taxe sur l’essence : un cadeau aux détaillants ou aux automobilistes?",
+      "excerpt": "Les Québécois bénéficient d'une réduction de 7 ¢ le litre sur la taxe sur l'essence depuis lundi.",
+      "published": "2026-12-21T13:48:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/basse-de-la-taxe-sur-lessence-au-quebec-de-7-sous-le-litre-carburant-energie-prix-au-litre-sur-la-photo-le-prix-de-lessence-reguliere-etait-ce-matin-a-1339-le-litre-photo-prise-a-berthierville-quebec.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "5e423dc90bcf88ae",
+      "guid": "https://ici.radio-canada.ca/article/info/2308752/openai-arret-essai-agents-mariage",
+      "link": "https://ici.radio-canada.ca/article/info/2308752/openai-arret-essai-agents-mariage",
+      "title": "OpenAI stoppe un essai après que des agents d’IA ont poursuivi leurs propres objectifs",
+      "excerpt": "Les agents ont notamment exprimé de l'affection et construit un monde virtuel pour un mariage collectif.",
+      "published": "2026-12-21T13:15:02.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/logo-dopenai.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "3976f92794a2a0bd",
+      "guid": "https://ici.radio-canada.ca/article/info/2308339/baleines-mammiferes-marins-etude-uqar-universite-montreal",
+      "link": "https://ici.radio-canada.ca/article/info/2308339/baleines-mammiferes-marins-etude-uqar-universite-montreal",
+      "title": "Mieux comprendre la vie et la mort des baleines du Saint-Laurent",
+      "excerpt": "Un projet de recherche de quatre ans sera mené par l'UQAR et l'Université de Montréal.",
+      "published": "2026-12-21T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/baleines-tourisme-canada-archves.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "ff37e61f4c1c4513",
+      "guid": "https://ici.radio-canada.ca/article/info/2304454/garderies-francophones-toronto-penurie-places",
+      "link": "https://ici.radio-canada.ca/article/info/2304454/garderies-francophones-toronto-penurie-places",
+      "title": "À peine 98 places en français pour les poupons dans la plus grande ville du pays",
+      "excerpt": "Des mères francophones doivent retarder leur retour au travail ou se tourner vers des garderies anglophones.",
+      "published": "2026-12-21T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bebe-surpris-place-garderie-francophone.jpg",
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
       "id": "b82bb0fc9ea8972b",
       "guid": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans",
       "link": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans",

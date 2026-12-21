@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "d98fb7b1696184fb",
+      "guid": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "excerpt": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "published": "2026-12-21T15:01:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "fc6d92de1dd578b3",
+      "guid": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "excerpt": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "published": "2026-12-21T12:56:24.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
+      "id": "3be4202b51c6d2a8",
+      "guid": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "title": "European railway operator Eurostar discloses data breach",
+      "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "published": "2026-12-21T11:38:02.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-21T15:11:40.735Z"
+    },
+    {
       "id": "922b219737d5c516",
       "guid": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
       "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
