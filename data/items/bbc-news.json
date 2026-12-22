@@ -3,6 +3,171 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "e596376480ce56ec",
+      "guid": "https://www.bbc.co.uk/news/articles/crlyy43184q7o#5",
+      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "published": "2026-12-22T03:30:59.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/c675b1c0-fda1-11f1-abaf-b5bc6383ddef.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "94cbe893e30ed629",
+      "guid": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo",
+      "title": "The Papers: 'He has broken me' and 'Silence isn't an option'",
+      "excerpt": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
+      "published": "2026-12-22T03:04:51.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c1c/live/862ef8a0-fdb1-11f1-ab39-9f464ff9aaaa.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "5b73c6f4325552d8",
+      "guid": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo#5",
+      "link": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo",
+      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+      "excerpt": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
+      "published": "2026-12-22T02:57:03.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "b09918d89a4d6358",
+      "guid": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#5",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "published": "2026-12-22T02:55:57.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "f5fdc91cb53fbbc2",
+      "guid": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "excerpt": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "published": "2026-12-22T01:03:42.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "0fc08dc29dbfe7f2",
+      "guid": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro#3",
+      "link": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro",
+      "title": "Rain and wind forecast ahead of mild Christmas Day",
+      "excerpt": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
+      "published": "2026-12-22T00:56:38.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a792/live/5423b1c0-fd5c-11f1-bba1-1dc7aaef0ea9.png",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "813bea6102ff198e",
+      "guid": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo#2",
+      "link": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo",
+      "title": "Why I'm choosing to spend Christmas alone",
+      "excerpt": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
+      "published": "2026-12-22T00:50:11.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/251e/live/01447d90-ef1a-11f1-be7b-cbbb60768047.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "a8822c82fc6d1673",
+      "guid": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro#3",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro",
+      "title": "New York City parents get a free night off just before the holidays",
+      "excerpt": "New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.",
+      "published": "2026-12-22T00:48:32.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2bc/live/2a15d1f0-f7f4-11f1-955c-975520b26ff2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "23b6a7af129d9a45",
+      "guid": "https://www.bbc.co.uk/news/articles/c8n500k4694wo#2",
+      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "excerpt": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "published": "2026-12-22T00:41:08.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "d19a23415e151ed0",
+      "guid": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "excerpt": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "published": "2026-12-22T00:08:36.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "5dc5b1be79c93510",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "excerpt": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "2026-12-22T00:06:14.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "dadd4364090f3ff1",
+      "guid": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko#2",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "published": "2026-12-22T00:01:13.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "a7398b51ab849f80",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "published": "2026-12-21T23:59:48.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "1d0b3932261fd5b9",
+      "guid": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "excerpt": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "published": "2026-12-21T23:02:47.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "e46c4b00c8d2d851",
+      "guid": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o#9",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o",
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "excerpt": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "published": "2026-12-21T22:52:40.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
       "id": "94ac4f93b6039c9c",
       "guid": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
@@ -49842,17 +50007,6 @@
       "thumbnail": "https://ichef.bbci.co.uk/images/ic/240x135/p0l7jnbt.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "ab6a553e19ac4e00",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m0031xrp?at_mid=IuxXst2lrL&at_campaign=Fury&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0031xrp&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Fury&at_bbc_team=BBC#7",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0031xrp?at_audience_id=SS&at_bbc_team=BBC&at_brand=m0031xrp&at_campaign_type=owned&at_format=image&at_link_title=Fury&at_mid=IuxXst2lrL&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
-      "title": "Brad Pitt stars as a raw recruit on a dangerous mission in WWII",
-      "excerpt": "Film following a battle-hardened US tank crew taking on the enemy’s brutal rearguard action",
-      "published": "2026-09-22T23:46:03.000Z",
-      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70b1/live/90d63660-bcbb-11f1-babe-4199b0e7ccea.jpg",
-      "type": "article",
-      "addedAt": "2026-10-07T17:30:27.895Z"
     }
   ]
 }

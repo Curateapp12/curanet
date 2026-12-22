@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "990fde59b9f30064",
+      "guid": "https://ici.radio-canada.ca/article/info/2308926/budget-ville-marie-temiscamingue-politique-municipale",
+      "link": "https://ici.radio-canada.ca/article/info/2308926/budget-ville-marie-temiscamingue-politique-municipale",
+      "title": "Les taxes municipales augmentent de 3,2 % à Ville-Marie",
+      "excerpt": "Pour une propriété évaluée à 250 000 $, l’augmentation sera de 96 $.",
+      "published": "2026-12-22T01:03:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sebastien-lebel-maire-ville-marie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "6b7936e4d0b96f8b",
+      "guid": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale",
+      "link": "https://ici.radio-canada.ca/article/info/2308785/budget-valdor-taxes-politique-municipale",
+      "title": "Val-d’Or limite la hausse de taxes à 4,3 %",
+      "excerpt": "Le budget 2027 de la Ville s'élève à 90,4 millions $, une hausse de 6 M$ par rapport à 2026.",
+      "published": "2026-12-22T01:00:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/serge-allard-ville-val-dor-budget-politique-municipale.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "ae92cc34ff541d03",
+      "guid": "https://ici.radio-canada.ca/article/info/2308953/avis-imposition-infrastructures-taxes",
+      "link": "https://ici.radio-canada.ca/article/info/2308953/avis-imposition-infrastructures-taxes",
+      "title": "Une augmentation de près de 5 % du compte de taxes à Dolbeau-Mistassini",
+      "excerpt": "Il grimpera en raison de la hausse de la taxe foncière et de la création d’un fonds pour les infrastructures.",
+      "published": "2026-12-22T01:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/budget-dolbeau-mistassini.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "048f378b33af5667",
+      "guid": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh",
+      "link": "https://ici.radio-canada.ca/article/info/2308954/projets-interet-national-jonathan-germain-pekuakamiulnuatsh",
+      "title": "Les élus de Mashteuiatsh se dressent contre la loi C-39",
+      "excerpt": "La Première Nation ilnue estime qu’elle bafoue les droits ancestraux.",
+      "published": "2026-12-22T00:15:19.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mashteuiatsh-sculpture-lac-innu-autochtone.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "17bd624e10c203d9",
+      "guid": "https://ici.radio-canada.ca/videos/1-10841530/pq-encourage-a-legiferer-sur-qualite-air",
+      "link": "https://ici.radio-canada.ca/videos/1-10841530/pq-encourage-a-legiferer-sur-qualite-air",
+      "title": "Le PQ encouragé à légiférer sur la qualité de l'air",
+      "excerpt": "La pression vient notamment du Réseau national des conseils régionaux en environnement du Québec, qui demande au gouvernement péquiste de « légiférer pour que le Québec se dote d’une stratégie nationale sur la qualité de l’air afin de mieux protéger la santé de la population dans toutes les régions.",
+      "published": "2026-12-21T23:57:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/smog-quebec-qualite-air-feu-forets.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "72750e282d64f0b4",
+      "guid": "https://ici.radio-canada.ca/videos/1-10841504/caribou-encore-statu-quo-a-quebec",
+      "link": "https://ici.radio-canada.ca/videos/1-10841504/caribou-encore-statu-quo-a-quebec",
+      "title": "Caribou : encore le statu quo à Québec",
+      "excerpt": "Avec un nouveau gouvernement à Québec, l'urgence d'agir et de restaurer son habitat est toujours là.",
+      "published": "2026-12-21T23:25:12.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/caribou-gaspesie-histoire-pascal-alain.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
       "id": "4975a77641d867e9",
       "guid": "https://ici.radio-canada.ca/en-bref/1-10841387/que-font-nouveaux-espions-canadiens-a-etranger",
       "link": "https://ici.radio-canada.ca/en-bref/1-10841387/que-font-nouveaux-espions-canadiens-a-etranger",

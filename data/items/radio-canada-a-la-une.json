@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "dfc2ec5e746ce0e2",
+      "guid": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
+      "title": "Le nouveau premier ministre israélien va rencontrer Donald Trump mardi",
+      "excerpt": "Gadi Eisenkot se rendra aux États-Unis pour sa première rencontre avec le président américain.",
+      "published": "2026-12-22T02:54:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-premier-ministre-israel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "885f197b087dc68d",
+      "guid": "https://ici.radio-canada.ca/article/info/2308961/action-collective-booking-voyage",
+      "link": "https://ici.radio-canada.ca/article/info/2308961/action-collective-booking-voyage",
+      "title": "Une demande d’action collective déposée contre Booking.com",
+      "excerpt": "L'entreprise Booking.com fait l'objet d'une demande d'action collective pour des difficultés de remboursement.",
+      "published": "2026-12-22T02:04:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/booking.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "8c64cd0d073b17a7",
+      "guid": "https://ici.radio-canada.ca/article/info/2308955/intervention-etats-unis-cuba-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2308955/intervention-etats-unis-cuba-trump",
+      "title": "Des voix s’élèvent contre une intervention américaine à Cuba pendant les Fêtes",
+      "excerpt": "Des craintes circulent quant à une opération des États-Unis semblable à celle au Venezuela pendant les Fêtes.",
+      "published": "2026-12-22T01:45:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/crise-humanitaire-cuba-havane.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "c09ad935ac448cd5",
+      "guid": "https://ici.radio-canada.ca/article/info/2308952/manifestations-contre-privatisation-aeroports-canada",
+      "link": "https://ici.radio-canada.ca/article/info/2308952/manifestations-contre-privatisation-aeroports-canada",
+      "title": "Des manifestations contre la privatisation dans quatre grands aéroports canadiens",
+      "excerpt": "Au pays, les aéroports commerciaux appartiennent à l’État et sont gérés par des autorités à but non lucratif.",
+      "published": "2026-12-22T00:01:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifs-toronto-aeroport.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "95dc255c14a8292a",
+      "guid": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
+      "link": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
+      "title": "Le Congrès américain adopte une loi pour limiter l’exportation de puces informatiques",
+      "excerpt": "Approuvé par le Sénat dimanche, ce projet de loi est accepté par le Congrès américain.",
+      "published": "2026-12-21T23:50:37.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/capitol-washington-60901.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
+      "id": "479b2d79ae62863a",
+      "guid": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
+      "link": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
+      "title": "Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage",
+      "excerpt": "La fusée Starship, issue de la compagnie aérospatiale d'Elon Musk, a décollé du Texas lundi soir.",
+      "published": "2026-12-21T22:57:08.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spacex-starship-fusee-decollage-musk.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T03:55:11.269Z"
+    },
+    {
       "id": "0608fcf7de682327",
       "guid": "https://ici.radio-canada.ca/article/info/2308884/sante-quebec-maladies-urgences-fetes",
       "link": "https://ici.radio-canada.ca/article/info/2308884/sante-quebec-maladies-urgences-fetes",
