@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "2c6fa0427bf4ecc5",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10841735/itinerance-c-est-quoi-projet-logements-dans-un-ancien-motel-moncton",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10841735/itinerance-c-est-quoi-projet-logements-dans-un-ancien-motel-moncton",
+      "title": "Itinérance : c’est quoi le projet de logements dans un ancien motel de Moncton?",
+      "excerpt": "Un ancien motel, situé à l’est de la rue Main de Moncton, pourrait être aménagé en logements de transition pour sans-abris.",
+      "published": "2026-12-22T14:10:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-vignette-motel-moncton-margaud.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "e830d7f703a26d73",
+      "guid": "https://ici.radio-canada.ca/videos/1-10841712/famille-leblanc-et-moyenne-rig-un-noel-en-jeunesse",
+      "link": "https://ici.radio-canada.ca/videos/1-10841712/famille-leblanc-et-moyenne-rig-un-noel-en-jeunesse",
+      "title": "La Famille LeBlanc et Moyenne Rig : un Noël en jeunesse",
+      "excerpt": "À Saint-Jean (N.-B.) le 5 décembre dernier, La Famille LeBlanc et le groupe Moyenne Rig s'unissaient pour offrir un spectacle de Noël acadien où la jeunesse célèbre la tradition. L'animatrice Anne-Marie Parenteau a rencontré quelques membres des deux formations pour en parler.",
+      "published": "2026-12-22T13:56:42.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/famille-leblanc-moyenne-rig-spectacle-noel.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "74489cf45e3f5f5f",
+      "guid": "https://ici.radio-canada.ca/videos/1-10841330/acadian-embassy-allo-anne-marie",
+      "link": "https://ici.radio-canada.ca/videos/1-10841330/acadian-embassy-allo-anne-marie",
+      "title": "Acadian Embassy : « Allo Anne-Marie! »",
+      "excerpt": "Le label de musique Acadien Embassy lance cette année un album compilation du temps des Fêtes, « Noël dans les Maritimes ». L'album comprend des chansons de plusieurs artistes qui sont avec le label comme Serena Wu, Maude Saulnier, French for Horse et bien d'autres­. Trevor Murphy, propriétaire et…",
+      "published": "2026-12-22T12:59:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/allo-anne-marie-acadian-embassy-album-noel-dans-les-maritimes-trevor-murphy.png",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "06ccff65f1176313",
+      "guid": "https://ici.radio-canada.ca/article/info/2308972/tempete-noel-neige-pluie-vents-nb-ne",
+      "link": "https://ici.radio-canada.ca/article/info/2308972/tempete-noel-neige-pluie-vents-nb-ne",
+      "title": "Neige, pluie verglaçante et vents forts risquent de jouer les trouble-fêtes à Noël",
+      "excerpt": "Un mélange de précipitations hivernales risque de compliquer les déplacements la veille et le jour de Noël.",
+      "published": "2026-12-22T12:07:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neige-noel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
       "id": "017f22fc3ac9cee8",
       "guid": "https://ici.radio-canada.ca/article/info/2306236/accueil-sainte-famille-logements-violence",
       "link": "https://ici.radio-canada.ca/article/info/2306236/accueil-sainte-famille-logements-violence",
@@ -188,6 +232,28 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/ptot-bout-acadie-telephone-automatique-memramcook-journal-evangeline.png",
       "type": "article",
       "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1eaf6dfca3201a9c",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-samedi/segments/rattrapage/2560569/animaux-compagnie-ne-sont-pas-cadeaux",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-samedi/segments/rattrapage/2560569/animaux-compagnie-ne-sont-pas-cadeaux",
+      "title": "Les animaux de compagnie ne sont pas des cadeaux",
+      "excerpt": "Malgré tous les animaux qui sortent des boîtes d’emballage dans les films de Noël, offrir un être vivant en cadeau n’est pas une bonne idée.",
+      "published": "2026-12-19T12:07:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chat-noel-decorations.png",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "4e081d36bec20c4c",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-samedi/segments/rattrapage/2560570/une-nouvelle-emission-country-en-provenance-halifax-en-2027",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/votre-samedi/segments/rattrapage/2560570/une-nouvelle-emission-country-en-provenance-halifax-en-2027",
+      "title": "Une nouvelle émission country tournée à Halifax en 2027",
+      "excerpt": "La chanteuse Marie-Mai sera à la barre de l’émission qui se nomme Ma soirée country avec Marie-Mai.",
+      "published": "2026-12-19T12:07:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ohdio-front-tete-marie-mai-portrait-a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
     },
     {
       "id": "8c6016f4c22baee1",

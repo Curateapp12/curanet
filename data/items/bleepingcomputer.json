@@ -3,6 +3,50 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "2011bb0ebc6def17",
+      "guid": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "published": "2026-12-22T18:50:58.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "b40b894716086405",
+      "guid": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "published": "2026-12-22T16:32:08.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "cd20216b17a8f3af",
+      "guid": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "excerpt": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "published": "2026-12-22T15:36:47.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
+      "id": "34a0837d72dfcff9",
+      "guid": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "excerpt": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "published": "2026-12-22T12:17:34.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-22T19:18:02.115Z"
+    },
+    {
       "id": "5c9dde347603a288",
       "guid": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
       "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
