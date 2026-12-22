@@ -3,6 +3,138 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "28724924fd143480",
+      "guid": "8a784a68-ac4b-4998-b46a-868ed135583e",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+      "title": "Aus für telefonische Krankschreibung - oder nicht?",
+      "excerpt": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
+      "published": "2026-12-22T11:14:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/d5da7b21-7255-4f90-86cc-6249fb5e3055/AAABk6rx57g/AAABnSSvrFg/16x9-big/telefonische-krankschreibung-114.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "8d8948cae4429bdc",
+      "guid": "00d201fb-c991-42b0-9d68-3e2a5a0f3b87",
+      "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+      "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+      "excerpt": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+      "published": "2026-12-22T10:20:33.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3f222c75-1d7b-411f-b5d6-815ac296e3bf/AAABop0vYXA/AAABnSSvrFg/16x9-big/ayatollah-mojtaba-khamenei-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "570c1e13635839cb",
+      "guid": "1c71ce34-38cd-43ac-8938-e5bd23f47b1e",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+      "excerpt": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+      "published": "2026-12-22T09:14:24.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e72850f1-6d14-400f-8158-6fe44067c4c9/AAABopyQ18U/AAABnSSvrFg/16x9-big/cdu-merz-134.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "c853d0e51a6fff11",
+      "guid": "dd2cc1b9-a54a-46cc-9d23-71e39829b04b",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+      "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+      "excerpt": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+      "published": "2026-12-22T09:05:03.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/35cfb3fd-21f2-4583-bab7-e50d7d61a3f3/AAABopz_Puk/AAABnSSvrFg/16x9-big/moskau-436.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "f680b9e8a6d28689",
+      "guid": "11758b9a-304c-482a-afac-189e6cff9aa3",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+      "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+      "excerpt": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+      "published": "2026-12-22T09:02:41.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ba26179d-2848-4711-999c-e9717f687202/AAABoc9s7Gc/AAABnSSvrFg/16x9-big/boerse-574.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "aefc5add03e9d514",
+      "guid": "40bb8431-40ac-4343-b367-db68f7a9b5f1",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "excerpt": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+      "published": "2026-12-22T08:59:05.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABopu9hRM/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "17374cc1c0c7abdc",
+      "guid": "49ad8e2b-ec37-44b9-8c57-75464733ce5a",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+      "excerpt": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
+      "published": "2026-12-22T08:30:37.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/4d016729-110c-4b92-91e0-e45337c82b3b/AAABopxtS1s/AAABnSSvrFg/16x9-big/bettina-orlopp-116.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "a9ab9e15d55175c0",
+      "guid": "563efd4e-8b2d-4449-9fd2-d83505872f22",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+      "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+      "excerpt": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+      "published": "2026-12-22T08:29:09.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/b37da6ee-a949-4a4d-bc21-a9c28c3a3af2/AAABoIasZTg/AAABnSSvrFg/16x9-big/madrid-touristen-koffer-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "37aeba328086e25f",
+      "guid": "b4ca3a35-6398-459d-b7bc-0a3cff9c5e3c",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
+      "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+      "excerpt": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
+      "published": "2026-12-22T08:17:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/db57eb6c-d220-45c5-bb1e-fbb00383286a/AAABol8f8vc/AAABnSSvrFg/16x9-big/kinder-476.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "0c8d273d55838685",
+      "guid": "9d590dde-927e-4e5c-915b-a18fb7362418",
+      "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+      "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+      "excerpt": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+      "published": "2026-12-22T08:09:53.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "705a0becd5729529",
+      "guid": "28fceded-3a54-479e-a7e0-041366c85cd6",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
+      "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+      "excerpt": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+      "published": "2026-12-22T08:06:00.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/8e5bc34b-bb21-4769-8213-e5eb6833b61a/AAABopjX-1k/AAABnSSvrFg/16x9-big/hedi-robodog-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
+      "id": "6059d23e98a6d5ad",
+      "guid": "f8111865-43b9-47a2-9ecf-34b6a54852f0",
+      "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+      "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+      "excerpt": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+      "published": "2026-12-22T06:11:22.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/4ca10c88-ffb4-42c4-b75d-8de18fbc6982/AAABopk3GD0/AAABnSSvrFg/16x9-big/flughafen-rom-fiumicino-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-22T11:33:18.816Z"
+    },
+    {
       "id": "445b0d37a3e8f01a",
       "guid": "58fde88e-ec10-44fa-b4ae-17a950188d51",
       "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
