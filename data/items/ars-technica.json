@@ -3,6 +3,94 @@
   "sourceId": "ars-technica",
   "items": [
     {
+      "id": "c1acc2c1cde9f076",
+      "guid": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "excerpt": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "published": "2026-12-23T19:00:10.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "a22e85875d454a88",
+      "guid": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "excerpt": "Without good prompts, AI writes too many words too quickly.",
+      "published": "2026-12-23T18:30:32.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "c24083719180064d",
+      "guid": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "title": "Hundreds of papers include randomly generated data",
+      "excerpt": "Only a subset of cases present the random data as genuine, though.",
+      "published": "2026-12-23T17:50:51.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "1ba3804944262ff8",
+      "guid": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "excerpt": "Feared China crackdown on rare earths could slow chip production globally.",
+      "published": "2026-12-23T17:22:03.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "39c8366d1e519be5",
+      "guid": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "excerpt": "Users can opt out of recommendations.",
+      "published": "2026-12-23T17:20:38.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "eb57984e46fa8296",
+      "guid": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "published": "2026-12-23T16:01:07.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "bc6bfb93b51fc346",
+      "guid": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "excerpt": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "published": "2026-12-23T15:34:47.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "c4992319b6a623d6",
+      "guid": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "excerpt": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "published": "2026-12-23T15:30:14.000Z",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
       "id": "7eec5c1431dd1f0b",
       "guid": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
       "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",

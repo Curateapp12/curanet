@@ -3,6 +3,50 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "32a326985973d245",
+      "guid": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "excerpt": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "published": "2026-12-23T20:19:22.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "c14f20ea4642d6a0",
+      "guid": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "excerpt": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "published": "2026-12-23T18:33:14.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "eddce57f8f85b865",
+      "guid": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "excerpt": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "published": "2026-12-23T17:40:49.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "df3144809d9f3b8d",
+      "guid": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "excerpt": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "published": "2026-12-23T15:00:10.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
       "id": "b818d4dd1419e292",
       "guid": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",

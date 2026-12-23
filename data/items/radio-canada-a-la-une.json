@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "330f012c14184b75",
+      "guid": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
+      "link": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
+      "title": "Les transports américains perturbés au jour le plus chargé de l’année dans les aéroports",
+      "excerpt": "Un record de près de 50 000 vols sont programmés sur la seule journée de mercredi aux États-Unis.",
+      "published": "2026-12-23T19:45:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/porter-airlines-avion-aeroport.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "bcd200376c1951b7",
+      "guid": "https://ici.radio-canada.ca/article/info/2193617/mort-jean-marie-nadeau",
+      "link": "https://ici.radio-canada.ca/article/info/2193617/mort-jean-marie-nadeau",
+      "title": "Le militant acadien Jean-Marie Nadeau s’est éteint",
+      "excerpt": "Il a consacré sa vie à défendre diverses causes de la communauté acadienne.",
+      "published": "2026-12-23T19:22:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-sur-la-route-3-moncton-le-francais-au-bout-du-chemin-sur-la-route-au-canada-avec-la-journaliste-emilie-dubreuil-comment-va-le-francais-les-francophones-au-canada-photo.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "6cb0e4a666141005",
+      "guid": "https://ici.radio-canada.ca/article/info/2309257/logiques-imperiales-contre-onu-analyse",
+      "link": "https://ici.radio-canada.ca/article/info/2309257/logiques-imperiales-contre-onu-analyse",
+      "title": "Les logiques impériales contre l’ONU",
+      "excerpt": "L'ONU n'a toujours pas de secrétaire général permanent, car le Conseil de sécurité ne peut s'entendre.",
+      "published": "2026-12-23T17:47:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/onu-assemblee-generale.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "181b1ad4c53941ab",
+      "guid": "https://ici.radio-canada.ca/article/info/2309239/pib-hausse-canada-extraction-mine",
+      "link": "https://ici.radio-canada.ca/article/info/2309239/pib-hausse-canada-extraction-mine",
+      "title": "Le PIB a progressé de 0,2 % en octobre grâce à l’extraction de ressources",
+      "excerpt": "Les secteurs de l’extraction minière, de pétrole et de gaz ont enregistré de fortes hausses en octobre.",
+      "published": "2026-12-23T17:27:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/petrole-gaz-investissement-canada-prix-87208.png",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "2f62f427ad0b726b",
+      "guid": "https://ici.radio-canada.ca/article/autochtones/2309256/memoires-harper-idle-no-more-critiquee-historiens",
+      "link": "https://ici.radio-canada.ca/article/autochtones/2309256/memoires-harper-idle-no-more-critiquee-historiens",
+      "title": "Mémoires de Harper : sa version d’Idle No More critiquée par des historiens",
+      "excerpt": "L’ex-premier ministre minimise le mouvement autochtone et s’en prend aux politiques de Justin Trudeau.",
+      "published": "2026-12-23T16:49:47.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/idle-no-more-28-janvier-2013.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "ea28c32fc9365816",
+      "guid": "https://ici.radio-canada.ca/article/info/2309236/kinew-soins-communs-changement-sante",
+      "link": "https://ici.radio-canada.ca/article/info/2309236/kinew-soins-communs-changement-sante",
+      "title": "Wab Kinew veut revoir les mandats des autorités de santé, dont Soins communs",
+      "excerpt": "Le premier ministre manitobain dit qu’il y a un potentiel pour fusionner Soins communs et l’ORSW.",
+      "published": "2026-12-23T16:22:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rancongiciel-hsc-winnipeg-cybersecurite.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "b07f9441b503bd79",
+      "guid": "https://ici.radio-canada.ca/article/info/2309213/trump-croix-rouge-achat-batiment",
+      "link": "https://ici.radio-canada.ca/article/info/2309213/trump-croix-rouge-achat-batiment",
+      "title": "Trump annonce un accord pour vendre le bâtiment de la Croix-Rouge à sa fondation",
+      "excerpt": "Le bâtiment serait intégré à la Maison-Blanche pour l'agrandir.",
+      "published": "2026-12-23T15:48:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/croix-rouge-batiment-washington-trump.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
       "id": "84ca34d0872f696d",
       "guid": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
       "link": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
@@ -34,6 +111,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-frappe-drone.jpg",
       "type": "article",
       "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "06fd8baf691de1b4",
+      "guid": "https://ici.radio-canada.ca/article/info/2308980/cybersecurite-cyberattaque-preparation",
+      "link": "https://ici.radio-canada.ca/article/info/2308980/cybersecurite-cyberattaque-preparation",
+      "title": "Risque de cyberattaques : comment se préparer?",
+      "excerpt": "Voici un tour d'horizon de certaines des questions les plus fréquemment posées.",
+      "published": "2026-12-23T14:09:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/episodique/16x9/ca-sexplique-proteger-donnes-personnelles-cybersecurite-audionumerique.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
     },
     {
       "id": "43df9f8faedbd7f1",

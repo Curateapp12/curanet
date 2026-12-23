@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "797adbe5b260ef81",
+      "guid": "48ef1a0c-2faf-4049-882b-97d91c79b60a",
+      "link": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+      "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+      "excerpt": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
+      "published": "2026-12-23T17:38:26.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1d960a1d-3d21-49cb-8f05-0cc840c5aa58/AAABoqPJppE/AAABnSSvrFg/16x9-big/grenzuebergang-brandenburg-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "4da7394c437bb926",
+      "guid": "6d77fc6e-eda0-4d1f-b7ca-68c45ee34d2d",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
+      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "excerpt": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben.",
+      "published": "2026-12-23T17:11:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/bd1258db-f99d-4a84-801a-2510683d48e4/AAABoqO2_90/AAABnSSvrFg/16x9-big/elysee-palast-112.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "ec295fc534a6dc7e",
+      "guid": "f586c795-637d-4bb6-a6df-60a3b571b93a",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
+      "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
+      "excerpt": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
+      "published": "2026-12-23T16:42:35.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/8364afcf-02d4-4b6f-9bf6-e427de171d89/AAABophU2KE/AAABnSSvrFg/16x9-big/passant-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "d0f92e3396151b84",
+      "guid": "49b25988-1328-44e0-9d5c-7b737eb1f84d",
+      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
+      "title": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
+      "excerpt": "Es sind stille Weihnachten in Nazareth. Drei Jahre Krieg haben Spuren hinterlassen. Doch in den Feiertagen bringen weihnachtliche Klänge die Menschen zusammen - über Sorgen, Religion und Unsicherheit hinweg. Von Bettina Meier.",
+      "published": "2026-12-23T16:33:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/fc605430-1372-4d88-841c-6cffbe623f72/AAABoqNRQpI/AAABnSSvrFg/16x9-big/weihnachtsbaum-nazareth-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "5cab8cb76adf7cc2",
+      "guid": "c8ec9487-cb61-46a4-80bb-c82b075a5cf3",
+      "link": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+      "title": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
+      "excerpt": "Die Zahl der Christen in Syrien schrumpft, auch in der neuen Regierung sind sie nicht mehr vertreten. Vielen Gläubigen fällt es schwer, die Weihnachtszeit zu genießen - denn sicher fühlen sie sich weiterhin nicht. Von Nina Amin.",
+      "published": "2026-12-23T16:29:02.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a3f01e6c-27e9-46f9-8eda-73080c13b77c/AAABoqO8Fyo/AAABnSSvrFg/16x9-big/kirche-damaskus-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
       "id": "638062f215bc7a39",
       "guid": "f0b874c9-b960-4b5f-b475-c45a9879ceac",
       "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
