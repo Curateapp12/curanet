@@ -3,6 +3,116 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "1dbde7cc5c90f380",
+      "guid": "https://globalnews.ca/?p=12201720",
+      "link": "https://globalnews.ca/the-curator/12201720/still-shopping-these-gift-cards-make-great-last-minute-holiday-gifts/",
+      "title": "The Curator: Still shopping? These gift cards make great last-minute holiday gifts",
+      "excerpt": "From Article to Aritzia, Roots and more, skip trying to guess their style or size and give them the freedom to find something that truly suits them.",
+      "published": "2026-12-22T23:39:34.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/gift-card.png",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "7c2c00c301f57fed",
+      "guid": "https://globalnews.ca/?p=12203538",
+      "link": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
+      "title": "Calgary breaks daily December snowfall record as winter storm blows through",
+      "excerpt": "Average snowfall for Calgary dating back to 1991 is about 16 centimetres, while March usually sees an highest average of about 24 cm.",
+      "published": "2026-12-22T23:23:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/snowfall-calgary.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "538cc41c9c390c78",
+      "guid": "https://globalnews.ca/?p=12203493",
+      "link": "https://globalnews.ca/news/12203493/bc-ferries-cancels-dec-23-sailings-gale-warning-holiday-travel/",
+      "title": "BC Ferries cancels Dec. 23 sailings as gale warning threatens holiday travel",
+      "excerpt": "Sailings between Vancouver Island and the mainland have already been cancelled, along with afternoon and evening Southern Gulf Island sailings.",
+      "published": "2026-12-22T23:07:59.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2024/03/bc-ferries.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "d683fd4c8c19f243",
+      "guid": "https://globalnews.ca/?p=12203290",
+      "link": "https://globalnews.ca/news/12203290/quebec-licence-plates-je-me-souviens-maitres-chez-nous/",
+      "title": "Quebec premier floats changing licence plate slogan from ‘Je me souviens’ to ‘Maîtres chez nous’",
+      "excerpt": "Quebec's licence plate slogan was last changed in 1978, less than two years after René Lévesque's Parti Québécois came to power.",
+      "published": "2026-12-22T22:45:15.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/11/a77b3a2657cdfd02919f85c9cb987c3f09684340433855a20f38a734090c1c4e.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "dc2f3d959c37e6fe",
+      "guid": "https://globalnews.ca/news/12203520/nhl-star-connor-mcdavid-going-to-be-a-father/",
+      "link": "https://globalnews.ca/news/12203520/nhl-star-connor-mcdavid-going-to-be-a-father/",
+      "title": "NHL star Connor McDavid going to be a father",
+      "excerpt": "Connor McDavid is going to be a father.",
+      "published": "2026-12-22T22:27:21.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/341a5397e8ec971bb276ac6d825c2b3cf050b58f76e7c05597439fc92de9e1a0.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "e2e54a7e5edee156",
+      "guid": "https://globalnews.ca/?p=12203316",
+      "link": "https://globalnews.ca/news/12203316/bc-man-cash-withdrawal-limits-federal-cyberattack-warning/",
+      "title": "B.C. man surprised by cash withdrawal limits after federal cyberattack warning",
+      "excerpt": "Colin Macdonald said he went to his bank after the federal government recommended that Canadians have cash in case a cyberattack disrupts daily life for at least 72 hours.",
+      "published": "2026-12-22T22:20:02.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/1f84cc0147891d2e6b64e774bc20dcf9cb4ebc4f904bccb46278dcaafc107970.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "6051106553e3c181",
+      "guid": "https://globalnews.ca/?p=12203307",
+      "link": "https://globalnews.ca/news/12203307/woody-talking-christmas-tree-footage-1970s/",
+      "title": "Long-lost footage of Woody the Talking Christmas Tree unearthed in Nova Scotia",
+      "excerpt": "A Nova Scotia filmmaker and staff from the provincial archives have unearthed a treasure trove of long-lost footage of Woody the Talking Christmas Tree from the 1970s.",
+      "published": "2026-12-22T21:32:47.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/1976-Woody.bmp",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "b0f18f42f95d1994",
+      "guid": "https://globalnews.ca/?p=12203252",
+      "link": "https://globalnews.ca/news/12203252/makeshift-shelters-encampments-deemed-buildings-montreal/",
+      "title": "Makeshift shelters deemed to be ‘buildings’ in city encampment dismantling operations",
+      "excerpt": "Internal Montreal documents show makeshift shelters in homeless encampments are being classified as buildings, allowing firefighters to dismantle them.",
+      "published": "2026-12-22T20:40:56.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/cc3c9135bcef972416bb5118ec2918b159082cbedc4a0b1323b364252408b4ae_18d986.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "60803e66c503ab5f",
+      "guid": "https://globalnews.ca/?p=12203264",
+      "link": "https://globalnews.ca/news/12203264/santacon-founder-stefan-pildes-accused-of-fraud-pleads-guilty/",
+      "title": "SantaCon founder accused of $1.4M fraud pleads guilty to tax charge",
+      "excerpt": "SantaCon had said money raised from ticket sales and a cut of food and beverage sales from participating bars would go 'directly to Santa’s charity drive.'",
+      "published": "2026-12-22T20:21:32.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/santacon-fraud-case-stefan-pildes.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "6f877622de9cc672",
+      "guid": "https://globalnews.ca/?p=12203120",
+      "link": "https://globalnews.ca/news/12203120/wheelchair-user-vancouver-attack-video/",
+      "title": "‘I can’t really run away’: Wheelchair user describes Vancouver attack",
+      "excerpt": "Max Horki was taking a break during his graveyard shift at about 1:40 a.m. on Thursday when a stranger started kicking him and swinging his bag, hitting him.",
+      "published": "2026-12-22T20:07:28.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Screenshot-2026-12-22-145216.png",
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
       "id": "df9901c6eb635a56",
       "guid": "https://globalnews.ca/news/12203089/hockey-questions-and-storylines-to-watch-in-2027/",
       "link": "https://globalnews.ca/news/12203089/hockey-questions-and-storylines-to-watch-in-2027/",

@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "51f151ad4a65d35d",
+      "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "excerpt": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "published": "2026-12-22T22:32:06.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
+      "id": "084bd074643d6dae",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "excerpt": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "published": "2026-12-22T21:25:12.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-23T00:27:47.724Z"
+    },
+    {
       "id": "2011bb0ebc6def17",
       "guid": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
