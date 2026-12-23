@@ -3,6 +3,204 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "bbf6ac67d0f93c2a",
+      "guid": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o#1",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "excerpt": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "published": "2026-12-23T14:08:12.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "7be5da0ed2880400",
+      "guid": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o#1",
+      "link": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
+      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "excerpt": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "published": "2026-12-23T13:38:37.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "cdddd82881518846",
+      "guid": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
+      "title": "Farage to receive state-funded armed security after increase in threats",
+      "excerpt": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+      "published": "2026-12-23T13:33:31.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "a77ba2cf5819744c",
+      "guid": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#1",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "excerpt": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "published": "2026-12-23T13:25:05.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "61c94d6d826bce8e",
+      "guid": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo",
+      "title": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
+      "excerpt": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
+      "published": "2026-12-23T13:18:40.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13c5/live/d57b4a50-fec7-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "f1d2d7b434fd5c51",
+      "guid": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo",
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "excerpt": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+      "published": "2026-12-23T12:48:59.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23ec/live/85c62e90-fecb-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "2766277c285c8d9e",
+      "guid": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#5",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o",
+      "title": "Bolton Wanderers footballer charged with rape",
+      "excerpt": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
+      "published": "2026-12-23T12:40:52.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "9db8da8ad3c73f31",
+      "guid": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published": "2026-12-23T12:36:17.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "68d5341d92f24a90",
+      "guid": "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko#10",
+      "link": "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko",
+      "title": "Will Tour's super grand depart spark new golden era in UK?",
+      "excerpt": "A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?",
+      "published": "2026-12-23T12:07:40.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f365/live/60e1f410-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "f0277b462360deab",
+      "guid": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o#5",
+      "link": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
+      "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+      "excerpt": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington.",
+      "published": "2026-12-23T11:36:45.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2be0/live/dffe34e0-fec4-11f1-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "dc9afdf5f069a8d5",
+      "guid": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o#5",
+      "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
+      "title": "Joey Barton remains in prison as bail refused",
+      "excerpt": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "published": "2026-12-23T11:26:55.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "20574f73527b3c6d",
+      "guid": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#5",
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "published": "2026-12-23T10:39:00.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "a18417700a1cc27f",
+      "guid": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo#5",
+      "link": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo",
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "excerpt": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
+      "published": "2026-12-23T10:38:28.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3001/live/73cabfd0-febc-11f1-b629-6b90790b66f4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "dcc228359993ca7d",
+      "guid": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#10",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo",
+      "title": "Palmer's mansion burgled during Chelsea match",
+      "excerpt": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "published": "2026-12-23T10:14:32.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "410a1e14b1d50a48",
+      "guid": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo#3",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "published": "2026-12-23T09:57:01.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "e26f1e20458a6b15",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#10",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
+      "title": "Robinson ranked world's best bowler - two years after nearly retiring",
+      "excerpt": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.",
+      "published": "2026-12-23T08:45:50.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "58e6547a36036a80",
+      "guid": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo#10",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo",
+      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
+      "excerpt": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "published": "2026-12-23T07:28:17.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "a6b7234f2c013f54",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#10",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+      "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "excerpt": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "published": "2026-12-23T06:57:24.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
       "id": "3870812874ec9185",
       "guid": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o#3",
       "link": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o",
@@ -45,6 +243,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
       "type": "article",
       "addedAt": "2026-12-23T07:13:20.871Z"
+    },
+    {
+      "id": "a932694e33d4ebcb",
+      "guid": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo",
+      "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+      "excerpt": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
+      "published": "2026-12-23T05:57:57.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1310/live/cb1f89e0-fe95-11f1-8324-998d6fbe450e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
     },
     {
       "id": "9ee04b44a42baf1b",
@@ -166,6 +375,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
       "type": "article",
       "addedAt": "2026-12-23T07:13:20.871Z"
+    },
+    {
+      "id": "892236191ef24322",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC#9",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_audience_id=SS&at_bbc_team=BBC&at_brand=m0035zls&at_campaign_type=owned&at_format=image&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_mid=3VDDHT8DiA&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "excerpt": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+      "published": "2026-12-23T00:52:55.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa7a/live/06622340-f86b-11f1-a177-cdd300155b36.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
     },
     {
       "id": "a69626a79833cad8",
@@ -1013,6 +1233,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
       "type": "article",
       "addedAt": "2026-12-21T22:37:38.867Z"
+    },
+    {
+      "id": "1f963f0198a3443f",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#9",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_audience_id=SS&at_bbc_team=BBC&at_brand=m0033hjn&at_campaign_type=owned&at_format=image&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_mid=lFkHAWY4c2&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "excerpt": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "published": "2026-12-21T22:01:00.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
     },
     {
       "id": "c944582f3e4127b3",

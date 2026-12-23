@@ -3,6 +3,116 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "84ca34d0872f696d",
+      "guid": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
+      "link": "https://ici.radio-canada.ca/article/info/2309200/bisbille-decorations-religieuses-menorah-etoile-laicite",
+      "title": "Bisbille au sujet des décorations religieuses dans les édifices municipaux",
+      "excerpt": "Québec veut retirer des symboles juifs comme la ménorah, alors que l’étoile au sommet des sapins est épargnée.",
+      "published": "2026-12-23T14:43:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/menorah-hanukkah-hanoukka-chandelles-bougies.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "f5945890f8643065",
+      "guid": "https://ici.radio-canada.ca/article/info/2309206/pentagone-canada-armee-relation-militaire",
+      "link": "https://ici.radio-canada.ca/article/info/2309206/pentagone-canada-armee-relation-militaire",
+      "title": "Le Pentagone a exclu le Canada de deux exercices militaires mineurs, selon un général",
+      "excerpt": "Les relations militaires entre les États-Unis et le Canada demeurent stables, assure un haut gradé canadien.",
+      "published": "2026-12-23T14:40:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/steve-boivin-armee-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "bcbd464ee9a29f2d",
+      "guid": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone",
+      "link": "https://ici.radio-canada.ca/article/info/2309193/guerre-ukraine-russie-kiev-frappe-drone",
+      "title": "La Russie frappe Kiev avec des missiles à quelques heures de la trêve de Noël",
+      "excerpt": "Trois courtes trêves sont prévues pour les fêtes de fin d'année, dont une qui débute mercredi.",
+      "published": "2026-12-23T14:32:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-frappe-drone.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "43df9f8faedbd7f1",
+      "guid": "https://ici.radio-canada.ca/article/info/2305991/sante-mentale-tabou-communautes-noires",
+      "link": "https://ici.radio-canada.ca/article/info/2305991/sante-mentale-tabou-communautes-noires",
+      "title": "« Plus un tabou » : l’urgence de parler de la santé mentale des personnes noires",
+      "excerpt": "Une mère brise le silence pour sensibiliser aux enjeux liés à la santé mentale, comme ceux vécus par son fils.",
+      "published": "2026-12-23T10:54:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/geraldine-umulisa-gatineau-sante-mentale.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "bc81efa9a8311b44",
+      "guid": "https://ici.radio-canada.ca/article/info/2309165/avion-glace-tragedie-sauvetage-saint-laurent",
+      "link": "https://ici.radio-canada.ca/article/info/2309165/avion-glace-tragedie-sauvetage-saint-laurent",
+      "title": "Noël 1946 : 80 ans d’une tragédie sur le Saint-Laurent",
+      "excerpt": "Retour sur le sauvetage de six hommes à la dérive sur les glaces, suite à un accident d’avion.",
+      "published": "2026-12-23T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/avion-tragedie-aerienne-1946-hiver-archive.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "01f3ec5a2850fb48",
+      "guid": "https://ici.radio-canada.ca/article/info/2308790/casse-noisette-fernand-nault-noel-patrimoine",
+      "link": "https://ici.radio-canada.ca/article/info/2308790/casse-noisette-fernand-nault-noel-patrimoine",
+      "title": "Casse-Noisette, l’enfant immortel du Québec",
+      "excerpt": "Le Casse-Noisette de Fernand Nault : patrimoine immatériel qu’un homme s’est donné la mission de protéger.",
+      "published": "2026-12-23T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/casse-noisette-enfants.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "2443da92e5b4476f",
+      "guid": "https://ici.radio-canada.ca/article/info/2308438/retro-2026-actualite-quiz-arts-et-culture",
+      "link": "https://ici.radio-canada.ca/article/info/2308438/retro-2026-actualite-quiz-arts-et-culture",
+      "title": "Rétro 2026 : quiz arts et culture",
+      "excerpt": "Du cinéma à la musique en passant par la télé, savez-vous ce qui a fait vibrer la scène culturelle en 2026?",
+      "published": "2026-12-23T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/recap-2026-arts-culture.png",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "4b6176391bb279e0",
+      "guid": "https://ici.radio-canada.ca/article/info/2308813/ontario-lcbo-bethlenfalvy-guerre-commerciale",
+      "link": "https://ici.radio-canada.ca/article/info/2308813/ontario-lcbo-bethlenfalvy-guerre-commerciale",
+      "title": "L’alcool américain continuera d’être banni des tablettes ontariennes",
+      "excerpt": "Malgré la possibilité d'un accord commercial à tout moment, le ministre des Finances reste catégorique.",
+      "published": "2026-12-23T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lcbo-tarif-alcool-etats-unis-ontario.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "7b3f1648ca92d88c",
+      "guid": "https://ici.radio-canada.ca/article/info/2309015/immigration-humanitaire-deportation-erar-famille",
+      "link": "https://ici.radio-canada.ca/article/info/2309015/immigration-humanitaire-deportation-erar-famille",
+      "title": "Immigration : expulsés malgré des demandes humanitaires en cours",
+      "excerpt": "Ce Noël, Liana, son mari et leurs enfants seront dans les boîtes. Le retour redouté en Colombie approche.",
+      "published": "2026-12-23T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liana-erar-humanitaire-immigration-colombie.png",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "d08fdec9560822c0",
+      "guid": "https://ici.radio-canada.ca/article/info/2309123/ouvert-ferme-conges-de-noel-24-25-26-decembre-fetes",
+      "link": "https://ici.radio-canada.ca/article/info/2309123/ouvert-ferme-conges-de-noel-24-25-26-decembre-fetes",
+      "title": "Ouvert ou fermé pendant les congés de Noël?",
+      "excerpt": "Aperçu des commerces ouverts ou fermés les 24, 25 et 26 décembre.",
+      "published": "2026-12-23T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/bouteille-vin-saq.jpg",
+      "type": "article",
+      "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
       "id": "9b183f287bdf87d8",
       "guid": "https://ici.radio-canada.ca/article/info/2309180/geant-hollywood-clint-eastwood-est-mort",
       "link": "https://ici.radio-canada.ca/article/info/2309180/geant-hollywood-clint-eastwood-est-mort",
