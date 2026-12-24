@@ -3,6 +3,204 @@
   "sourceId": "le-devoir",
   "items": [
     {
+      "id": "02441e311481a510",
+      "guid": "https://www.ledevoir.com/lire/1034333/insense-vraie-nature-manu-larcenet",
+      "link": "https://www.ledevoir.com/lire/1034333/insense-vraie-nature-manu-larcenet",
+      "title": "«L’insensé»: la vraie nature de Manu Larcenet",
+      "excerpt": "L’auteur de bandes dessinées revisite ses thèmes de prédilection en élargissant sa palette expressive dans ce nouvel album.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "30ab5b3381f552ab",
+      "guid": "https://www.ledevoir.com/opinion/idees/1034717/noel-ere-ia",
+      "link": "https://www.ledevoir.com/opinion/idees/1034717/noel-ere-ia",
+      "title": "Noël à l’ère de l’IA",
+      "excerpt": "Les puissants se cachent toujours derrière des idoles pour mieux assouvir leur soif de richesse.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "357809d71d10cb9a",
+      "guid": "https://www.ledevoir.com/opinion/chroniques/1034375/trois-humanistes-noel",
+      "link": "https://www.ledevoir.com/opinion/chroniques/1034375/trois-humanistes-noel",
+      "title": "Trois humanistes pour Noël",
+      "excerpt": "Un chrétien, un juif et un musulman plaident, en toute fraternité, pour une spiritualité humaniste et libérale.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "3e69114332e2bf4b",
+      "guid": "https://www.ledevoir.com/actualites/societe/1034735/souvenirs-goutent-noel",
+      "link": "https://www.ledevoir.com/actualites/societe/1034735/souvenirs-goutent-noel",
+      "title": "Des souvenirs qui goûtent Noël",
+      "excerpt": "Des lecteurs nous racontent en quoi certains plats évoquent leurs Fêtes d’autrefois.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "3f37a5872b22ca3d",
+      "guid": "https://www.ledevoir.com/actualites/immigration/1034699/parler-immigration-hausser-ton",
+      "link": "https://www.ledevoir.com/actualites/immigration/1034699/parler-immigration-hausser-ton",
+      "title": "Parler d’immigration sans hausser le ton",
+      "excerpt": "Comment voir clair dans le dossier des travailleurs étrangers et les promesses du nouveau gouvernement péquiste.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "44253a080d6f829b",
+      "guid": "https://www.ledevoir.com/culture/musique/1034798/jour-24-joyeux-noel-barbara",
+      "link": "https://www.ledevoir.com/culture/musique/1034798/jour-24-joyeux-noel-barbara",
+      "title": "Jour 24: «Joyeux Noël», Barbara",
+      "excerpt": "Chaque jour jusqu’au 24 décembre, une chanson à déballer pour invoquer l’esprit de Noël.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "47629bc758427864",
+      "guid": "https://www.ledevoir.com/opinion/chroniques/1034666/liste-lecture-jean-francois-lisee",
+      "link": "https://www.ledevoir.com/opinion/chroniques/1034666/liste-lecture-jean-francois-lisee",
+      "title": "La liste de lecture de Jean-François Lisée",
+      "excerpt": "Dix ouvrages qui m’ont conduit, à travers les années, dans les soubassements de l’histoire.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "4b6ee98da784f915",
+      "guid": "https://www.ledevoir.com/culture/theatre/1034279/quand-verrons-nous-main-robertine-armure-francoise",
+      "link": "https://www.ledevoir.com/culture/theatre/1034279/quand-verrons-nous-main-robertine-armure-francoise",
+      "title": "«Quand verrons-nous»: la main de Robertine et l’armure de Françoise",
+      "excerpt": "L’œuvre scénique de Juliette Bernatchez et ses complices prend racine dans les archives, mais s’enveloppe de fiction.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "641e50311da6ef36",
+      "guid": "https://www.ledevoir.com/actualites/societe/1034690/comment-aborder-epineux-sujet-laicite",
+      "link": "https://www.ledevoir.com/actualites/societe/1034690/comment-aborder-epineux-sujet-laicite",
+      "title": "Comment aborder l’épineux sujet de la laïcité?",
+      "excerpt": "Voici quelques clés factuelles pour aborder les débats sur les récents développements législatifs.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "647218bc616c06a3",
+      "guid": "https://www.ledevoir.com/opinion/chroniques/1034678/ne-tuons-pas-neige",
+      "link": "https://www.ledevoir.com/opinion/chroniques/1034678/ne-tuons-pas-neige",
+      "title": "Ne tuons pas la neige",
+      "excerpt": "Vivre au Québec sans la neige, ça serait comme avoir un cœur sans amour.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "6e1823018811550e",
+      "guid": "https://www.ledevoir.com/lire/1034432/noel-innu-conte-michel-jean",
+      "link": "https://www.ledevoir.com/lire/1034432/noel-innu-conte-michel-jean",
+      "title": "«Noël innu», un conte de Michel Jean",
+      "excerpt": "En cadeau à nos lecteurs, un conte signé par l’auteur du salué Kukum.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "7f8653622d1ba8e7",
+      "guid": "https://www.ledevoir.com/actualites/societe/1034684/comment-parler-ia-facher",
+      "link": "https://www.ledevoir.com/actualites/societe/1034684/comment-parler-ia-facher",
+      "title": "Comment parler d’IA sans se fâcher?",
+      "excerpt": "Quelques faits qui pourraient vous aider à aborder sereinement ce sujet brûlant d’actualité.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "96428e049ad87034",
+      "guid": "https://www.ledevoir.com/economie/techno/1034675/quand-pere-noel-est-algorithme",
+      "link": "https://www.ledevoir.com/economie/techno/1034675/quand-pere-noel-est-algorithme",
+      "title": "Quand le père Noël est un algorithme",
+      "excerpt": "Comment l’IA et le capitalisme algorithmique façonnent maintenant Noël, et avec quelles conséquences.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "9e751b0aaf58fed8",
+      "guid": "https://www.ledevoir.com/opinion/idees/1034726/cafe-francis-ouellette",
+      "link": "https://www.ledevoir.com/opinion/idees/1034726/cafe-francis-ouellette",
+      "title": "Un café avec Francis Ouellette",
+      "excerpt": "Plus on nourrit la bête qu’est l’IA, plus elle resserre le nœud autour de notre cou.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "c7f4b50caca8eee7",
+      "guid": "https://www.ledevoir.com/opinion/editoriaux/1034711/contrer-decrochage-enseignants",
+      "link": "https://www.ledevoir.com/opinion/editoriaux/1034711/contrer-decrochage-enseignants",
+      "title": "Contrer le décrochage des enseignants",
+      "excerpt": "Québec manque cruellement d’enseignants. Et si on commençait par retenir ceux qui sont déjà en classe?",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "de7dcf18a8294cda",
+      "guid": "https://www.ledevoir.com/actualites/science/1034732/telescope-james-webb-deja-5-ans-espace",
+      "link": "https://www.ledevoir.com/actualites/science/1034732/telescope-james-webb-deja-5-ans-espace",
+      "title": "Le télescope James Webb: déjà 5 ans dans l’espace!",
+      "excerpt": "Retour sur les temps forts et les dessous rocambolesques qui ont ponctué ce projet scientifique.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "dfa16a7e364de5ac",
+      "guid": "https://www.ledevoir.com/actualites/societe/1034696/quand-politique-americaine-invite-table-fetes",
+      "link": "https://www.ledevoir.com/actualites/societe/1034696/quand-politique-americaine-invite-table-fetes",
+      "title": "Quand la politique américaine s’invite à la table des Fêtes",
+      "excerpt": "Pour l’instant, les élections de mi-mandat ont eu peu d’effets sur les projets touristiques des gens d’ici.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
+      "id": "f05506d2d8daf03a",
+      "guid": "https://www.ledevoir.com/culture/musique/1034288/vin-musique-iii-destruction-renaissance-decouvertes",
+      "link": "https://www.ledevoir.com/culture/musique/1034288/vin-musique-iii-destruction-renaissance-decouvertes",
+      "title": "Vin et musique (III): destruction, renaissance et découvertes",
+      "excerpt": "Troisième acte de nos rencontres annuelles avec la musicienne devenue sommelière, Michelle Bouffard.",
+      "published": "2026-12-24T05:00:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
+    },
+    {
       "id": "330cf924ce85b093",
       "guid": "https://www.ledevoir.com/economie/1034792/malgre-tensions-pekin-washington-prolongent-treve-commerciale",
       "link": "https://www.ledevoir.com/economie/1034792/malgre-tensions-pekin-washington-prolongent-treve-commerciale",
@@ -122,6 +320,17 @@
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "454175d7c7142794",
+      "guid": "https://www.ledevoir.com/monde/etats-unis/1034654/mauvaise-meteo-perturbe-transports-jour-plus-charge-ciel",
+      "link": "https://www.ledevoir.com/monde/etats-unis/1034654/mauvaise-meteo-perturbe-transports-jour-plus-charge-ciel",
+      "title": "Le mauvais temps perturbe les transports aux États-Unis, en pleine journée record dans le ciel",
+      "excerpt": "Près de 50 000 vols étaient prévus mercredi, un record, alors que la tempête frappe le centre du pays.",
+      "published": "2026-12-23T19:44:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
     },
     {
       "id": "dbbc6a2cf677281f",
@@ -276,6 +485,17 @@
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-12-23T14:52:49.564Z"
+    },
+    {
+      "id": "836e23e7c053e314",
+      "guid": "https://www.ledevoir.com/monde/europe/1034561/russie-frappe-kiev-missiles-quelques-heures-treve-noel",
+      "link": "https://www.ledevoir.com/monde/europe/1034561/russie-frappe-kiev-missiles-quelques-heures-treve-noel",
+      "title": "La trêve de Noël entre en vigueur après une journée de frappes russes massives",
+      "excerpt": "Un drone a mis le feu à l’immeuble du CICR à Kiev quelques heures avant le cessez-le-feu.",
+      "published": "2026-12-23T13:25:00.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-24T08:49:03.612Z"
     },
     {
       "id": "154d5f4874369e0a",
