@@ -3,6 +3,50 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "14fcc2353a8cc0cd",
+      "guid": "bd51143b-de96-438b-91db-a4f7d992ff86",
+      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "excerpt": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
+      "published": "2026-12-24T00:57:06.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1900185c-cf8d-4773-bc22-efe760e1919a/AAABoqVKlHc/AAABnSSvrFg/16x9-big/trump-5502.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "53fe29d023600deb",
+      "guid": "c111cdc1-bc50-4a7e-a3f4-e1549b5e88c7",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+      "excerpt": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
+      "published": "2026-12-23T23:01:20.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/373a105e-fc47-49e0-be9f-517c47176d15/AAABoqUjNCU/AAABnSSvrFg/16x9-big/steinmeier-1532.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "dc85ac9aa06784a3",
+      "guid": "e65be44f-3ca7-40f6-8b5f-2d8be2107bff",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+      "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+      "excerpt": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+      "published": "2026-12-23T22:45:50.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/719f3785-078e-4736-b09d-5ff839c3c6ce/AAABoqUU6A8/AAABnSSvrFg/16x9-big/ukraine-rotes-kreuz-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "af609d0e2306db0a",
+      "guid": "1c70cd28-8722-47c4-bcd6-53f9bcde03ef",
+      "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+      "excerpt": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+      "published": "2026-12-23T20:53:25.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/903c9e12-ea11-427e-9135-c30dced659c7/AAABoqSuIk8/AAABnSSvrFg/16x9-big/paraguay-142.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
       "id": "797adbe5b260ef81",
       "guid": "48ef1a0c-2faf-4049-882b-97d91c79b60a",
       "link": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",

@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "c53dca1d7fde16c0",
+      "guid": "https://ici.radio-canada.ca/info/en-direct/1014767/jean-marie-nadeau-mort-deces",
+      "link": "https://ici.radio-canada.ca/info/en-direct/1014767/jean-marie-nadeau-mort-deces",
+      "title": "L’Acadie perd un grand bâtisseur : Jean-Marie Nadeau n’est plus",
+      "excerpt": "Le militant, chroniqueur et auteur acadien Jean-Marie Nadeau est décédé mercredi à l'âge de 78 ans.",
+      "published": "2026-12-24T00:19:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jean-marie-nadeau-acadien-deux.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "c84e7c0ae050016b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309352/sachets-nicotine-intoxications-accidentelles",
+      "link": "https://ici.radio-canada.ca/article/info/2309352/sachets-nicotine-intoxications-accidentelles",
+      "title": "Les sachets de nicotine causent de plus en plus d’intoxications accidentelles",
+      "excerpt": "Les intoxications accidentelles par sachets de nicotine sont en hausse, selon des centres antipoison.",
+      "published": "2026-12-23T23:24:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/zonnic-ontario-sachet-nicotine.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "4fb0f2e942f0681a",
+      "guid": "https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth",
+      "link": "https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth",
+      "title": "Liban : la mobilisation du Hezbollah s’intensifie, des routes bloquées à Beyrouth",
+      "excerpt": "Les partisans ont intensifié leur mobilisation contre le gouvernement qui veut désarmer le groupe pro-iranien.",
+      "published": "2026-12-23T20:00:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liban-manifestation-conflit-desarmement-beyrouth.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
       "id": "330f012c14184b75",
       "guid": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",
       "link": "https://ici.radio-canada.ca/article/info/2309291/meteo-etats-unis-perturbations-aeroports",

@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "4fd960512b950757",
+      "guid": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents",
+      "link": "https://ici.radio-canada.ca/article/info/2309320/batiment-kent-gatineau-demolition-attente-frustration-residents",
+      "title": "Deux ans d’attente pour démolir un bâtiment à l’abandon à Gatineau",
+      "excerpt": "La Ville de Gatineau a approuvé la démolition en août 2024 sous certaines conditions.",
+      "published": "2026-12-24T01:15:44.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/laurent-robillard-cardinal-association-hull-104-kent-gatineau.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "8968de10d0027077",
+      "guid": "https://ici.radio-canada.ca/videos/1-10843218/demolition-104-rue-kent-se-fait-toujours-attendre-a-gatineau",
+      "link": "https://ici.radio-canada.ca/videos/1-10843218/demolition-104-rue-kent-se-fait-toujours-attendre-a-gatineau",
+      "title": "La démolition du 104, rue Kent se fait toujours attendre à Gatineau",
+      "excerpt": "Un bâtiment laissé à l'abandon depuis environ 10 ans soulève des préoccupations sur l’île de Hull. Entre les problèmes de vermine, les graffitis et les squatteurs, les résidents s'impatientent : ça fait plus de deux ans que la Ville de Gatineau a approuvé sa démolition.",
+      "published": "2026-12-24T01:13:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/104-rue-kent-gatineau-hull-batiment-abandonne-45053.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "11824619408365a8",
+      "guid": "https://ici.radio-canada.ca/article/info/2309401/pacific-link-oleoduc-vallee-fraser-cb",
+      "link": "https://ici.radio-canada.ca/article/info/2309401/pacific-link-oleoduc-vallee-fraser-cb",
+      "title": "Inquiétudes à Surrey, Langley face au nouveau tracé pour Pacific Link",
+      "excerpt": "Le tracé optimisé passerait au nord du fleuve Fraser après Hope, à travers Mission et le nord-est de Langley.",
+      "published": "2026-12-24T00:59:08.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trans-mountain-pipeline-64529.png",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "c64fd4f2eb27a84b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce",
+      "link": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce",
+      "title": "Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale",
+      "excerpt": "Cette prolongation vise à « éviter des interruptions évitables à l'économie », selon le secrétaire au Trésor.",
+      "published": "2026-12-24T00:56:24.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-xi-jinping-67969.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "419abd52c3593deb",
+      "guid": "https://ici.radio-canada.ca/videos/1-10843070/carla-beck-veut-convaincre-communautes-rurales",
+      "link": "https://ici.radio-canada.ca/videos/1-10843070/carla-beck-veut-convaincre-communautes-rurales",
+      "title": "Carla Beck veut convaincre les communautés rurales",
+      "excerpt": "En cette fin d’année 2026, la cheffe du Nouveau Parti démocratique (NPD), Carla Beck, a fait le bilan de son année politique. Elle indique que son parti a tenu compte des commentaires exprimés par la population quant à ses attentes et souhaite maintenant se concentrer sur les communautés rurales.",
+      "published": "2026-12-23T23:40:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/carla-beck-cheffe-npd-saskatchewan-14712.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "e0ec83bb52e892fb",
+      "guid": "https://ici.radio-canada.ca/article/info/2309367/onu-catherine-pollard-secretaire-generale-interim",
+      "link": "https://ici.radio-canada.ca/article/info/2309367/onu-catherine-pollard-secretaire-generale-interim",
+      "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+      "excerpt": "Le Conseil de sécurité semble être dans l'impasse faute d'accord entre les cinq membres permanents.",
+      "published": "2026-12-23T22:36:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/catherine-pollard.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "6da6af77f4b627d1",
+      "guid": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon",
+      "link": "https://ici.radio-canada.ca/article/autochtones/2309224/nation-innue-devise-quebec-plamondon",
+      "title": "La Nation innue rappelle à PSPP qu’il n’est « pas maître chez nous »",
+      "excerpt": "La formule est jugée « archaïque » et coloniale par les représentants des 9 communautés innues au Québec.",
+      "published": "2026-12-23T20:39:23.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/innu-drapeau-autochtone-teueikan-tshakapesh.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
       "id": "39ad767d80abe7a3",
       "guid": "https://ici.radio-canada.ca/article/info/2309287/wayne-ewasko-pc-manitoba-elections-depart",
       "link": "https://ici.radio-canada.ca/article/info/2309287/wayne-ewasko-pc-manitoba-elections-depart",

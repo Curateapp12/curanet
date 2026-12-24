@@ -3,6 +3,28 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "08ec9dd0b5a82d44",
+      "guid": "https://ici.radio-canada.ca/article/info/2309392/deces-jean-marie-nadeau-reactions",
+      "link": "https://ici.radio-canada.ca/article/info/2309392/deces-jean-marie-nadeau-reactions",
+      "title": "Décès de Jean-Marie Nadeau : l’Acadie pleure le départ d’un patriote",
+      "excerpt": "Membres de la société civile, politiciens, complices et artistes lui rendent hommage.",
+      "published": "2026-12-24T00:53:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/jean-marie-nadeau-essayiste-et-patriote-acadien.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
+      "id": "62fe6c8247134d35",
+      "guid": "https://ici.radio-canada.ca/article/info/2309334/sanjeev-sirpal-agression-sexuelle-amherst",
+      "link": "https://ici.radio-canada.ca/article/info/2309334/sanjeev-sirpal-agression-sexuelle-amherst",
+      "title": "Agresseur ou victime d’une fausse accusation? Le sort du Dr Sirpal entre les mains du juge",
+      "excerpt": "Une décision sera rendue au plus tard le 25 mars prochain à Amherst, en Nouvelle-Écosse.",
+      "published": "2026-12-23T21:06:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sanjeev-sirpal-medecin-process-amherst-nouvelle-ecosse-cumberland.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
+    },
+    {
       "id": "91e56d031be5607b",
       "guid": "https://ici.radio-canada.ca/videos/1-10843012/jean-marie-nadeau-en-1988-sa-deception-apres-arret-ford-sur-loi-101",
       "link": "https://ici.radio-canada.ca/videos/1-10843012/jean-marie-nadeau-en-1988-sa-deception-apres-arret-ford-sur-loi-101",
@@ -12,6 +34,17 @@
       "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/81d36bda-5811-4b64-9853-af36704455e1/HR/2026-12-23_15_15_35_ARCHIVESWEB_0000_01.jpeg",
       "type": "article",
       "addedAt": "2026-12-23T20:39:37.768Z"
+    },
+    {
+      "id": "8c2573ed424ebdfe",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-mouvee/segments/rattrapage/2563766/ariane-irasubiza-dartmouth-page-a-chambre-communes",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-mouvee/segments/rattrapage/2563766/ariane-irasubiza-dartmouth-page-a-chambre-communes",
+      "title": "De Dartmouth au Parlement : le parcours d’Ariane Irasubiza",
+      "excerpt": "Le Programme des pages accueille chaque année des étudiants canadiens sur la Colline du Parlement. Originaire de Dartmouth, Ariane Irasubiza y participe et raconte son expérience.",
+      "published": "2026-12-23T20:05:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ariane-irasubiza-page-chambre-des-communes-ottawa-dartmouth-parlement.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-24T01:26:54.557Z"
     },
     {
       "id": "ef39250ec7e2e246",
