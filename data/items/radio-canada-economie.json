@@ -3,6 +3,94 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "0404dda0f86edce1",
+      "guid": "https://ici.radio-canada.ca/article/info/2309523/vols-retard-transport-fetes-aeroport",
+      "link": "https://ici.radio-canada.ca/article/info/2309523/vols-retard-transport-fetes-aeroport",
+      "title": "Vols retardés la veille de Noël : l’aéroport de Sept-Îles grouille de voyageurs",
+      "excerpt": "Ils attendent avec l'espoir de s'envoler vers leurs proches pour les Fêtes, malgré les aléas de la météo.",
+      "published": "2026-12-24T21:46:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/vols-retard-transport-fetes-aeroport-51790.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "8d8b404013f94fc2",
+      "guid": "https://ici.radio-canada.ca/article/info/2309501/noel-ouvert-ferme-london-windsor",
+      "link": "https://ici.radio-canada.ca/article/info/2309501/noel-ouvert-ferme-london-windsor",
+      "title": "Noël et le lendemain de Noël : qu’est-ce qui est ouvert et fermé à London et à Windsor ?",
+      "excerpt": "Plusieurs commerces et services modifieront leurs horaires, et certains seront aussi fermés le 28 décembre.",
+      "published": "2026-12-24T19:57:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ouvert-ferme-jour-reine-patriote.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "5c205e590d5e983d",
+      "guid": "https://ici.radio-canada.ca/article/info/2309477/boxing-day-magasin-heures-ouverture",
+      "link": "https://ici.radio-canada.ca/article/info/2309477/boxing-day-magasin-heures-ouverture",
+      "title": "Des magasins ouverts plus tôt pour les soldes de l’Après-Noël",
+      "excerpt": "Les commerces peuvent ouvrir dès 6 heure pour les soldes de l’Après-Noël.",
+      "published": "2026-12-24T18:51:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/soldes-apres-noel-boxing-day-montreal.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "80ab98976807648f",
+      "guid": "https://ici.radio-canada.ca/en-bref/90-18324/banques-manque-argent-liquidites-guichet-retrait",
+      "link": "https://ici.radio-canada.ca/en-bref/90-18324/banques-manque-argent-liquidites-guichet-retrait",
+      "title": "Pourquoi certains guichets sont à court de liquidités",
+      "excerpt": "Plusieurs experts expliquent ce manque de liquidités dans certaines banques, notamment par les récentes cyberattaques et les achats de Noël.",
+      "published": "2026-12-24T18:46:58.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guichet-automatique-retrait.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "ceaec48883f1cb1f",
+      "guid": "https://ici.radio-canada.ca/article/info/2309469/pannes-terre-neuve-noel-tempete-persistentes",
+      "link": "https://ici.radio-canada.ca/article/info/2309469/pannes-terre-neuve-noel-tempete-persistentes",
+      "title": "Plusieurs ménages à Terre-Neuve pourraient passer Noël dans le noir",
+      "excerpt": "Certains clients pourraient l'être pendant encore quelques jours, selon Newfoundland Power.",
+      "published": "2026-12-24T18:15:54.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dave-murphy-panne-electrique.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "e2e87a6209f5f763",
+      "guid": "https://ici.radio-canada.ca/article/info/2309486/meteo-motoneige-saison-neige-peril",
+      "link": "https://ici.radio-canada.ca/article/info/2309486/meteo-motoneige-saison-neige-peril",
+      "title": "La météo met en péril la saison de motoneige en Estrie",
+      "excerpt": "La pluie et la chaleur des dernières semaines pourraient avoir des impacts importants chez les motoneigistes.",
+      "published": "2026-12-24T18:03:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/motoneige-saison-2026-2027-peril-estrie-el-nino-neige-absente-chaleur-temperature-15215.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "e1521ea4f6963750",
+      "guid": "https://ici.radio-canada.ca/article/info/2309475/argent-comptant-cybersecurite",
+      "link": "https://ici.radio-canada.ca/article/info/2309475/argent-comptant-cybersecurite",
+      "title": "La demande d’argent comptant est supérieure à la normale, selon la Banque du Canada",
+      "excerpt": "Cette hausse survient dans la foulée des recommandations d'Ottawa en cas de cyberattaque majeure.",
+      "published": "2026-12-24T17:50:20.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/billets-de-banque.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "ba71bd140cc82382",
+      "guid": "https://ici.radio-canada.ca/article/info/2309479/ouvert-ferme-conge-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2309479/ouvert-ferme-conge-noel",
+      "title": "Ouvert ou fermé pendant les congés de Noël?",
+      "excerpt": "Certains horaires peuvent être variables et une vérification préalable à tout déplacement est appropriée.",
+      "published": "2026-12-24T17:46:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ouvert-restaurant-affiche.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
       "id": "3ade1e57fd826a32",
       "guid": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour",
       "link": "https://ici.radio-canada.ca/article/info/2309440/autoroute-55-doublement-travaux-becancour",

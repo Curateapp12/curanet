@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "c35e52753e1fbde4",
+      "guid": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
+      "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
+      "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
+      "excerpt": "Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur éventuel.",
+      "published": "2026-12-24T21:18:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "d74aeb252dd10399",
+      "guid": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque",
+      "link": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque",
+      "title": "Des succursales de banques canadiennes ont manqué de billets cette semaine",
+      "excerpt": "La Banque du Canada affirme toutefois avoir suffisamment d’argent comptant pour répondre à la demande.",
+      "published": "2026-12-24T18:55:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/argent-comptant-guichet.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
+      "id": "3a22e8d373d8760c",
+      "guid": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor",
+      "link": "https://ici.radio-canada.ca/article/info/2309466/teletravail-fonctionnaire-afpc-conseil-tresor",
+      "title": "Une première victoire pour l’AFPC dans sa bataille pour le télétravail",
+      "excerpt": "Le Conseil du Trésor impose aux fonctionnaires d’être au bureau quatre jours par semaine depuis le 6 juillet.",
+      "published": "2026-12-24T18:48:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fonction-publique-edifice-ottawa.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
+    },
+    {
       "id": "53e67e0a47857185",
       "guid": "https://ici.radio-canada.ca/article/info/2309445/station-ski-fermetures-noel-quebec",
       "link": "https://ici.radio-canada.ca/article/info/2309445/station-ski-fermetures-noel-quebec",
@@ -56,6 +89,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/perou-san-gaban-inondations-boue-el-nino-15187.jpg",
       "type": "article",
       "addedAt": "2026-12-24T16:28:14.147Z"
+    },
+    {
+      "id": "72d5bac10d788a1e",
+      "guid": "https://ici.radio-canada.ca/article/info/2309225/elizabeth-and-mary-baie-trinite",
+      "link": "https://ici.radio-canada.ca/article/info/2309225/elizabeth-and-mary-baie-trinite",
+      "title": "Le plongeur de Noël et la découverte de la plus vieille épave du Québec",
+      "excerpt": "Le 24 décembre 1994, Marc Tremblay découvrait l'épave d’un navire qui allait marquer Baie-Trinité.",
+      "published": "2026-12-24T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-tremblay-centre-national-naufrages-baie-trinite.jpg",
+      "type": "article",
+      "addedAt": "2026-12-24T21:58:01.951Z"
     },
     {
       "id": "223809c181c4d408",
