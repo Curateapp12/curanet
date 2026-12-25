@@ -3,6 +3,116 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "1a4c9a442786d0a7",
+      "guid": "https://globalnews.ca/?p=12206521",
+      "link": "https://globalnews.ca/news/12206521/service-dog-easing-stress-firefighters-port-coquitlam/",
+      "title": "‘Phil’ the service dog easing stress for firefighters in Port Coquitlam",
+      "excerpt": "Phil has been working out of Fire Hall #1 since August, when he was officially sworn in as the department’s first Occupational Stress Intervention (OSI) service dog.",
+      "published": "2026-12-25T00:52:34.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/IMG_6320-rotated.jpeg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "b616eeee8c45fae7",
+      "guid": "https://globalnews.ca/?p=12206385",
+      "link": "https://globalnews.ca/news/12206385/no-running-water-christmas-bc-community-repairs/",
+      "title": "No running water for Christmas as B.C. community awaits repairs",
+      "excerpt": "The community is serviced by a private water utility, Bonnevier Water, which told customers in an email on Thursday that repairs are tentatively scheduled for Jan. 4 or 5.",
+      "published": "2026-12-25T00:41:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/eastgate-water.png",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "7280208897eaa56c",
+      "guid": "https://globalnews.ca/?p=12202810",
+      "link": "https://globalnews.ca/news/12202810/moe-says-no-early-election-planned-as-sask-party-starts-lining-up-candidates/",
+      "title": "Moe says no early election planned as Sask. Party starts lining up candidates",
+      "excerpt": "In a year-end interview with Global News' Vanessa Tiberio, Moe says his party is preparing early to gather support from all parts of the province ahead of the fall 2028 election.",
+      "published": "2026-12-25T00:12:58.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/STILL1.bmp",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "d980639e12506dbe",
+      "guid": "https://globalnews.ca/?p=12206442",
+      "link": "https://globalnews.ca/news/12206442/ice-rinks-warmer-winters/",
+      "title": "Rideau Canal, Ontario rinks face new challenges with warmer winter",
+      "excerpt": "Ontario’s outdoor ice rinks are facing new challenges as a warmer fall and later start to winter conditions in parts of the province make below-freezing temperatures more rare",
+      "published": "2026-12-24T23:29:40.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Rideau-Canal-2-e1798154962208.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "4890346f9a98ac98",
+      "guid": "https://globalnews.ca/?p=12206438",
+      "link": "https://globalnews.ca/news/12206438/high-wind-heavy-rain-prompt-weather-alert-across-southern-ontario/",
+      "title": "High wind, heavy rain prompt weather alert across southern Ontario",
+      "excerpt": "The weather agency has the entire southern Ontario region — from Windsor to Ottawa and up into cottage country — under a special weather statement Thursday.",
+      "published": "2026-12-24T23:20:55.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Toronto-skyline-e1798154441777.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "86465478e90dd85a",
+      "guid": "https://globalnews.ca/?p=12206431",
+      "link": "https://globalnews.ca/news/12206431/woman-dead-man-injured-toronto-collision/",
+      "title": "Woman dead, man seriously injured in downtown Toronto collision: Police",
+      "excerpt": "Police allege two pedestrians, a man and a woman, were struck by a white Hyundai while they were crossing Queen Street West.",
+      "published": "2026-12-24T23:15:26.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/10/0ea7d066a614afa518a656987796940f6316d11daf9d40b0ae6d919904cd29ba_bd9cf1.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "5f8bb34486e106fb",
+      "guid": "https://globalnews.ca/?p=12206423",
+      "link": "https://globalnews.ca/news/12206423/montreal-landlord-sues-airbnb-over-fatal-fire/",
+      "title": "Montreal landlord sues Airbnb for $22M over fire that killed seven",
+      "excerpt": "The landlord himself is facing manslaughter and criminal negligence charges as well as civil lawsuits in connection with the fire.",
+      "published": "2026-12-24T23:10:10.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/MTL-airbnb-e1798153783230.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "28d6d79546500b3f",
+      "guid": "https://globalnews.ca/?p=12206396",
+      "link": "https://globalnews.ca/news/12206396/quebec-christmas-eve-power-outage/",
+      "title": "More than 38,000 without power as high winds, heavy rain rip across Quebec",
+      "excerpt": "The utility operator said power outages are currently affecting several areas of the province as high winds have caused trees and branches to fall on power lines.",
+      "published": "2026-12-24T23:04:07.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Montreal-weather-e1798152258715.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "267777ed4259c7ad",
+      "guid": "https://globalnews.ca/?p=12206337",
+      "link": "https://globalnews.ca/news/12206337/bc-indigenous-children-greater-barriers-autism-services-sfu-study/",
+      "title": "Indigenous children in B.C. face greater barriers to autism services: SFU study",
+      "excerpt": "In some remote communities in British Columbia, the study found that the nearest autism service provider is more than 10 hours away.",
+      "published": "2026-12-24T22:11:27.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/bc-childrens-hospital.png",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
+      "id": "3cf6d73a71c4a756",
+      "guid": "https://globalnews.ca/?p=12206348",
+      "link": "https://globalnews.ca/news/12206348/long-covid-guidelines-cmaj/",
+      "title": "Canadian doctors release new guidelines for prevention of long COVID",
+      "excerpt": "The recommendations outline ways to avoid initial covid infection to prevent the escalation of post-COVID-19 condition, or long COVID.",
+      "published": "2026-12-24T22:05:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/long-covid-e1798149425820.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-25T02:32:56.207Z"
+    },
+    {
       "id": "cb198e86abab7ae7",
       "guid": "https://globalnews.ca/?p=12206243",
       "link": "https://globalnews.ca/news/12206243/new-st-pauls-hospital-parents-stay-overnight-babies-nicu/",
