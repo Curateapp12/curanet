@@ -3,6 +3,50 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "b0f4c8c8f4d7abc5",
+      "guid": "8353e842fdd43533b918c37c389a4890",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-25/joshua-kutryk-devient-le-canadien-ayant-passe-le-plus-de-temps-dans-l-espace.php",
+      "title": "Joshua Kutryk devient le Canadien ayant passé le plus de temps dans l’espace",
+      "excerpt": "L’astronaute canadien Joshua Kutryk effectuera une quatrième sortie dans l’espace, dimanche, annonce l’Agence spatiale canadienne (ASC).",
+      "published": "2026-12-25T17:17:30.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/b81bf2be/7c1441e92c2c3cb29ae7941843a1c06b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "fc15ea20e3cf03ac",
+      "guid": "be768c36666f3c2c9382c4d01fba15af",
+      "link": "https://www.lapresse.ca/actualites/2026-12-25/region-de-quebec/de-nombreuses-evacuations-causees-par-des-inondations.php",
+      "title": "Région de Québec | De nombreuses évacuations causées par des inondations",
+      "excerpt": "Des dizaines de résidants de Sainte-Brigitte-de-Laval et de Beauport ont été évacués par mesure de précaution en raison du niveau élevé de la rivière Montmorency.",
+      "published": "2026-12-25T16:11:31.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/5c655838/f239935fc6333e7d8947e261515125b8.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "df9e1271fb680f45",
+      "guid": "c8e9934bea4d3337aff16348de8d9f72",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-dans-une-sortie-de-route-a-sainte-julienne.php",
+      "title": "Lanaudière | Un adolescent meurt dans une sortie de route à Sainte-Julienne",
+      "excerpt": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
+      "published": "2026-12-25T14:36:44.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/824e3c7b6423361b90ce5a9e36d2f503.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "445a08f0f2612a19",
+      "guid": "8d97101248fb3887a743e0911f32b1f0",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/montreal/un-homme-repose-dans-un-etat-critique-apres-une-agression-armee.php",
+      "title": "Montréal | Un homme repose dans un état critique après une agression armée",
+      "excerpt": "Un homme se trouve dans un état critique après avoir été blessé par un objet tranchant lors d’une agression armée dans l’arrondissement de Ville-Marie, à Montréal, au petit matin vendredi.",
+      "published": "2026-12-25T12:13:15.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/276396b337283580baf322d7e8beaf26.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
       "id": "9ca3796a78aec3b4",
       "guid": "f0153ae88cf737c58c41f5853b58d957",
       "link": "https://www.lapresse.ca/actualites/sante/2026-12-25/atteint-d-un-cancer/le-long-combat-de-luka.php",

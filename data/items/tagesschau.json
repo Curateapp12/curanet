@@ -3,6 +3,72 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "ae7e6a9dbed2577a",
+      "guid": "6938e66c-2f34-4ceb-9dbd-014b0dae8093",
+      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "title": "Kirchen rufen zu mehr Mitgefühl auf",
+      "excerpt": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.",
+      "published": "2026-12-25T16:02:39.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/85741db4-86d6-4b6f-ae1d-137c96b5a7d3/AAABoq3LCV4/AAABnSSvrFg/16x9-big/muenchen-dom-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "c6cee626ccd7f272",
+      "guid": "cf42a4a6-7b12-421a-9cb0-34be8aae37e3",
+      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "excerpt": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano.",
+      "published": "2026-12-25T14:57:35.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "5a6059a078ce9c85",
+      "guid": "77952de0-d41a-4843-99ef-2a02349b974a",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "excerpt": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+      "published": "2026-12-25T14:09:48.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/03a815ed-cfae-4cb2-9862-a61bfd37898a/AAABoq0hEGA/AAABnSSvrFg/16x9-big/finnland-238.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "c21fe3be1f4a2746",
+      "guid": "2d09e3e0-d50e-49e2-afbd-ebe40e6764d0",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+      "excerpt": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+      "published": "2026-12-25T12:16:07.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "cd2ca6d7d1317418",
+      "guid": "4728faee-b9e5-4cf6-aa98-7b8f014e5b1b",
+      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+      "excerpt": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+      "published": "2026-12-25T11:45:40.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/dfc492f3-d8d2-4ca8-aa70-ca18d65e0c8a/AAABoqzXE4U/AAABnSSvrFg/16x9-big/papst-predit-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "74ff5a143729d956",
+      "guid": "6ec3151f-57d9-4170-a509-d73f15af3e8c",
+      "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+      "excerpt": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+      "published": "2026-12-25T11:30:37.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/57330427-d0b3-413c-a35b-6a22b44e3760/AAABoqzdnjQ/AAABnSSvrFg/16x9-big/steinmeier-1544.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
       "id": "7d2f9f17bb60529a",
       "guid": "tagesschau_fm-story-WDR-e79f45c0-216a-4c99-a0f4-02dbc5d1888f",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",

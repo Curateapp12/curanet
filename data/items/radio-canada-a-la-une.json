@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "a4f9fa247dd2f8e3",
+      "guid": "https://ici.radio-canada.ca/article/info/2309558/cyberattaques-canada-2026",
+      "link": "https://ici.radio-canada.ca/article/info/2309558/cyberattaques-canada-2026",
+      "title": "Retour sur une année fournie en cyberattaques",
+      "excerpt": "Le nombre de cyberattaques a bondi d'environ 25 % au Canada en 2026, affectant toutes sortes d'entités.",
+      "published": "2026-12-25T17:32:21.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/j23wb-cyberattaque-piratage-copie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "4f86bf3697d43768",
+      "guid": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
+      "link": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
+      "title": "Une attaque russe fait deux morts; Moscou et Kiev s’accusent d’avoir violé la trêve",
+      "excerpt": "La première de trois trêves pour les Fêtes doit prendre fin vendredi soir.",
+      "published": "2026-12-25T15:45:42.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-sapin-filet-drones.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "6bee4d4401e56000",
+      "guid": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
+      "title": "Météo : plus de 23 000 adresses privées de courant",
+      "excerpt": "Un système météo provoquant de la neige, de la pluie et du vent se déplace au Québec.",
+      "published": "2026-12-25T14:50:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hydro-quebec-panne-55015.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "56830ab0b16942e4",
+      "guid": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
+      "link": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
+      "title": "L’objet abattu dans le ciel de la Finlande serait un missile de croisière russe",
+      "excerpt": "Un tel évènement n'est pas arrivé en Finlande depuis la Seconde Guerre mondiale.",
+      "published": "2026-12-25T12:56:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/filande-missile-russe-64102.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
+      "id": "9ba9e36a346f343a",
+      "guid": "https://ici.radio-canada.ca/article/info/2309124/marc-dupuis-maire-mattice",
+      "link": "https://ici.radio-canada.ca/article/info/2309124/marc-dupuis-maire-mattice",
+      "title": "Maire le jour, Père Noël pendant les Fêtes",
+      "excerpt": "Depuis 25 ans, Marc Dupuis incarne le père Noël tout en étant maire de Mattice-Val-Côté depuis 2018.",
+      "published": "2026-12-25T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-dupuis-maire-pere-noel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T17:42:51.707Z"
+    },
+    {
       "id": "388f4a65c37d49c2",
       "guid": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
       "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
