@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "388f4a65c37d49c2",
+      "guid": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
+      "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
+      "title": "Les hauts et les bas de l’olympisme en 2026",
+      "excerpt": "Des Jeux de Milan-Cortina au sous-financement des athlètes canadiens, l'année a été fertile en événements.",
+      "published": "2026-12-25T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/klaebo-50-km-ski-de-fond.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "6ed78c008ffa7678",
+      "guid": "https://ici.radio-canada.ca/article/info/2309374/robert-charlebois-toujours-aussi-passionne-entrevue",
+      "link": "https://ici.radio-canada.ca/article/info/2309374/robert-charlebois-toujours-aussi-passionne-entrevue",
+      "title": "Robert Charlebois, toujours aussi passionné",
+      "excerpt": "Patrice Roy a rencontré Robert Charlebois lors d’une journée grise, dans son chalet des Laurentides",
+      "published": "2026-12-25T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/robert-charlebois-entrevue-patrice-roy-7855.png",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "cabcb7c260cbba5a",
+      "guid": "https://ici.radio-canada.ca/article/info/recit/18104/auberge-jeunesse-temple-rimouski-archives",
+      "link": "https://ici.radio-canada.ca/article/info/recit/18104/auberge-jeunesse-temple-rimouski-archives",
+      "title": "L’Hôtel Rocher-Blanc, lieu mythique du Bas-du-Fleuve",
+      "excerpt": "Cet hôtel, rasé par les flammes en 1979, a été le témoin de plusieurs époques fascinantes.",
+      "published": "2026-12-25T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-rocher-blanc-archives-rimouski-histoire-conducteur.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "5c90c95521ad6be8",
+      "guid": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
+      "link": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
+      "title": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
+      "excerpt": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.",
+      "published": "2026-12-25T02:38:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/topix-christmas-bestof-horizontal-essential-pope.jpg",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
       "id": "a87e28f5cab7db3a",
       "guid": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec",
       "link": "https://ici.radio-canada.ca/article/info/2309517/pannes-courant-reveillon-quebec",
@@ -452,6 +496,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/kangourous-voie-lactee.png",
       "type": "article",
       "addedAt": "2026-12-24T16:28:14.147Z"
+    },
+    {
+      "id": "dd295e7969742dd9",
+      "guid": "https://ici.radio-canada.ca/article/info/2308496/retro-2026-actualite-quiz-techno-jeux-video",
+      "link": "https://ici.radio-canada.ca/article/info/2308496/retro-2026-actualite-quiz-techno-jeux-video",
+      "title": "Rétro 2026 : quiz techno et jeux vidéo",
+      "excerpt": "Entre scandales, percées en IA et lancements très attendus, l’année a filé à toute vitesse. Avez-vous suivi?",
+      "published": "2026-12-22T20:28:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/retro-2026-techno-jeux-video.png",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
     },
     {
       "id": "80adcdae48c7c301",

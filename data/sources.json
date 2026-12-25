@@ -14,10 +14,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"2af3f-Oo2AVvC+WgSKa1iVIe9QCm0gdg4\"",
-        "lastModified": "Fri, 25 Dec 2026 02:32:05 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"2af3f-zobDLV0AC4lgr2ekCpQ6Hnp/HSY\"",
+        "lastModified": "Fri, 25 Dec 2026 10:24:06 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -36,10 +36,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"7aa70df5a325f3443dfb39798f726c42\"",
-        "lastModified": "Fri, 25 Dec 2026 01:59:39 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"ec07bfe4e81e76c09e06258a69882a5f\"",
+        "lastModified": "Fri, 25 Dec 2026 03:27:40 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -58,10 +58,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "\"8f11-66359c2ad12fa-gzip\"",
-        "lastModified": "Thu, 24 Dec 2026 04:37:09 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "\"8c99-6636e90be8094-gzip\"",
+        "lastModified": "Fri, 25 Dec 2026 05:26:26 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -80,10 +80,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"14717-/j4VkfbcxkiwV877yMIlt6ZMork\"",
-        "lastModified": "Fri, 25 Dec 2026 02:31:16 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"13a3a-UbAvsNxd1YyOjmJxkn+HcpzLP2Q\"",
+        "lastModified": "Fri, 25 Dec 2026 10:23:18 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -102,10 +102,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"111f-apoGJjx5jj7X8XFojyH7WvFHPJQ\"",
-        "lastModified": "Fri, 25 Dec 2026 02:32:56 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"111f-uQdUeKVlOEXKNco9IX+Hl8t7O04\"",
+        "lastModified": "Fri, 25 Dec 2026 10:26:54 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -126,9 +126,9 @@
       "fetch": {
         "etag": "\"1798155286-gzip\"",
         "lastModified": "Thu, 24 Dec 2026 23:34:46 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
-        "lastResult": "ok",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
+        "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
       }
@@ -146,10 +146,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"7aa70df5a325f3443dfb39798f726c42\"",
-        "lastModified": "Fri, 25 Dec 2026 01:59:39 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"ec07bfe4e81e76c09e06258a69882a5f\"",
+        "lastModified": "Fri, 25 Dec 2026 03:27:40 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -170,8 +170,8 @@
       "fetch": {
         "etag": "\"8b76a1051ba8ea521df3048d17e07a64-gzip\"",
         "lastModified": "Thu, 24 Dec 2026 19:57:44 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -192,8 +192,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -214,8 +214,8 @@
       "fetch": {
         "etag": "W/\"93a9118f04ce6bfc28ee6926f76657d6\"",
         "lastModified": "Wed, 23 Dec 2026 15:56:43 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -234,10 +234,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"ddd56ee2aeadf8bebeab77744d32aff3\"",
-        "lastModified": "Fri, 25 Dec 2026 02:15:34 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"5950862dafbcf3f8e3848491b9297acb\"",
+        "lastModified": "Fri, 25 Dec 2026 10:25:32 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -258,11 +258,11 @@
       "fetch": {
         "etag": "\"72feeace9b7f86bda10edb5b3a5f7a5c\"",
         "lastModified": "Sat, 28 Nov 2026 01:08:54 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
         "lastSuccess": "2026-11-28T01:57:40.888Z",
         "lastResult": "error",
         "lastError": "document is an HTML page, not a feed",
-        "failures": 72
+        "failures": 73
       }
     },
     {
@@ -279,9 +279,9 @@
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
         "etag": null,
-        "lastModified": "Fri, 25 Dec 2026 02:31:57 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastModified": "Fri, 25 Dec 2026 10:25:17 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -302,8 +302,8 @@
       "fetch": {
         "etag": "\"6d5771ff5e0d3c3ac6136db4ac601e23\"",
         "lastModified": "Thu, 24 Dec 2026 15:06:46 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -323,9 +323,9 @@
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
         "etag": null,
-        "lastModified": "Fri, 25 Dec 2026 02:32:49 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastModified": "Fri, 25 Dec 2026 10:26:21 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -344,10 +344,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"2ce3-K40wbghCuvBjKK9mnijqfjjKCPQ\"",
+        "etag": "W/\"3aa2-SwUMlANEk3kdXURx8r2KYBBUXfo\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -368,8 +368,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -390,8 +390,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -410,10 +410,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"9666-wRjj9XF+SJ3xTN7WcnlCJZ/XitY\"",
+        "etag": "W/\"9666-2vzWXRDcVDxAovaaFgw9wrVo7Lc\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -434,8 +434,8 @@
       "fetch": {
         "etag": "W/\"d8c47068a089fb540e08424ccbdc34fb\"",
         "lastModified": "Thu, 24 Dec 2026 17:10:48 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -454,10 +454,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"91bb-oULWf8zzGy+NjLdBoYGw0u0FV8c\"",
-        "lastModified": "Fri, 25 Dec 2026 02:30:56 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"90a6-uR1nmsgzIJdeb5uIRcKcwlVlIeY\"",
+        "lastModified": "Fri, 25 Dec 2026 10:22:45 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -478,8 +478,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -498,10 +498,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"a2b0-bU8FBoiQ7Iddk7OgC6shHB0oV94\"",
+        "etag": "W/\"a296-1VDP5GDpQG2gXjBCYWsvcJ+D+Ho\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -522,8 +522,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -542,10 +542,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"90cc-5YC2EUWm0gsn/nfqO+f9JIzHyT8\"",
+        "etag": "W/\"90cc-cGuqPyLWZS8iDMsZGgUSujmOn0Q\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -566,8 +566,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -586,10 +586,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"8fef-XRi7g8F7z43rI9Jtb/snjsqK+Cc\"",
+        "etag": "W/\"901b-DKQjGI6VQ8eXcg3hB76NwSdnPQk\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -608,10 +608,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"2d755-D/W4ZNxmZzLNbLwlwYhCJcxbK+o\"",
-        "lastModified": "Fri, 25 Dec 2026 02:32:27 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"2d755-wlVFkzRNNZnn/K1GTtyc/zkvO5g\"",
+        "lastModified": "Fri, 25 Dec 2026 10:24:55 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -652,10 +652,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"e70a-x43YtFn9XlOdo17ntyXCigj2Kbw\"",
-        "lastModified": "Fri, 25 Dec 2026 02:29:14 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "W/\"e70a-lPCEe3uMjlgizB3lPtHunCOjSTs\"",
+        "lastModified": "Fri, 25 Dec 2026 10:23:42 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -676,8 +676,8 @@
       "fetch": {
         "etag": "\"d863753e3943984c16ad95db22b2a358\"",
         "lastModified": "Thu, 24 Dec 2026 18:32:40 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -697,9 +697,9 @@
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
         "etag": null,
-        "lastModified": "Fri, 25 Dec 2026 01:01:21 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastModified": "Fri, 25 Dec 2026 09:47:16 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -720,8 +720,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -742,9 +742,9 @@
       "fetch": {
         "etag": "W/\"c1c75f182b595c24f8112b4351cc4722\"",
         "lastModified": "Fri, 25 Dec 2026 01:26:20 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
-        "lastResult": "ok",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
+        "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
       }
@@ -786,8 +786,8 @@
       "fetch": {
         "etag": "\"fd6b6e0f4a8994e0ed658f0a4db84b18-br\"",
         "lastModified": "Thu, 24 Dec 2026 13:22:43 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -808,8 +808,8 @@
       "fetch": {
         "etag": "W/\"616b7-YLOMrgcUW8EJDUzbzrMalYMcUog\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -830,8 +830,8 @@
       "fetch": {
         "etag": "\"6a7e625ae030dfb6bdb161c2f934800b-gzip\"",
         "lastModified": "Thu, 24 Dec 2026 14:03:00 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -850,11 +850,11 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"1679df109d7189e3efb3d16ff0192c02\"",
-        "lastModified": "Thu, 24 Dec 2026 16:24:27 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
-        "lastResult": "unchanged",
+        "etag": "W/\"2edf290194441989f481f18e6f6ecaf2\"",
+        "lastModified": "Fri, 25 Dec 2026 04:41:38 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
+        "lastResult": "ok",
         "lastError": null,
         "failures": 0
       }
@@ -873,10 +873,10 @@
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
         "etag": null,
-        "lastModified": "Wed, 23 Dec 2026 13:54:40 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
-        "lastResult": "unchanged",
+        "lastModified": "Thu, 24 Dec 2026 16:28:25 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
+        "lastResult": "ok",
         "lastError": null,
         "failures": 0
       }
@@ -896,8 +896,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -918,8 +918,8 @@
       "fetch": {
         "etag": "\"fa7c8256eb9f6803d8e89ba6dd3e3038\"",
         "lastModified": "Tue, 22 Dec 2026 06:36:58 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -940,9 +940,9 @@
       "fetch": {
         "etag": null,
         "lastModified": "Thu, 24 Dec 2026 21:30:29 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
-        "lastResult": "ok",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
+        "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
       }
@@ -962,8 +962,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -984,8 +984,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1006,8 +1006,8 @@
       "fetch": {
         "etag": "\"374ddc273014432528b8ee9717d1935e\"",
         "lastModified": "Thu, 24 Dec 2026 18:44:38 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "unchanged",
         "lastError": null,
         "failures": 0
@@ -1026,10 +1026,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"hash-2234281695204770309\"",
+        "etag": "W/\"hash269844092562358011\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1048,10 +1048,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"e6d5307f5b638f9d7da28f0acec25e15\"",
+        "etag": "W/\"8c828b72f99dff9c37375f61d76a272c\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1094,8 +1094,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1114,10 +1114,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "W/\"2a266-x6avJyjZZgzP1mJFS1EXIENRR98\"",
+        "etag": "W/\"2b08c-TIrnyMOKfajIQSJ+6xYuA8XonLs\"",
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1136,10 +1136,10 @@
       "status": "active",
       "addedAt": "2026-10-05T23:15:25.904Z",
       "fetch": {
-        "etag": "42d4c7b6a1229f4dfe8dc736f8ce6d1b",
-        "lastModified": "Fri, 25 Dec 2026 02:25:55 GMT",
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "etag": "cf6e0e3ad31bbe46a1109f4ae752f554",
+        "lastModified": "Fri, 25 Dec 2026 10:24:54 GMT",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0
@@ -1265,8 +1265,8 @@
       "fetch": {
         "etag": null,
         "lastModified": null,
-        "lastAttempt": "2026-12-25T02:32:56.207Z",
-        "lastSuccess": "2026-12-25T02:32:56.207Z",
+        "lastAttempt": "2026-12-25T10:26:53.354Z",
+        "lastSuccess": "2026-12-25T10:26:53.354Z",
         "lastResult": "ok",
         "lastError": null,
         "failures": 0

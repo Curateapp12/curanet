@@ -3,6 +3,94 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "7d2f9f17bb60529a",
+      "guid": "tagesschau_fm-story-WDR-e79f45c0-216a-4c99-a0f4-02dbc5d1888f",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "excerpt": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+      "published": "2026-12-25T10:21:38.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/044417fa-c7f1-4e5f-9c18-3e9fed80b349/AAABoqy3NhE/AAABnSSvrFg/16x9-big/wdr-verheerende-schaeden-nach-einer-explosion-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "cff14bdcf32ae7b6",
+      "guid": "3cc4b2ea-d32c-4f4e-a919-ba88768f1262",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "excerpt": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
+      "published": "2026-12-25T08:23:47.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/6d47d418-bda5-4ceb-b210-22f821d91833/AAABoqiBNeQ/AAABnSSvrFg/16x9-big/klingbeil-merz-174.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "7f0ffb952d592d59",
+      "guid": "9e822bb7-40ab-4085-ad9a-76efe06cb853",
+      "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+      "excerpt": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+      "published": "2026-12-25T08:05:40.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABoqwvBME/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "b5ffd510a26c624b",
+      "guid": "1b7f45f2-2fd0-4376-96f5-d6bfecb44cc3",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "excerpt": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+      "published": "2026-12-25T07:40:55.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/80ed989c-d3e8-47cc-9e2b-90cb8c5b8492/AAABoqwlTd4/AAABnSSvrFg/16x9-big/usa-trump-246.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "bd2423218a78bd08",
+      "guid": "61a77404-775d-4e53-8d50-8686e5b1df99",
+      "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+      "title": "Harry Potter kehrt zurück - diesmal als Serie",
+      "excerpt": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+      "published": "2026-12-25T07:17:33.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "a601503fed3a41e0",
+      "guid": "ac7b1506-9c3f-4761-bcfc-5ccd5b06785f",
+      "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "excerpt": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+      "published": "2026-12-25T06:40:54.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "e4e4770b63418b15",
+      "guid": "85562865-9a6f-4bf1-88a1-a82d7fe919c3",
+      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+      "excerpt": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+      "published": "2026-12-25T06:12:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f429fd6f-b20a-4e8c-b7c9-c51d97a7d22f/AAABoqvUshM/AAABnSSvrFg/16x9-big/bethlehem-weihnachten-mitternachtsmesse-pizzaballa-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
+      "id": "a7da12a6500a9c92",
+      "guid": "b1b404de-786f-424a-86d7-b656ccd5cd61",
+      "link": "https://www.tagesschau.de/kultur/george-michael-214.html",
+      "title": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
+      "excerpt": "Mit \"Last Christmas\" landete George Michael 1984 einen der größten Weihnachtshits aller Zeiten. Der vor zehn Jahren verstorbene Brite war aber weit mehr als nur ein Popstar. Von Ida Hermes.",
+      "published": "2026-12-25T05:49:01.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a93e1954-51c5-4cec-a380-840de8e175a2/AAABookxqsg/AAABnSSvrFg/16x9-big/michael-120.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-25T10:26:53.354Z"
+    },
+    {
       "id": "3f604e2883ef679d",
       "guid": "e254bb5a-1910-418b-a56a-152ea28d02e9",
       "link": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
