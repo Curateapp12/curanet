@@ -3,6 +3,83 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "c19c8191276f9658",
+      "guid": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo#4",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "title": "German voice actors fear being dubbed out of existence by AI",
+      "excerpt": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "published": "2026-12-26T00:15:05.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "76fb5aa322e815f2",
+      "guid": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "excerpt": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "published": "2026-12-26T00:07:34.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "ecb61ca65d10037b",
+      "guid": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo",
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "excerpt": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "published": "2026-12-26T00:00:55.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "5ab0c2c9a2eb8ff2",
+      "guid": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "excerpt": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "published": "2026-12-26T00:00:32.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "72e03970cb59b941",
+      "guid": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo#2",
+      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "excerpt": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "published": "2026-12-26T00:00:29.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "d4390fcab2fcf5f3",
+      "guid": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o#2",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+      "excerpt": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+      "published": "2026-12-26T00:00:17.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "40ff9197cae8b1c8",
+      "guid": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "excerpt": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "published": "2026-12-25T23:50:51.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
       "id": "d641aa3fbebdb68b",
       "guid": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",

@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "9dc4885b211c7a03",
+      "guid": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",
+      "link": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",
+      "title": "Des pirates informatiques ont accédé aux données des clients de HelloFresh",
+      "excerpt": "HelloFresh est une multinationale connue pour ses repas à cuisiner.",
+      "published": "2026-12-26T00:31:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hellofresh-boite.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "294290c5b51dcb2f",
+      "guid": "https://ici.radio-canada.ca/article/info/2309591/kataeb-hezbollah-irak-iran-attaque-koweit",
+      "link": "https://ici.radio-canada.ca/article/info/2309591/kataeb-hezbollah-irak-iran-attaque-koweit",
+      "title": "Un groupe irakien allié de l’Iran revendique une attaque contre le Koweït",
+      "excerpt": "Le groupe affirme riposter à une attaque américaine survenue lundi.",
+      "published": "2026-12-25T22:33:38.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/irak-militaire-hezbollah-drone-etats-unis.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "7c353a48b8317d8f",
+      "guid": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel",
+      "title": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+      "excerpt": "Les évacués avaient regagné leur domicile ou avaient été relogés dans la nuit de jeudi à vendredi.",
+      "published": "2026-12-25T19:27:03.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/inondations-sinistres-pluie-evacuations-noel-7840.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
       "id": "fa652845fc65fe04",
       "guid": "https://ici.radio-canada.ca/article/info/2309574/joshua-kutryk-record-canadien-sorties-espace",
       "link": "https://ici.radio-canada.ca/article/info/2309574/joshua-kutryk-record-canadien-sorties-espace",

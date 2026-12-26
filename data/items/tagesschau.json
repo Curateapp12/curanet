@@ -3,6 +3,50 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "4c9c03346a2003f7",
+      "guid": "97c2cac5-bd07-446a-b368-6386d117d7b6",
+      "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+      "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "excerpt": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+      "published": "2026-12-26T02:51:34.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/0218edf3-e4bd-4829-8957-0c80f2a571b3/AAABoq_iZhQ/AAABnSSvrFg/16x9-big/chile-kupfermine-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "b4a4ba2cbdd3f939",
+      "guid": "f9cde4d9-ff88-4038-ba66-7b23741babff",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "title": "Finnland meldet Luftraumverletzung durch Russland",
+      "excerpt": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+      "published": "2026-12-26T02:51:00.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "59a68cc377013991",
+      "guid": "5d163509-e54d-463a-bdd7-28e26b5a778e",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+      "excerpt": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+      "published": "2026-12-26T02:50:56.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/605179ec-172a-406b-9ea9-9b766edba7bf/AAABoq_043w/AAABnSSvrFg/16x9-big/kiew-604.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
+      "id": "249d9462de741559",
+      "guid": "feaa6bf9-14a0-4bd6-8fe8-572e339e3c90",
+      "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "excerpt": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+      "published": "2026-12-25T23:53:00.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/d2b4a089-ce97-4c77-9008-550b884a91b4/AAABoq-L_CA/AAABnSSvrFg/16x9-big/oesterreich-schnee-106.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T02:58:17.527Z"
+    },
+    {
       "id": "7fc36a6fde4819ab",
       "guid": "f7392f7f-87fa-473f-84e2-d59da49554da",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
