@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "40e3566b0f2572d1",
+      "guid": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
+      "link": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
+      "title": "La science en 2026",
+      "excerpt": "Rétrospective des découvertes et des réalisations scientifiques qui ont marqué les 12 derniers mois.",
+      "published": "2026-12-26T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/revue-science-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "6e4091d7c63b8162",
+      "guid": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee",
+      "link": "https://ici.radio-canada.ca/article/info/2306091/canada-code-epiciers-premiere-annee",
+      "title": "Le Code d’épicerie fonctionne-t-il? Les avis sont partagés après un an",
+      "excerpt": "Loblaw, Metro, Empire/Sobeys, Walmart et Costco y ont adhéré, mais des fournisseurs se plaignent de problèmes.",
+      "published": "2026-12-26T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epicerie-legumes-supermarche.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "ced101cc379dd581",
+      "guid": "https://ici.radio-canada.ca/article/info/2309336/2026-annee-retour-force-cinema",
+      "link": "https://ici.radio-canada.ca/article/info/2309336/2026-annee-retour-force-cinema",
+      "title": "2026, l’année du retour en force du cinéma",
+      "excerpt": "Le cinéma en salle n’a jamais été aussi populaire depuis la pandémie de COVID-19.",
+      "published": "2026-12-26T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/tttt-entrevue-odyssee.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "f60498189ebddcfb",
+      "guid": "https://ici.radio-canada.ca/article/sports/2297879/bilan-soccer-2026-coupe-monde-canada-infantino-roses-cfm",
+      "link": "https://ici.radio-canada.ca/article/sports/2297879/bilan-soccer-2026-coupe-monde-canada-infantino-roses-cfm",
+      "title": "10 moments qui ont marqué la planète soccer en 2026",
+      "excerpt": "Le parcours du Canada à la Coupe du monde et les critiques envers la FIFA ont marqué les esprits.",
+      "published": "2026-12-26T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fifa-canada-stephen-eustaquio.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "966a6256ef08c14b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309606/bresil-record-chaleur-noel",
+      "link": "https://ici.radio-canada.ca/article/info/2309606/bresil-record-chaleur-noel",
+      "title": "Brésil : Sao Paulo vit son 25 décembre le plus chaud en 83 ans",
+      "excerpt": "4086 personnes ont été prises en charge pour des complications « possiblement liées à la chaleur ».",
+      "published": "2026-12-26T03:06:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bresil-63315.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
       "id": "9dc4885b211c7a03",
       "guid": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",
       "link": "https://ici.radio-canada.ca/article/info/2309603/hellofresh-pirates-informatiques-acces-donnees-clients",

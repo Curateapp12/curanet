@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "7f68b24c63d3983a",
+      "guid": "3ef8c627-21ea-4ddd-aafb-1a88f49d2c22",
+      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+      "excerpt": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
+      "published": "2026-12-26T09:03:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "4faa7ef90a146de1",
+      "guid": "6db24f83-a1b3-4b43-a354-1c587e701f64",
+      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+      "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "excerpt": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
+      "published": "2026-12-26T08:38:19.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/13d9425f-690d-4e85-ab36-6f3d61464ba2/AAABleal6yM/AAABnSSvrFg/16x9-big/karte-tschad-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "e34ec9d7a8c7429e",
+      "guid": "76e9cef4-e9f9-45db-81c4-19d9322cbcc1",
+      "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "excerpt": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
+      "published": "2026-12-26T07:49:44.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/5c2bcac3-c84d-4cc1-af48-ffb07a817f65/AAABoq4QDqc/AAABnSSvrFg/16x9-big/argentinien-sandabbau-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "d5513536c6e3bde0",
+      "guid": "e244f1aa-96db-44dd-8924-54d1d14eaea4",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+      "excerpt": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+      "published": "2026-12-26T07:31:31.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/442b9370-07f9-4dee-af04-94b55a7c4398/AAABlgq8RWw/AAABnSSvrFg/16x9-big/wein-glas-alkohol-101.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
+      "id": "292370eb078ffe0e",
+      "guid": "96c406c5-3d3c-4fe5-a306-e5bb10073ca0",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+      "excerpt": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
+      "published": "2026-12-26T06:21:22.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T09:53:51.536Z"
+    },
+    {
       "id": "4c9c03346a2003f7",
       "guid": "97c2cac5-bd07-446a-b368-6386d117d7b6",
       "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
