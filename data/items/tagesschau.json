@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "d5e27083be0d1b42",
+      "guid": "8d8edc15-22b6-4a8d-86ed-db1ae901e318",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "title": "Erneut Proteste gegen Regierung in Israel",
+      "excerpt": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+      "published": "2026-12-26T20:38:23.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T20:51:30.536Z"
+    },
+    {
+      "id": "f1771dfe13b11aed",
+      "guid": "28e71ce1-b674-4758-8dd4-5a631b4f85ae",
+      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+      "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+      "excerpt": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+      "published": "2026-12-26T19:45:20.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T20:51:30.536Z"
+    },
+    {
+      "id": "2f684504c4e01480",
+      "guid": "b029226e-4c8f-4641-9d42-9760ca1cd02d",
+      "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+      "title": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+      "excerpt": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+      "published": "2026-12-26T17:01:02.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T20:51:30.536Z"
+    },
+    {
+      "id": "f0d24ceac195b778",
+      "guid": "4067a13d-fb0f-4ecb-990f-0975d8861b1e",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+      "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+      "excerpt": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+      "published": "2026-12-26T16:43:58.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T20:51:30.536Z"
+    },
+    {
+      "id": "3525b159fe71bf59",
+      "guid": "bcd72a58-94a5-4e2b-a962-722b8ba97b4f",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
+      "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
+      "excerpt": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+      "published": "2026-12-26T16:33:47.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/30145592-a6db-4f7b-b392-0ac253e9c540/AAABopjzLus/AAABnSSvrFg/16x9-big/arzt-messung-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T20:51:30.536Z"
+    },
+    {
       "id": "b22b3a7cc22b585a",
       "guid": "d5ea6782-98c3-4d0a-8e66-36b46253b244",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
