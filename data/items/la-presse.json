@@ -3,6 +3,72 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "afc4268d30b46cb7",
+      "guid": "6d5683b29ede39a08ab9b1e668279297",
+      "link": "https://www.lapresse.ca/actualites/caricatures/2026-12-26/changement-d-epoque.php",
+      "title": "Changement d’époque",
+      "excerpt": "",
+      "published": "2026-12-26T12:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/63fb6e52/60f48d7abceb3a349c1923033c630938.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "03752479826ac205",
+      "guid": "4669cfb201983de086de57941ea22969",
+      "link": "https://www.lapresse.ca/actualites/environnement/2026-12-26/rechauffement-climatique/les-patinoires-en-plastique-vont-elles-sauver-le-quebec.php",
+      "title": "Réchauffement climatique | Les patinoires en plastique vont-elles sauver le Québec ?",
+      "excerpt": "En Europe et aux États-Unis, des villes se tournent vers les patinoires synthétiques, face au réchauffement climatique. L’avenir du patinage extérieur est-il fait de plastique ?",
+      "published": "2026-12-26T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7833e0d0626e3e9d84c95865e9312c0e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "10fc1ef0f1a51c2d",
+      "guid": "a4c2b7d6b2ef39d0b0c5db1e176cbc10",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-26/il-reste-encore-du-bon-monde.php",
+      "title": "Il reste encore du bon monde",
+      "excerpt": "C’est une belle expression du terroir : Il reste encore du bon monde. Façon de dire que oui, bien sûr, il y a des humains tatas, mais qu’il ne faut pas perdre foi en l’humanité.",
+      "published": "2026-12-26T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/aefed4b2318e333a80e109da33cd7e1f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "338459dd3d081ebd",
+      "guid": "d3bc1d671edc35cba4a2e835ade6a778",
+      "link": "https://www.lapresse.ca/actualites/2026-12-26/fermes-cherchent-jeunes-pousses-prometteuses.php",
+      "title": "Fermes cherchent jeunes pousses prometteuses",
+      "excerpt": "Laura-Ann Montpetit et Urhiel Madran-Cyr rêvaient d’un espace où cultiver des plantes d’herboristerie et de la vigne. Un éleveur tourné vers l’avenir leur a permis d’accéder à un lot. Une belle histoire comme l’organisme L’Arterre en fait advenir depuis près de 10 ans.",
+      "published": "2026-12-26T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d8a8e0fd173632e0b73ed9f1bc5a204e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "41e7994b806e7d58",
+      "guid": "c9651a154eeb36b5b0dcd5fbe96a49bb",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-26/nouveau-parti-democratique/la-folle-annee-d-avi-lewis.php",
+      "title": "Nouveau Parti démocratique | La folle année d’Avi Lewis",
+      "excerpt": "Le chef du Nouveau Parti démocratique, Avi Lewis, aurait difficilement pu avoir une soirée plus inconfortable.",
+      "published": "2026-12-26T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/537cd46f2ac43594ae62d948e8fd7800.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "8b7cae5a6bbe82c2",
+      "guid": "709d53d9efb33ffea4fee67896ead45e",
+      "link": "https://www.lapresse.ca/actualites/2026-12-26/regard-sur-2026/nos-meilleures-images-prises-des-airs.php",
+      "title": "Regard sur 2026 | Nos meilleures images prises des airs",
+      "excerpt": "Le drone fait maintenant partie intégrante du coffre à outils de nos photographes. Retour en images sur des scènes d’actualité ou de simple beauté.",
+      "published": "2026-12-26T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d2ec299f3995314f94a2d723d91bfa38.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
       "id": "f6e111dd62df15fe",
       "guid": "0f2d74f99b073a10a26ab0986cf2f399",
       "link": "https://www.lapresse.ca/actualites/environnement/2026-12-25/etats-unis/un-oiseau-arctique-atterrit-a-brooklyn.php",

@@ -3,6 +3,105 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "f583bae5dd9c65f6",
+      "guid": "https://globalnews.ca/?p=12207252",
+      "link": "https://globalnews.ca/news/12207252/nigeria-stampede-leaves-20-dead/",
+      "title": "Nigeria stampede leaves 20 women dead during Christmas food distribution",
+      "excerpt": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday.",
+      "published": "2026-12-26T16:15:47.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Nigeria-2-e1798301673553.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "c423152329659894",
+      "guid": "https://globalnews.ca/?p=12207247",
+      "link": "https://globalnews.ca/news/12207247/quebec-police-watchdog-fatal-shooting/",
+      "title": "Quebec police watchdog investigates fatal police shooting",
+      "excerpt": "Quebec's independent police watchdog is investigating a fatal police shooting that took place early Thursday in Sainte-Sophie-de-Lévrard.",
+      "published": "2026-12-26T16:05:31.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/BEI-2-e1798300987944.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "8185f12ee41e8f38",
+      "guid": "https://globalnews.ca/?p=12207240",
+      "link": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "excerpt": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+      "published": "2026-12-26T15:58:34.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Russia-Ukraine-e1798300574458.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "22d91eab2c1e36bb",
+      "guid": "https://globalnews.ca/?p=12207234",
+      "link": "https://globalnews.ca/news/12207234/1-man-dead-monreal-homicide/",
+      "title": "Man dies following assault in downtown Montreal",
+      "excerpt": "Police say they received 911 calls at around 1 a.m. Friday about an armed assault near the intersection of Sainte-Catherine and Berger streets.",
+      "published": "2026-12-26T15:44:40.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/SPVM-e1798299796791.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "5fa10229b0635da8",
+      "guid": "https://globalnews.ca/?p=12207231",
+      "link": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/",
+      "title": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+      "excerpt": "As of the end of November, Ottawa had issued rebates for 105,451 electric vehicles, according to a database maintained by Transport Canada.",
+      "published": "2026-12-26T15:38:04.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/electric-vehicle-e1798299471889.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "8e9cda42e7caf19e",
+      "guid": "https://globalnews.ca/?p=12207228",
+      "link": "https://globalnews.ca/news/12207228/atlantic-canada-chrirtmas-storms-power-returns/",
+      "title": "Power slowly returning in Atlantic Canada after Christmas Day storms",
+      "excerpt": "At the height of the rainy, windy Christmas Day weather, power was knocked out for more than 70,000 customers across all four Atlantic provinces.",
+      "published": "2026-12-26T15:24:14.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Maritimes-power-e1798298635131.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "954d1a79adf84e69",
+      "guid": "https://globalnews.ca/?p=12206064",
+      "link": "https://globalnews.ca/news/12206064/manitoba-er-wait-times-braces-for-more-visits-due-to-flu-season-and-holidays/",
+      "title": "Manitoba ER wait times braces for more visits due to flu season and holidays",
+      "excerpt": "Health authorities are bracing for an increase of visits to emergency rooms and urgent care for respiratory viruses circulating as families celebrate the holidays.",
+      "published": "2026-12-26T14:52:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/08/traumatic-hospital-wait-times-winnipeg.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "b6f713b0f20844a3",
+      "guid": "https://globalnews.ca/?p=12207217",
+      "link": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+      "title": "Rogers says customer data may have been accessed in cyberattack",
+      "excerpt": "Rogers says a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador.",
+      "published": "2026-12-26T14:44:14.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/b12a979a8f5c72254b32186d4f31cac1862625289673597e2b9b9de6a1b97424.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "0ad417ecb8c66ec2",
+      "guid": "https://globalnews.ca/?p=12198550",
+      "link": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+      "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+      "excerpt": "As Canada braces for more U.S. tariffs in the new year, Canadians are not feeling very optimistic about a trade deal with the Trump administration, polling suggests.",
+      "published": "2026-12-26T11:00:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/canada-us-trade-deal.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
       "id": "7d67cb5039864e2f",
       "guid": "https://globalnews.ca/?p=12206462",
       "link": "https://globalnews.ca/the-curator/12206462/best-boxing-day-home-deals-2026/",

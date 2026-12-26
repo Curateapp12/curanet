@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "17a9de14ad22c338",
+      "guid": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "published": "2026-12-26T15:32:34.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "a4d4eb3922960949",
+      "guid": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "published": "2026-12-26T14:31:40.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
       "id": "4a3ad37d1c0fc8ac",
       "guid": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",

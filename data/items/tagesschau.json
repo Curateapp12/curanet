@@ -3,6 +3,72 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "b22b3a7cc22b585a",
+      "guid": "d5ea6782-98c3-4d0a-8e66-36b46253b244",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+      "title": "Selenskyj warnt vor neuen russischen Angriffen",
+      "excerpt": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+      "published": "2026-12-26T15:56:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "8316d5cff6bfd382",
+      "guid": "d0013a96-6845-469a-ada7-343d28fa0d08",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+      "excerpt": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+      "published": "2026-12-26T15:45:43.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "5d4f112d1b302134",
+      "guid": "tagesschau_fm-story-rbb_schuesse-auf-berliner-in-therme-bad-saarow",
+      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
+      "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+      "excerpt": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
+      "published": "2026-12-26T13:34:54.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/783f6cd0-5eb6-4d34-808b-3082b9224a4c/AAABorH2Z_k/AAABnSSvrFg/16x9-big/bad-saarow-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "9e1ee62acbcfcb1f",
+      "guid": "tagesschau_fm-story-rbb_islamistischer-gefaehrder-kommt-in-berlin-frei",
+      "link": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
+      "title": "Islamistischer Gefährder in Berlin wieder frei",
+      "excerpt": "Vergangenes Wochenende hatte ein islamistischer Gefährder in Berlin gegen seine Auflagen verstoßen und einen Weihnachtsmarkt betreten. Er wurde vorsorglich festgenommen. Nun ist der Mann wieder frei. Überwacht wird er aber weiterhin.",
+      "published": "2026-12-26T13:26:46.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/eaee1260-864e-4a98-a876-41bc927ce775/AAABorJk2V0/AAABnSSvrFg/16x9-big/rbb-560338511-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "66e92f06dc51e8ed",
+      "guid": "5ecf45af-27df-4814-b2c4-61d99470abd4",
+      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+      "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "excerpt": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es bislang keine Impfstoffe.",
+      "published": "2026-12-26T12:10:16.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/16630ac9-32a5-4b92-801e-8db23c4ff97d/AAABorHIAVY/AAABnSSvrFg/16x9-big/ebola-kongo-210.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "324890709df54cb3",
+      "guid": "8dac4353-ce75-49e3-973a-c8a7fc8623d0",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+      "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+      "excerpt": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
+      "published": "2026-12-26T11:27:32.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/4b6c638e-a2c3-4786-bb27-359a67ab2b40/AAABorJZUfM/AAABnSSvrFg/16x9-big/kuba-weichnachten-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
       "id": "7f68b24c63d3983a",
       "guid": "3ef8c627-21ea-4ddd-aafb-1a88f49d2c22",
       "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",

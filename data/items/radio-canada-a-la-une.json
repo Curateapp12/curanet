@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "5b1a812b11d1887f",
+      "guid": "https://ici.radio-canada.ca/article/info/2309623/rogers-cybersecurite-donnees-clients-compromises",
+      "link": "https://ici.radio-canada.ca/article/info/2309623/rogers-cybersecurite-donnees-clients-compromises",
+      "title": "Cybersécurité : des données de clients de Rogers compromises",
+      "excerpt": "L'entreprise assure que les mots de passe et les informations financières sont à l'abri.",
+      "published": "2026-12-26T15:12:07.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rogers-siege-toronto-telecommunications-ted.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "1967426296a37b0b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309619/kiev-sans-chauffage-apres-reprise-frappes-russes",
+      "link": "https://ici.radio-canada.ca/article/info/2309619/kiev-sans-chauffage-apres-reprise-frappes-russes",
+      "title": "Des milliers d’immeubles sans chauffage à Kiev après la reprise des frappes russes",
+      "excerpt": "Dès la fin de la trêve vendredi soir, la capitale ukrainienne a été frappée par des missiles russes.",
+      "published": "2026-12-26T14:50:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/kiev-bombardeent-russe.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "8444c3bb55844584",
+      "guid": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote",
+      "link": "https://ici.radio-canada.ca/article/info/2309618/boxing-day-ouverture-strategies-commerces-projet-pilote",
+      "title": "Solde de l’Après-Noël : accueil mitigé pour les heures d’ouverture prolongées",
+      "excerpt": "Le projet pilote, permettant la prolongation des heures d’ouverture au Québec, ne fait pas l'unanimité.",
+      "published": "2026-12-26T14:44:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/soldes-apres-noel-place-champlain-dieppe-70232.png",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "1f0e694249f4dc3d",
+      "guid": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026",
+      "link": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026",
+      "title": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+      "excerpt": "Fin novembre, Ottawa avait accordé des primes pour 105 451 véhicules électriques, selon Transports Canada.",
+      "published": "2026-12-26T13:44:01.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/fin-subventions-vehicules-electriques-voitures-zero-emission.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
+      "id": "95ed20da3b42067f",
+      "guid": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo",
+      "link": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo",
+      "title": "L’épidémie d’Ebola a fait plus de 7000 morts en République démocratique du Congo",
+      "excerpt": "Cette épidémie connaît la croissance la plus rapide jamais enregistrée.",
+      "published": "2026-12-26T12:39:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ebola-rdc-31598.jpg",
+      "type": "article",
+      "addedAt": "2026-12-26T16:21:08.598Z"
+    },
+    {
       "id": "40e3566b0f2572d1",
       "guid": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
       "link": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
