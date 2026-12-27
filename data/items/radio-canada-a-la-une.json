@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "eb5ce7c1e94f95b0",
+      "guid": "https://ici.radio-canada.ca/article/info/2309651/hezbollah-mort-chef-militaire-frappe-israel",
+      "link": "https://ici.radio-canada.ca/article/info/2309651/hezbollah-mort-chef-militaire-frappe-israel",
+      "title": "Le Hezbollah lève le blocage de l’aéroport de Beyrouth après la mort de son chef militaire",
+      "excerpt": "Samedi soir, l'armée israélienne avait annoncé avoir visé Bilal Abou Issa.",
+      "published": "2026-12-27T06:01:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/liban-hezbollah-beyrouth-frappe-israel.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "4651f5fc79d30e21",
+      "guid": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante",
+      "link": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante",
+      "title": "Présidentielle en Serbie : le candidat du mouvement étudiant en position de force",
+      "excerpt": "Radomir Saicic, professeur de chimie adoubé par les étudiants, est donné grand favori.",
+      "published": "2026-12-27T05:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/elections-serbie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "e10e3d47f29c6923",
+      "guid": "https://ici.radio-canada.ca/article/info/2309571/intelligence-artificielle-neuralese-langage-securite",
+      "link": "https://ici.radio-canada.ca/article/info/2309571/intelligence-artificielle-neuralese-langage-securite",
+      "title": "« Neuralese », le langage d’IA qui inquiète les experts",
+      "excerpt": "L'évolution des modèles d'IA complique la tâche aux humains.",
+      "published": "2026-12-27T02:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/neuralese-ia-langage-cybersecurite.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
       "id": "9f17028ef1eca2b0",
       "guid": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba",
       "link": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba",

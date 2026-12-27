@@ -3,6 +3,61 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "bf961fd0fd9c105d",
+      "guid": "https://ici.radio-canada.ca/article/sports/2309650/canadien-montreal-maple-leafs-toronto-blessures-larkin-slafkovsky",
+      "link": "https://ici.radio-canada.ca/article/sports/2309650/canadien-montreal-maple-leafs-toronto-blessures-larkin-slafkovsky",
+      "title": "Entre pompons, fouet et malchance",
+      "excerpt": "Malgré une récolte de 11 points sur une possibilité de 14, le Canadien ne parvient pas à prendre son envol.",
+      "published": "2026-12-27T05:16:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/dylan-larkin-canadien-maple-leafs-12252.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "4a2418919c8ec343",
+      "guid": "https://ici.radio-canada.ca/article/sports/2309647/bolduc-canadien-maple-leafs-dobes-larkin",
+      "link": "https://ici.radio-canada.ca/article/sports/2309647/bolduc-canadien-maple-leafs-dobes-larkin",
+      "title": "Bolduc donne la victoire au Canadien en prolongation face aux Maple Leafs",
+      "excerpt": "Le Tricolore a vaincu les Maple Leafs 3-2, samedi, au Centre Bell.",
+      "published": "2026-12-27T04:24:06.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/bolduc-canadien-maple-leafs.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "8f78de2e72fb8034",
+      "guid": "https://ici.radio-canada.ca/article/sports/2309648/jets-wild-lnh-winnipeg",
+      "link": "https://ici.radio-canada.ca/article/sports/2309648/jets-wild-lnh-winnipeg",
+      "title": "Un but tardif permet aux Jets de l’emporter face au Wild",
+      "excerpt": "Morgan Barron a inscrit le but victorieux avec 4:19 à jouer en troisième période pour les Jets, à St. Paul.",
+      "published": "2026-12-27T03:59:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/morgan-barron-jets-wild.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "667eefacca22f39e",
+      "guid": "https://ici.radio-canada.ca/article/info/2309644/canada-suisse-championnat-junior",
+      "link": "https://ici.radio-canada.ca/article/info/2309644/canada-suisse-championnat-junior",
+      "title": "Mondial junior : le Canada amorce le tournoi avec une victoire",
+      "excerpt": "La formation canadienne s'est imposée 7-3 face à la Suisse, samedi, à Edmonton.",
+      "published": "2026-12-27T03:13:04.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/victoire-canada-championnat-mondial-junior.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
+      "id": "859580e00f4b5f58",
+      "guid": "https://ici.radio-canada.ca/article/sports/2309646/samaje-perine-bengals-colts-nfl",
+      "link": "https://ici.radio-canada.ca/article/sports/2309646/samaje-perine-bengals-colts-nfl",
+      "title": "Samaje Perine et les Bengals s’imposent devant les Colts",
+      "excerpt": "Perine a établi un record personnel avec 137 verges au sol dans un gain de 41-23 des Bengals face aux Colts.",
+      "published": "2026-12-27T02:21:22.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/samaje-perine.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T07:10:59.591Z"
+    },
+    {
       "id": "083bbf851e43947c",
       "guid": "https://ici.radio-canada.ca/article/sports/2309641/victoire-charge-lphf-desbiens",
       "link": "https://ici.radio-canada.ca/article/sports/2309641/victoire-charge-lphf-desbiens",
