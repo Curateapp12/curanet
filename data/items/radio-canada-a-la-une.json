@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "f70b4901f63fc581",
+      "guid": "https://ici.radio-canada.ca/article/info/2309694/environnement-canada-quebec-neige-gresil",
+      "link": "https://ici.radio-canada.ca/article/info/2309694/environnement-canada-quebec-neige-gresil",
+      "title": "Plusieurs régions du Québec pourraient recevoir de la neige et du grésil",
+      "excerpt": "« Il existe encore de l'incertitude quant à la trajectoire du système », selon Environnement Canada.",
+      "published": "2026-12-27T22:05:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/premiere-neige-dans-la-region-de-montreal-deneigement-neige-passants-arbres-de-noel-snow-removal-tempete-hiver-sur-la-photo-chenillette-deneigeuse-photo-prise-a-montreal-quebec-canada-le-21-dece-47507.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T23:50:01.228Z"
+    },
+    {
+      "id": "9b77c03724de6476",
+      "guid": "https://ici.radio-canada.ca/article/info/2309682/intelligence-artificielle-hopitaux-attente-urgences-vie-privee",
+      "link": "https://ici.radio-canada.ca/article/info/2309682/intelligence-artificielle-hopitaux-attente-urgences-vie-privee",
+      "title": "Des hôpitaux adoptent l’IA pour réduire le temps d’attente aux urgences",
+      "excerpt": "Cette technologie fait craindre pour la sécurité des données personnelles.",
+      "published": "2026-12-27T21:27:06.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hopital-sick-kids-toronto-enfants-malades.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T23:50:01.228Z"
+    },
+    {
+      "id": "e2b5b60f8fd08e8e",
+      "guid": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
+      "link": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
+      "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+      "excerpt": "Ce scrutin survient après deux années de manifestations contre la corruption.",
+      "published": "2026-12-27T21:10:01.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/radomir-saicic-serbie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T23:50:01.228Z"
+    },
+    {
       "id": "6cb5c14638d898a5",
       "guid": "https://ici.radio-canada.ca/article/info/2309687/liban-hezbollah-menaces-mort-commandant-sharaf",
       "link": "https://ici.radio-canada.ca/article/info/2309687/liban-hezbollah-menaces-mort-commandant-sharaf",
