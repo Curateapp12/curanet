@@ -3,6 +3,94 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "d2d5fb7af72eb7d6",
+      "guid": "8d6632a6-0809-4eca-b77d-256144fe7ad0",
+      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+      "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+      "excerpt": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+      "published": "2026-12-27T19:22:42.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/9d7048ea-7f4e-4492-921a-1eca406ed856/AAABorj0ha8/AAABnSSvrFg/16x9-big/usa-kriegsschiff-kuba-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "bf2a2e3a22fac6c6",
+      "guid": "f473e1b9-8388-4f52-a13f-ccc981fbcf2b",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+      "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+      "excerpt": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+      "published": "2026-12-27T19:19:57.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "619e0b98e9d0b043",
+      "guid": "f544c525-fb46-4316-beda-016214fe5473",
+      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+      "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+      "excerpt": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
+      "published": "2026-12-27T18:56:23.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "09213cadcd2988cf",
+      "guid": "32530979-6e2c-4a21-ba0a-c17f4b388e38",
+      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+      "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+      "excerpt": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
+      "published": "2026-12-27T18:14:03.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "d88a3b7777a8f03d",
+      "guid": "tagesschau_fm-story-WDR-abede826-a9ab-4eb9-bef9-a72a711c85bb",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+      "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
+      "excerpt": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. Das Haus ist einsturzgefährdet.",
+      "published": "2026-12-27T18:13:00.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/7c3243ba-fffb-43ef-a0ef-15a81f0d9c68/AAABorj9Hpg/AAABnSSvrFg/16x9-big/wdr-drohnenaufnahme-explosion-juelich-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "eaabb6c321ca9c9d",
+      "guid": "16d49625-13a0-4c25-8b40-30f63a01813e",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "excerpt": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
+      "published": "2026-12-27T16:28:14.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c752223d-8131-4ec0-8597-096976d83bb0/AAABolUXSl8/AAABnSSvrFg/16x9-big/weihnachtsgeschenke-134.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "cade74b43cc91f28",
+      "guid": "f2f21de0-b280-494b-947b-5ab134ab9180",
+      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+      "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+      "excerpt": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
+      "published": "2026-12-27T16:10:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
+      "id": "b93d75a3ea374fd2",
+      "guid": "9c33372c-0e87-4731-9086-5fb6a8fae195",
+      "link": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
+      "title": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "excerpt": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S. Laack.",
+      "published": "2026-12-27T15:52:15.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a285c814-0950-4dc8-a896-c5e9833b626f/AAABop13-dU/AAABnSSvrFg/16x9-big/gedenktafel-felix-dserschinski-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T19:43:51.897Z"
+    },
+    {
       "id": "58d0a7a04ba147b1",
       "guid": "0806ffe0-7823-4316-a1a3-58bf7045d55c",
       "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
