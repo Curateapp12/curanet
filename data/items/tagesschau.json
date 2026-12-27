@@ -3,6 +3,72 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "58d0a7a04ba147b1",
+      "guid": "0806ffe0-7823-4316-a1a3-58bf7045d55c",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+      "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+      "excerpt": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+      "published": "2026-12-27T13:59:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/fa52bc3a-4ea6-4cc4-8242-13cb81a78849/AAABorezFMM/AAABnSSvrFg/16x9-big/ebm-papst-112.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "2d40fff6e5b26aba",
+      "guid": "720ca3d7-4c0c-418b-b837-0cdffbaa7693",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+      "title": "Noch schnell tanken vor dem Jahreswechsel?",
+      "excerpt": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+      "published": "2026-12-27T12:51:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "28c58b322dc9b6d2",
+      "guid": "fbed9695-d033-45ae-825d-1e684ceea358",
+      "link": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+      "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+      "excerpt": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
+      "published": "2026-12-27T11:02:27.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "3fae9fa8a8758a03",
+      "guid": "e1a1c559-439b-4fe4-b4fd-7c1dabe0fdeb",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+      "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+      "excerpt": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+      "published": "2026-12-27T09:38:33.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "8a8043deb36ddfaf",
+      "guid": "42ebceea-f204-493c-ae58-8a42f98465aa",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "excerpt": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+      "published": "2026-12-27T09:13:39.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "428fb5bcba5f4003",
+      "guid": "46e13720-098b-4c9e-976c-726869c92402",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
+      "title": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+      "excerpt": "Endometriose verursacht bei vielen Frauen chronische Schmerzen und viele weitere Symptome. Das Saarland möchte zur Modellregion für eine bessere Versorgung werden. Was hat sich bereits geändert - und was sagen die Betroffenen? Von R. Wehrmann.",
+      "published": "2026-12-27T07:45:16.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f10d44d5-f70a-4ccd-b226-93c543c33d99/AAABorbM0H4/AAABnSSvrFg/16x9-big/waermflasche-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
       "id": "184ad85d83b73c24",
       "guid": "45bbe4dd-4f9a-4c04-9d3a-472c06278294",
       "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",

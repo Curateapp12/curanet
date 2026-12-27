@@ -3,6 +3,72 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "6bdd9248d5cafb52",
+      "guid": "7f562ed41e1d3b3b9d074ca83ecc23f0",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-27/les-palmares-de-2026.php",
+      "title": "Les palmarès de 2026",
+      "excerpt": "2026, l’année de la suspicion. Des esprits suspicieux, comme chantait Elvis. Avant on disait : « Il faut le voir pour le croire. » Maintenant, ce n’est surtout pas parce qu’on le voit qu’on le croit. Au contraire.",
+      "published": "2026-12-27T11:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/006334e2-9183-11ea-b33c-02fe89184577.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "00ea17338b4e1d9b",
+      "guid": "b296fe39a3813572a3a70a9fea28b959",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-27/bedereportage/traquer-la-matiere-noire-a-2000-metres-sous-terre.php",
+      "title": "Bédéreportage | Traquer la matière noire, à 2000 mètres sous terre",
+      "excerpt": "Ils sont convaincus qu’elle existe, mais personne n’a encore jamais pu le prouver. Dans les souterrains de Sudbury, en Ontario, des chercheurs espèrent apporter bientôt au monde entier la preuve que la matière noire est là, parmi nous. Et, du coup, révolutionner notre compréhension de l’univers.",
+      "published": "2026-12-27T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/4182c59f2e4a3656a20838fae1abd969.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "16e95a5b6defb08b",
+      "guid": "50cbe4720fca3e92974c004578ef618d",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-27/archeologie/une-annee-riche-en-trouvailles.php",
+      "title": "Archéologie | Une année riche en trouvailles",
+      "excerpt": "De l’Éthiopie il y a 2,6 millions d’années à l’Asie centrale du XVIIIe siècle, en passant par la conquête romaine de l’Angleterre, les recherches archéologiques et paléontologiques de 2026 ont donné un second souffle à des civilisations disparues.",
+      "published": "2026-12-27T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d1d06f61/bc4cb0c72ba130918c04a192e653d43b.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "9e81fe37ccca2072",
+      "guid": "5f6ffff2d5d1310bb7de44cfece1d215",
+      "link": "https://www.lapresse.ca/actualites/2026-12-27/regard-sur-2026/ces-images-porteuses-de-solutions.php",
+      "title": "Regard sur 2026 | Ces images porteuses de solutions",
+      "excerpt": "L’année 2026 a été riche en sujets passionnants qui ont mené nos photographes-vidéastes à parcourir le monde à la recherche d’images fortes, notamment dans le cadre de nos dossiers En quêtes de solutions.",
+      "published": "2026-12-27T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/288998efad133b289fee6ebc81e34b4f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "a0b75fd30dc19bd5",
+      "guid": "b488c9bc06e3303bad36dbf712259e99",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-27/demystifier-la-science/pourquoi-la-meteo-se-trompe-t-elle.php",
+      "title": "Démystifier la science | Pourquoi la météo se trompe-t-elle ?",
+      "excerpt": "Chaque semaine, notre journaliste répond aux questions scientifiques de lecteurs.",
+      "published": "2026-12-27T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/13a71174265b329b8dd0c554733ec2d2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
+      "id": "b13466a7c5002bdb",
+      "guid": "6b5cd5fa5ca6376ba9b3c85bfc47a91d",
+      "link": "https://www.lapresse.ca/actualites/sante/2026-12-27/l-ia-contre-la-maladie-d-alzheimer/decrochez-pour-parler-a-quelqu-un.php",
+      "title": "L’IA contre la maladie d’Alzheimer | « Décrochez pour parler à quelqu’un »",
+      "excerpt": "Dans sa petite chambre baignée de soleil, Gilles Jasmin semble un peu perdu. Dehors, le fleuve coule lentement, inexorablement, comme sa mémoire qui lui échappe.",
+      "published": "2026-12-27T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/68dd438bb18c3faeab502760ceb777fd.jpg",
+      "type": "article",
+      "addedAt": "2026-12-27T14:31:40.391Z"
+    },
+    {
       "id": "219ba4396d79e9ec",
       "guid": "4156f39d75da3f3193f3b81006ef944e",
       "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-26/ottawa/des-restes-humains-decouverts-dans-l-ouest-de-la-ville.php",
