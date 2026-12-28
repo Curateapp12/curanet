@@ -3,6 +3,61 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "9f189192657b580a",
+      "guid": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "published": "2026-12-28T15:45:22.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
+      "id": "90f9ffd6b6044ea2",
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "published": "2026-12-28T15:23:54.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
+      "id": "f6608a40dea35568",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "published": "2026-12-28T14:39:18.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
+      "id": "3f75a46227254573",
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "published": "2026-12-28T13:28:56.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
+      "id": "c16969f7c5b6dd55",
+      "guid": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "published": "2026-12-28T12:23:41.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
       "id": "7159ae83f9f0dffc",
       "guid": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
       "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
