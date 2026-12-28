@@ -3,6 +3,72 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "5681174e5da7c758",
+      "guid": "dece4b39-3d44-4b01-bdf3-6e16af79bc68",
+      "link": "https://www.tagesschau.de/investigativ/ndr/fake-science-ki-chatbots-100.html",
+      "title": "Fake Science - Wie gefälschte Forschung in KI-Chatbots landet",
+      "excerpt": "Ein Institut, das es nicht gibt, eine Unsinnsstudie und ausgedachte Wissenschaftler: Eine NDR-Recherche zeigt, wie leicht sich gefälschte Wissenschaft mithilfe von KI-Chatbots verbreiten lässt.",
+      "published": "2026-12-28T06:01:58.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ef4cb9a5-48bb-4cf8-aa48-ff9441ee133e/AAABobEC3eg/AAABnSSvrFg/16x9-big/ki-apps-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
+      "id": "c0828b8ff67da590",
+      "guid": "b00ffbd6-fa89-4577-a06b-d8bf9f97fa3e",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
+      "title": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
+      "excerpt": "Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.",
+      "published": "2026-12-28T05:29:22.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/0fac0c50-e189-423f-9d0d-00111f0ba6eb/AAABoqNFCJ0/AAABnSSvrFg/16x9-big/jugendliche-syrien-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
+      "id": "81a31f7d0537a90b",
+      "guid": "766e57af-2077-4229-a276-48225e5d4e87",
+      "link": "https://www.tagesschau.de/ausland/bangladesch-hasina-rueckkehr-102.html",
+      "title": "Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch",
+      "excerpt": "Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es Ausschreitungen.",
+      "published": "2026-12-28T04:54:08.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f9610261-e83f-4a07-adb4-3e94b6c8a97c/AAABorq0TdU/AAABnSSvrFg/16x9-big/bangladesch-252.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
+      "id": "f0441bb7b95aba1b",
+      "guid": "82a5a9ff-a374-4a2b-bdea-990f48b164e0",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+      "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+      "excerpt": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+      "published": "2026-12-28T04:44:17.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/82ef0422-dd8d-4d92-a3ac-eed710395b0b/AAABornxviE/AAABnSSvrFg/16x9-big/trump-5504.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
+      "id": "879027e7861be663",
+      "guid": "67623ec0-5f12-4187-8bfb-b566d329994f",
+      "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+      "excerpt": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+      "published": "2026-12-28T02:17:21.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/c635c7ba-ab83-4c69-a3af-c01990c33491/AAABoroqoEU/AAABnSSvrFg/16x9-big/kraene-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
+      "id": "a64beb98b4659884",
+      "guid": "a0cfdd7f-226f-4098-9a45-f96871560c37",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
+      "excerpt": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
+      "published": "2026-12-28T02:05:24.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-28T06:23:20.811Z"
+    },
+    {
       "id": "33a5bb924bba720b",
       "guid": "0aa15cf2-9934-4051-8d0d-7f77bcfbb247",
       "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
