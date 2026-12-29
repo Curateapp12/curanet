@@ -3,6 +3,116 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "2b23cfe8ab070d5d",
+      "guid": "https://globalnews.ca/?p=12209521&preview=true&preview_id=12209521",
+      "link": "https://globalnews.ca/news/12209521/new-westminster-double-stabbing-hospital-assault/",
+      "title": "Double stabbing at New Westminster park leads to hospital assault",
+      "excerpt": "New Westminster police say officers made multiple arrests on Boxing Day after a double stabbing at a park led to a subsequent disturbance and assault at Royal Columbian Hospital.",
+      "published": "2026-12-29T23:25:01.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2016/09/lf0a5945.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "d71317cad0722fba",
+      "guid": "https://globalnews.ca/?p=12209513&preview=true&preview_id=12209513",
+      "link": "https://globalnews.ca/news/12209513/vancouver-pokemon-card-theft/",
+      "title": "$300K in Pokémon cards stolen from Vancouver collectibles shop on Christmas Day",
+      "excerpt": "Vancouver police have issued a warning to collectibles shops in the city after a store lost $300,000 worth of Pokémon cards during a Christmas Day break in.",
+      "published": "2026-12-29T23:13:26.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/7bd427a4bb4acfeb05d10c65768eb4fbce57e53ba360dec3b209d27e8d661e33.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "038d1f04b5b7ea3b",
+      "guid": "https://globalnews.ca/?p=12209303",
+      "link": "https://globalnews.ca/news/12209303/alberta-covid-19-cases-december-2026/",
+      "title": "Alberta COVID-19 cases surge as doctors warn of mounting pressure on hospitals",
+      "excerpt": "While seasonal respiratory virus outbreaks are nothing new, doctors say the simultaneous circulation of COVID-19, RSV and influenza put strain on hospitals already over capacity.",
+      "published": "2026-12-29T23:00:08.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2024/09/whooping-cough.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "9ecca798f9931e6c",
+      "guid": "https://globalnews.ca/?p=12204945",
+      "link": "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/",
+      "title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
+      "excerpt": "After a horrific car crash left him paralyzed from the neck down, Jackson Harding has gained a new sense of autonomy, using a brain chip roughly the size of a quarter.",
+      "published": "2026-12-29T22:49:23.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/20260901_215702446_iOS-rotated.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "6232eedec8e4ba41",
+      "guid": "https://globalnews.ca/?p=12209374",
+      "link": "https://globalnews.ca/news/12209374/driver-fatal-montreal-collision-ndg-speeding/",
+      "title": "Driver in fatal Montreal collision that killed three was speeding: police",
+      "excerpt": "Montreal police spokesperson Manuel Couture says the driver, an 85-year-old man, may have had health issues.",
+      "published": "2026-12-29T22:35:25.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/14a7941c81524eb87d2d2fdc181f32771d90d93fa03cdfe38c17b12445eb4194.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "0c2322b9ca328f95",
+      "guid": "https://globalnews.ca/?p=12209426&preview=true&preview_id=12209426",
+      "link": "https://globalnews.ca/news/12209426/mexico-cancun-canadian-death-jordan-de-leur/",
+      "title": "Ontario Tech University student killed in Mexico, 3 other Canadians arrested",
+      "excerpt": "Authorities in Mexico say three Canadians were arrested on suspicion of murder in the death of a Canadian man Jordan De Leur at a hotel north of Cancun.",
+      "published": "2026-12-29T22:24:51.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Jordan-De-Leur.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "98f2f53db31ec5d1",
+      "guid": "https://globalnews.ca/?p=12209356",
+      "link": "https://globalnews.ca/news/12209356/ns-protest-premier-vehicle-pleads-guilty/",
+      "title": "Man charged in N.S. protest that saw premier’s vehicle window smashed pleads guilty",
+      "excerpt": "Houston and his staff were in Wolfville, N.S. on July 15 when protesters blocked vehicles from leaving a speaking event at Acadia University.",
+      "published": "2026-12-29T21:01:50.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/3e63a4be6e5cfc0e5fb53eb79878e5b9d44cbe061e7850498626ac27d2ddde79_94e9ac.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "563bad7a9ab9f67e",
+      "guid": "https://globalnews.ca/?p=12209139",
+      "link": "https://globalnews.ca/news/12209139/astronauts-complete-spacewalk-iss-anil-menon-joshua-kutryk/",
+      "title": "Canadian and U.S. astronauts complete spacewalk to repair broken ISS module",
+      "excerpt": "The six-hour and 27-minute spacewalk followed U.S. spacewalk 102 on Dec. 24 and U.S. spacewalk 103 on Dec. 26, during which crews worked to restore a faulty cooling system.",
+      "published": "2026-12-29T20:41:31.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Image-Grid-Spacing-Adjustment-13.png",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "03bd384880234fe9",
+      "guid": "https://globalnews.ca/?p=12209273&preview=true&preview_id=12209273",
+      "link": "https://globalnews.ca/news/12209273/winnipeg-hospital-threat-outside-canada/",
+      "title": "Winnipeg hospital threat came from outside Canada",
+      "excerpt": "Police say what ended up being an unfounded threat of mass violence at a Winnipeg hospital came from a call initiated outside of Canada.",
+      "published": "2026-12-29T20:32:44.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/6158f3c761e308a017a5051deaba762b06dcf22b5339870c500a88e44861509a.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "cbbae58d1189058e",
+      "guid": "https://globalnews.ca/?p=12209216",
+      "link": "https://globalnews.ca/news/12209216/world-leaders-skeptical-of-trumps-justifications-for-attacking-cuba/",
+      "title": "World leaders skeptical of Trump’s justifications for attacking Cuba",
+      "excerpt": "The U.S. president offered various justifications for his airstrikes on the island nation, and few appear to be buying any of them.",
+      "published": "2026-12-29T20:23:08.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/e486f651ee3c5a0507021e56e1c2b0eeb1080cfa405a866eb3e3d18beb63e8de.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
       "id": "50f9aa68b22fe525",
       "guid": "https://globalnews.ca/?p=12208975",
       "link": "https://globalnews.ca/news/12208975/elizabeth-siders-gives-birth-to-17th-baby-ohio/",

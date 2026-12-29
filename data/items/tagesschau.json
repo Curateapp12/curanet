@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "3a5a9d0097e6ef2b",
+      "guid": "8760832d-cae6-4fae-8424-c8c283cf55bd",
+      "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+      "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+      "excerpt": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+      "published": "2026-12-29T23:05:20.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosQNEfg/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "d87922309aa67150",
+      "guid": "62100e60-9851-4229-bd30-f8e2ae1448a9",
+      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+      "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "excerpt": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+      "published": "2026-12-29T20:35:10.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "4fe45aa32afca2f8",
+      "guid": "f35c6296-7d8c-44f7-89e5-445b01252d9d",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+      "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+      "excerpt": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+      "published": "2026-12-29T20:24:21.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "cabdd8e3b669cf90",
+      "guid": "52ab67f8-8608-4902-a5b8-dfbd19fea2ac",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+      "title": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+      "excerpt": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
+      "published": "2026-12-29T18:25:24.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/80220f7b-488f-4bcc-a945-c5409524df05/AAABooQZlY0/AAABnSSvrFg/16x9-big/rente-656.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "88ae6a77c00eb4e3",
+      "guid": "tagesschau_fm-story-rbb_cottbus-gedenktafel-synagoge-antisemitismus-staatsschutz",
+      "link": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
+      "title": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
+      "excerpt": "Eine Gedenktafel erinnerte in Cottbus an die jüdische Synagoge, die während der Novemberpogrome der Nationalsozialisten 1938 zerstört worden war. Über die Weihnachfsfeiertage wurde sie gestohlen. Der Staatsschutz ermittelt.",
+      "published": "2026-12-29T18:18:50.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/af7edc95-52dc-4ff2-9cbc-f28c0a30ac25/AAABosIsJpU/AAABnSSvrFg/16x9-big/rbb-polizist-108.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
       "id": "951b67190591693d",
       "guid": "ae172c8f-d856-4201-a71f-9b11a855e36e",
       "link": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",

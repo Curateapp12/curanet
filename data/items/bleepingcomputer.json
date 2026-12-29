@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "d93ab8ba10c8b081",
+      "guid": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "published": "2026-12-29T20:36:45.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
+      "id": "26f6f61eeabcf99f",
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "published": "2026-12-29T19:17:32.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T23:34:24.383Z"
+    },
+    {
       "id": "739dd3f2351d8488",
       "guid": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
