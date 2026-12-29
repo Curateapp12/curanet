@@ -3,6 +3,50 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "50cbe062586ae7eb",
+      "guid": "283bbac7-d3ae-4351-b278-2112d66a0a7e",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+      "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+      "excerpt": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+      "published": "2026-12-29T01:33:06.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/19e637ea-cc25-49c6-bbb8-fbc1c8587bc6/AAABor9Fswk/AAABnSSvrFg/16x9-big/diaz-canel-130.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "8d6fadbae26e1bea",
+      "guid": "aa4d8c2b-21d9-4726-bfdc-dbd5a49d8ba4",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+      "excerpt": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+      "published": "2026-12-29T01:32:52.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "153e53c0726147ce",
+      "guid": "e3f0a27c-3a5c-4282-b802-f9fa54a0a2af",
+      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+      "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+      "excerpt": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+      "published": "2026-12-28T19:02:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/609e5890-ddd7-419c-bb01-520c68c1c7a2/AAABor4ZAVQ/AAABnSSvrFg/16x9-big/usa-kuba-136.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "c7706217101eb969",
+      "guid": "92a1cf70-6b7c-4d51-88f7-e8aac254a2d2",
+      "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+      "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+      "excerpt": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+      "published": "2026-12-28T18:57:36.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
       "id": "ef9c5084574e66b9",
       "guid": "tagesschau_fm-story-WDR-6d5ee07f-177d-4d1d-aa65-311a54ffaee7",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",

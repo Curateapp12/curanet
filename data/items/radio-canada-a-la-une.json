@@ -3,6 +3,94 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "ebe47754576b04d2",
+      "guid": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
+      "link": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
+      "title": "Neige, pluie, verglas ou grésil attendus sur l’Est-du-Québec",
+      "excerpt": "Environnement Canada surveille un système météo qui pourrait apporter des précipitations considérables.",
+      "published": "2026-12-29T00:06:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/verglas-pluie-verglacante-gresil-neige-tempete.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "69493a111482c725",
+      "guid": "https://ici.radio-canada.ca/article/info/2309860/canada-carney-reaction-cuba-attaque-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2309860/canada-carney-reaction-cuba-attaque-trump",
+      "title": "Frappes à Cuba : Carney se dit très préoccupé sans condamner directement l’attaque",
+      "excerpt": "M. Carney a réagi à l'attaque quelques heures après d'autres chefs d'État de partout dans le monde.",
+      "published": "2026-12-28T23:57:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-canada-premier-ministre.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "e4e60ce96617278c",
+      "guid": "https://ici.radio-canada.ca/article/info/2309974/retard-vol-conflit-cuba-aeroports",
+      "link": "https://ici.radio-canada.ca/article/info/2309974/retard-vol-conflit-cuba-aeroports",
+      "title": "Délais à prévoir pour les vols vers les Caraïbes et l’Amérique du Sud après les frappes à Cuba",
+      "excerpt": "L'attaque américaine contre l'île de Cuba perturbe le transport aérien.",
+      "published": "2026-12-28T23:25:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/etats-unis-vols-aeroports.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "0c4f908d280543cf",
+      "guid": "https://ici.radio-canada.ca/article/sports/2309959/maple-leafs-jim-hiller-chronique-martin-leclerc",
+      "link": "https://ici.radio-canada.ca/article/sports/2309959/maple-leafs-jim-hiller-chronique-martin-leclerc",
+      "title": "À leur tour, les Maple Leafs rejouent dans un vieux film",
+      "excerpt": "Les dommages causés par les leaders de l’organisation auront de longues répercussions, selon Martin Leclerc.",
+      "published": "2026-12-28T22:20:59.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jim-hiller-maple-leafs-76205.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "d4645c750f6b479b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309946/mexique-canadien-mort-trois-canadiens-arretes",
+      "link": "https://ici.radio-canada.ca/article/info/2309946/mexique-canadien-mort-trois-canadiens-arretes",
+      "title": "Un Canadien retrouvé mort au Mexique et trois Canadiens arrêtés",
+      "excerpt": "La date du décès et des arrestations n’a pas été communiquée.",
+      "published": "2026-12-28T21:53:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mexique-93324.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "c34f2e4dc0fff853",
+      "guid": "https://ici.radio-canada.ca/article/info/2309930/frappes-etats-unis-cuba-pourquoi-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2309930/frappes-etats-unis-cuba-pourquoi-trump",
+      "title": "Frappes américaines à Cuba : pourquoi maintenant?",
+      "excerpt": "La dernière fois que l’armée américaine a mené des frappes directes contre l’île de Cuba, c’était en 1961.",
+      "published": "2026-12-28T21:26:32.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-97631.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "80ce9709b8d06c8a",
+      "guid": "https://ici.radio-canada.ca/article/info/2309923/missile-russe-finlande-poutine-defaillance-technique",
+      "link": "https://ici.radio-canada.ca/article/info/2309923/missile-russe-finlande-poutine-defaillance-technique",
+      "title": "Missile russe abattu en Finlande : Poutine reconnaît une « défaillance technique »",
+      "excerpt": "Le président Poutine a présenté des « excuses » à la Finlande en reconnaissant « la gravité de cet incident ».",
+      "published": "2026-12-28T21:23:38.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vladimir-poutine-34541.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "2a57a84c7a07498d",
+      "guid": "https://ici.radio-canada.ca/article/info/2309876/palestine-gaza-hamas-israel-bilan",
+      "link": "https://ici.radio-canada.ca/article/info/2309876/palestine-gaza-hamas-israel-bilan",
+      "title": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
+      "excerpt": "Ces morts sont « toutes directement liées aux opérations militaires menées par Israël », affirme-t-il.",
+      "published": "2026-12-28T19:07:03.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gaza-bilan-palestine.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
       "id": "70404c691ac69414",
       "guid": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
       "link": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone",
@@ -23,6 +111,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-frappe-etats-unis-militaires-trump-havane-70765.jpg",
       "type": "article",
       "addedAt": "2026-12-28T17:45:13.700Z"
+    },
+    {
+      "id": "9d7c3fe7aa0c62a7",
+      "guid": "https://ici.radio-canada.ca/article/info/2309081/crise-drogues-canada-opioides-stimulants-etude-fentanyl-",
+      "link": "https://ici.radio-canada.ca/article/info/2309081/crise-drogues-canada-opioides-stimulants-etude-fentanyl-",
+      "title": "Crise des drogues au Canada : pourquoi une solution unique ne fonctionne pas",
+      "excerpt": "Opioïdes dans l’Ouest et en Ontario, stimulants au Québec : la crise des drogues varie selon la région.",
+      "published": "2026-12-28T10:30:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/surdose-paramedics-vancouver-crise-drogues.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
     },
     {
       "id": "19fd39ff49d0f8ad",

@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "d98d15f21a0a9bb8",
+      "guid": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "published": "2026-12-28T22:51:08.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "4d67993bdc1e92e4",
+      "guid": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "published": "2026-12-28T21:37:41.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
+      "id": "769f87ec4ab5fc0c",
+      "guid": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "published": "2026-12-28T19:59:35.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T01:51:26.600Z"
+    },
+    {
       "id": "9f189192657b580a",
       "guid": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
