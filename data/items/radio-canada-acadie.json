@@ -3,6 +3,94 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "f983260633d1bf6b",
+      "guid": "https://ici.radio-canada.ca/article/info/2310088/chambre-commerce-restigouche-reconstruction",
+      "link": "https://ici.radio-canada.ca/article/info/2310088/chambre-commerce-restigouche-reconstruction",
+      "title": "La Chambre de commerce Restigouche poursuit son travail de reconstruction",
+      "excerpt": "L’organisation souhaite davantage rejoindre ses membres pour se relancer.",
+      "published": "2026-12-29T17:52:46.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chambre-commerce-restigouche.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "562f2b6aff808242",
+      "guid": "https://ici.radio-canada.ca/article/info/2310159/vent-violent-terre-neuve-tempete",
+      "link": "https://ici.radio-canada.ca/article/info/2310159/vent-violent-terre-neuve-tempete",
+      "title": "Jusqu’à 140 km/h : les vents Wreckhouse menacent l’ouest de Terre-Neuve",
+      "excerpt": "Deux tempêtes violentes balayeront jusqu'à jeudi dans les Maritimes et à Terre-Neuve-et-Labrador.",
+      "published": "2026-12-29T17:17:40.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/tempete-vents-terre-neuve.png",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "3b06fd0f419fc960",
+      "guid": "https://ici.radio-canada.ca/article/info/2310054/tempete-pluie-panne-maritimes",
+      "link": "https://ici.radio-canada.ca/article/info/2310054/tempete-pluie-panne-maritimes",
+      "title": "Pluie, vents forts et pannes de courant dans les Maritimes",
+      "excerpt": "Les travaux de rétablissement du courant progressent par endroits.",
+      "published": "2026-12-29T15:31:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/energie-nb-monteur-ligne-tempete.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "d12065c9e7508a5b",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10844773/immigrer-au-canada-s-integrer-quand-on-est-ado",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10844773/immigrer-au-canada-s-integrer-quand-on-est-ado",
+      "title": "Immigrer au Canada : s’intégrer quand on est ado",
+      "excerpt": "Originaire d’Algérie, Riadh Oubraham est arrivé à Moncton en août 2024 avec sa famille. Il explique les différences en éducation et les éléments qui l’ont aidé à bien s’intégrer.",
+      "published": "2026-12-29T12:54:29.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-immigration-canada-education-riadh-oubraham.png",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "012b37a6b81dccbe",
+      "guid": "https://ici.radio-canada.ca/article/info/2310049/tracadie-femme-disparu-grc-50",
+      "link": "https://ici.radio-canada.ca/article/info/2310049/tracadie-femme-disparu-grc-50",
+      "title": "Une femme de 59 ans de Tracadie est portée disparue",
+      "excerpt": "Lynne Blake a été vue pour la dernière fois vers 1 h le 25 décembre à Tracadie.",
+      "published": "2026-12-29T12:35:30.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lynn-blake-disparition-tracadie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "19ec39ea7aaae4cd",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2565871/faute-froid-et-beaux-flocons-blancs-centre-gailurons-se-reinvente",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2565871/faute-froid-et-beaux-flocons-blancs-centre-gailurons-se-reinvente",
+      "title": "Plein air : « On va inventer la danse de la neige! »",
+      "excerpt": "Le Centre plein air Les Gailurons de Tracadie attend le retour de la neige avec patience pour continuer ses activités hivernales.",
+      "published": "2026-12-29T12:09:38.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/sylvia-bernard-90476.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "4068abd5bdf424a1",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2565870/recolte-eau-erable-en-decembre",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2565870/recolte-eau-erable-en-decembre",
+      "title": "Climat : récolter de l’eau d’érable en décembre?",
+      "excerpt": "La météo clémente des dernières semaines serait déjà propice à la récolte d’eau d’érable, une activité qui ne se fait normalement qu’à la fin de l’hiver et au printemps.",
+      "published": "2026-12-29T12:09:38.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cabane-sucre-erable-mauricie.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "a869dc0da3730087",
+      "guid": "https://ici.radio-canada.ca/article/info/2309492/route-185-degelis-edmundston-transcanadienne",
+      "link": "https://ici.radio-canada.ca/article/info/2309492/route-185-degelis-edmundston-transcanadienne",
+      "title": "25 ans de la tragédie de la route 185 à Dégelis",
+      "excerpt": "L'accident qui a fait huit victimes est le plus meurtrier de ce tronçon de route.",
+      "published": "2026-12-29T11:46:45.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/accident-routier-route-185-anniversaire-24985.png",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
       "id": "6f983af4dbb29980",
       "guid": "https://ici.radio-canada.ca/en-bref/1-10844292/immigrer-au-canada-defi-emploi",
       "link": "https://ici.radio-canada.ca/en-bref/1-10844292/immigrer-au-canada-defi-emploi",
@@ -9360,28 +9448,6 @@
       "excerpt": "La première ministre Susan Holt, l'opposition et un groupe communautaire réagissent au rapport du VG.",
       "published": "2026-09-30T18:03:22.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/susan-holt-clinique-collaborative-moncton.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "2a85f26b0d901391",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2288568/chasse-orignal-debitage-boucher-viande",
-      "link": "https://ici.radio-canada.ca/nouvelle/2288568/chasse-orignal-debitage-boucher-viande",
-      "title": "Moins d’orignaux abattus, mais plus de travail pour les bouchers",
-      "excerpt": "Des bouchers reçoivent des bêtes particulièrement imposantes cette année.",
-      "published": "2026-09-30T12:31:37.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/debitage-viande-orignal-chasse.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "9416b84788a59169",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2288512/monument-grc-moncton-feuille-erable-retrouvee",
-      "link": "https://ici.radio-canada.ca/nouvelle/2288512/monument-grc-moncton-feuille-erable-retrouvee",
-      "title": "La feuille de bronze volée du monument commémoratif de la GRC est retrouvée",
-      "excerpt": "Les policiers ont retrouvé la sculpture dans une résidence de la rue Church à Moncton.",
-      "published": "2026-09-30T11:02:50.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/feuille-bronze-monument-grc-moncton.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

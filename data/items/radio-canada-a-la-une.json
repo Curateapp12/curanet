@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "d364407d6ba3781e",
+      "guid": "https://ici.radio-canada.ca/info/en-direct/1014769/tempete-neige-panne-courant-electricite",
+      "link": "https://ici.radio-canada.ca/info/en-direct/1014769/tempete-neige-panne-courant-electricite",
+      "title": "Tempête de neige au Québec : appel à la prudence sur les routes",
+      "excerpt": "Plus de 100 000 foyers sont privés d'électricité au Québec mardi matin.",
+      "published": "2026-12-29T17:11:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/premiere-bordee-de-neige-significative-a-montreal-sur-la-photo-tempete-snow-removal-deneigement-hiver-neige-photo-prise-a-montreal-quebec-canada-le-29-decembre-2026-20261229-photo-ivanoh-demersr-44622.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "9c170dc8705f4ab9",
+      "guid": "https://ici.radio-canada.ca/article/info/2310101/nasa-joshua-kutryk-station-spatiale-internationale",
+      "link": "https://ici.radio-canada.ca/article/info/2310101/nasa-joshua-kutryk-station-spatiale-internationale",
+      "title": "Panne sur la SSI : troisième sortie spatiale pour achever les réparations",
+      "excerpt": "Le Canadien Joshua Kutryk et l'Américain Anil Menon de la NASA ont commencé leur sortie mardi.",
+      "published": "2026-12-29T17:10:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joshua-kutryk-reparations-station-spatiale-internationale-2.png",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "8760c3d3aa0facc9",
+      "guid": "https://ici.radio-canada.ca/article/info/2310118/ukraine-russie-guerre-mort-echange-prisonnier",
+      "link": "https://ici.radio-canada.ca/article/info/2310118/ukraine-russie-guerre-mort-echange-prisonnier",
+      "title": "Guerre en Ukraine : un échange de 1400 prisonniers prévu au cours des deux prochains jours",
+      "excerpt": "Plus de 2000 prisonniers ont été échangés entre la Russie et l'Ukraine plus tôt en décembre.",
+      "published": "2026-12-29T16:25:03.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/prisonnier-guerre-ukrainien-soldat-liberation.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "86f78f0687f49184",
+      "guid": "https://ici.radio-canada.ca/article/info/2310072/meurtre-conjugual-femme-tuee",
+      "link": "https://ici.radio-canada.ca/article/info/2310072/meurtre-conjugual-femme-tuee",
+      "title": "Une femme de 30 ans aurait été tuée par son ex-conjoint à Saint-Joachim-de-Shefford",
+      "excerpt": "Son ex-conjoint, principal suspect selon le SPVM, a été retrouvé sans vie.",
+      "published": "2026-12-29T13:49:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gyrophare-sirene-police-autopatrouille-philadelphie-nuit.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
       "id": "3558dc0e5e2c9174",
       "guid": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",
       "link": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",

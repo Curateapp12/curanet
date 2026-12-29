@@ -3,6 +3,72 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "1c6ef33307b50cb3",
+      "guid": "11549ab1b5fe369cb957f93fc49261d3",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-29/trois-autres-canadiens-arretes/un-canadien-de-20-ans-aurait-ete-tue-au-mexique.php",
+      "title": "Trois autres Canadiens arrêtés | Un Canadien de 20 ans aurait été tué au Mexique",
+      "excerpt": "Un touriste canadien âgé de 20 ans aurait été tué à la veille de Noël dans un tout-inclus de Cancún, au Mexique, alors qu’il était en vacances avec sa famille. Trois autres Canadiens auraient été arrêtés, selon les autorités locales.",
+      "published": "2026-12-29T15:57:12.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/38f186885711348a98f5d26f969f18bc.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "3b67a0c187ff1ecb",
+      "guid": "d0eb6a0b8d6c3cd6824ae0441883d70d",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-29/saint-joachim-de-shefford/possible-feminicide-en-estrie.php",
+      "title": "Saint-Joachim-de-Shefford | Possible féminicide en Estrie",
+      "excerpt": "Une femme de 30 ans aurait été tuée par son ex-conjoint, lundi, à Saint-Joachim-de-Shefford, en Estrie. L’homme se serait ensuite enlevé la vie.",
+      "published": "2026-12-29T15:02:06.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/1db2214c65d23f14ba252a04d264ad76.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "595bd69a3f83c0ff",
+      "guid": "8d230aaa8dcf3eefaa899a59c946505d",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-29/station-spatiale-internationale/le-canadien-joshua-kutryk-effectue-une-5e-sortie-dans-l-espace.php",
+      "title": "Station spatiale internationale | Le Canadien Joshua Kutryk effectue une 5e sortie dans l’espace",
+      "excerpt": "L’astronaute canadien Joshua Kutryk est sorti dans le vide spatial pour effectuer sa cinquième sortie extravéhiculaire.",
+      "published": "2026-12-29T12:24:53.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/2df2f422d6693c6aae18a2116cbbc637.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "10daf5717aea7b15",
+      "guid": "ece9c9054576334aba545131d2ac3b94",
+      "link": "https://www.lapresse.ca/actualites/2026-12-29/quiz-personnalite-mystere/celle-qui-a-conquis-le-terrain.php",
+      "title": "Quiz / Personnalité mystère | Celle qui a conquis le terrain",
+      "excerpt": "Cette personnalité a marqué à sa façon l’actualité dans le monde en 2026. De qui s’agit-il ? Découvrez-la à l’aide de nos indices.",
+      "published": "2026-12-29T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/487bb6fe7a7c3f74884944da65457ed2.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "4300a41a3fc86cd9",
+      "guid": "5dcd46f2a0743f4d86b5d44ba58d488b",
+      "link": "https://www.lapresse.ca/actualites/environnement/2026-12-29/peches/pourquoi-les-homards-sont-ils-sous-haute-surveillance.php",
+      "title": "Pêches | Pourquoi les homards sont-ils sous haute surveillance ?",
+      "excerpt": "Avec le réchauffement des océans, les stocks de homards d’Amérique sont sous haute surveillance. En 2026, les patrouilleurs de Pêches et Océans Canada ont multiplié les opérations dans le golfe du Saint-Laurent contre le marché noir. Le grand crustacé reste abondant dans les eaux des Maritimes et…",
+      "published": "2026-12-29T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/43362228/4cfaa3f2489c3f64bcef2d347383b6de.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
+      "id": "58c46fe661caae00",
+      "guid": "b6d266b7e0953c6c846225644717ebc7",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-29/regard-sur-2026/selection-d-images-de-certains-acteurs-de-la-politique-en-2026.php",
+      "title": "Regard sur 2026 | Sélection d’images de certains acteurs de la politique en 2026",
+      "excerpt": "Que ce soit au parlement, dans des points de presse ou durant une campagne électorale, la politique reste un terrain fertile pour nos photographes.",
+      "published": "2026-12-29T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/53ff9533e31d3e368355d11d80e88566.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T17:58:11.492Z"
+    },
+    {
       "id": "7e17cdac92503d5e",
       "guid": "9ecb5fd248e93e82abe988a5e65c5e04",
       "link": "https://www.lapresse.ca/actualites/2026-12-29/plus-de-35-000-foyers-prives-d-electricite-a-travers-le-quebec.php",
