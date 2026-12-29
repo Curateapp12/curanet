@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "00b197ac095bbbaa",
+      "guid": "https://ici.radio-canada.ca/article/info/2307356/quiz-des-sports-2026",
+      "link": "https://ici.radio-canada.ca/article/info/2307356/quiz-des-sports-2026",
+      "title": "Quiz des sports 2026",
+      "excerpt": "Testez votre connaissance de l'actualité sportive de la grande région de Québec en 2026.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quiz-sports-2026-quebec.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "79efd6c80e9d230f",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310019/sharks-jeu-blanc-jets-celebrini",
+      "link": "https://ici.radio-canada.ca/article/sports/2310019/sharks-jeu-blanc-jets-celebrini",
+      "title": "Les Sharks blanchissent les Jets",
+      "excerpt": "Les Sharks l'emportent 5-0 contre les Jets, à Winnipeg.",
+      "published": "2026-12-29T04:06:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/sharks-jets.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "4764bfc967a4e384",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310017/ovechkin-capitals-oilers-lnh",
+      "link": "https://ici.radio-canada.ca/article/sports/2310017/ovechkin-capitals-oilers-lnh",
+      "title": "Un 1700e point pour Ovechkin dans une victoire des Capitals face aux Oilers",
+      "excerpt": "Les Capitals ont mérité un troisième gain d'affilée, l'emportant 4-2 contre les Oilers d'Edmonton, lundi.",
+      "published": "2026-12-29T04:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ovechkin-capitals-oilers.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "a60f8c9e45506add",
+      "guid": "https://ici.radio-canada.ca/article/info/2309996/lettonie-championnat-mondial-junior",
+      "link": "https://ici.radio-canada.ca/article/info/2309996/lettonie-championnat-mondial-junior",
+      "title": "Le Canada domine la Lettonie au Championnat mondial de hockey junior",
+      "excerpt": "Le Canada l'emporte 8-1 contre la Lettonie.",
+      "published": "2026-12-29T03:33:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/maddox-schultz-canada-junior.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
       "id": "50af1fadc25d3727",
       "guid": "https://ici.radio-canada.ca/article/info/2309966/patinage-olympiques-coupe-monde",
       "link": "https://ici.radio-canada.ca/article/info/2309966/patinage-olympiques-coupe-monde",

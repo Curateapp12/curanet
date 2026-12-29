@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "1f8a48d3aba01282",
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "published": "2026-12-29T09:16:32.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "524da6f3b0aaf58d",
+      "guid": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "published": "2026-12-29T08:14:58.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
       "id": "d98d15f21a0a9bb8",
       "guid": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",

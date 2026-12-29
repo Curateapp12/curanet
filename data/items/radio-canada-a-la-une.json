@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "3558dc0e5e2c9174",
+      "guid": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",
+      "link": "https://ici.radio-canada.ca/article/info/2308521/economie-2027-incertitude-politique-americaine",
+      "title": "2027, année de volatilité, d’incertitude ou de rebond?",
+      "excerpt": "L'incertitude demeure sur les effets qu'aura la politique américaine sur l'économie.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donald-trump-72654.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "a77da4f1cc4e64e2",
+      "guid": "https://ici.radio-canada.ca/article/sports/2303853/evenements-sportifs-majeurs-2027",
+      "link": "https://ici.radio-canada.ca/article/sports/2303853/evenements-sportifs-majeurs-2027",
+      "title": "10 événements sportifs à ne pas manquer en 2027",
+      "excerpt": "De nombreuses compétitions serviront entre autres de qualifications pour les Jeux olympiques de Los Angeles.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/evenements-sports-surveiller-2027.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "c411a391870a2b4b",
+      "guid": "https://ici.radio-canada.ca/article/info/2309719/ouvert-ferme-nouvel-an-commerce",
+      "link": "https://ici.radio-canada.ca/article/info/2309719/ouvert-ferme-nouvel-an-commerce",
+      "title": "Ouvert ou fermé pour le Nouvel An?",
+      "excerpt": "Aperçu des commerces et des services publics ouverts ou fermés le 31 décembre et le 1er janvier.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/commerces-ouvert-fermes-conge-ferie-pancarte.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "d3f7cf24943ec8a2",
+      "guid": "https://ici.radio-canada.ca/article/info/2304829/bilan-2026-actualites-saskatchewan",
+      "link": "https://ici.radio-canada.ca/article/info/2304829/bilan-2026-actualites-saskatchewan",
+      "title": "IA, marché chinois et inondations : bilan de l'actualité en 2026 en Saskatchewan",
+      "excerpt": "Découvrez les quatre sujets ayant marqué l'actualité saskatchewanaise en 2026.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/bilan-actualite-saskatchewan-2026.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "789d0b7a1c92f1fe",
+      "guid": "https://ici.radio-canada.ca/article/info/2310018/tempete-hiver-neige-electrice-panne-courant",
+      "link": "https://ici.radio-canada.ca/article/info/2310018/tempete-hiver-neige-electrice-panne-courant",
+      "title": "Tempête hivernale : des dizaines de milliers de foyers privés d’électricité au Québec",
+      "excerpt": "Environnement Canada prévoit de 10 à 15 centimètres de neige pour Montréal.",
+      "published": "2026-12-29T05:53:36.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/neige-tempete-ottawa-avis-meteorologique.png",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
+      "id": "4371e390f54550bc",
+      "guid": "https://ici.radio-canada.ca/article/info/2310006/harry-potter-serie-hbo-record",
+      "link": "https://ici.radio-canada.ca/article/info/2310006/harry-potter-serie-hbo-record",
+      "title": "La nouvelle série Harry Potter de HBO bat un record d’audience",
+      "excerpt": "Les cotes d’écoute ont dépassé celles de House of the Dragon en 2022.",
+      "published": "2026-12-29T03:05:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dominic-mclaughlin-harry-potter.jpg",
+      "type": "article",
+      "addedAt": "2026-12-29T09:30:24.197Z"
+    },
+    {
       "id": "ebe47754576b04d2",
       "guid": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
       "link": "https://ici.radio-canada.ca/article/info/2309841/tempete-hivernale-quebec-gresil-meteo",
