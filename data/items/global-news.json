@@ -3,6 +3,105 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "b54d9332f35fa004",
+      "guid": "https://globalnews.ca/?p=12210314",
+      "link": "https://globalnews.ca/news/12210314/fatal-churchill-manitoba-house-fire/",
+      "title": "‘Greatest people I know’: Son remembers parents killed in Manitoba fire",
+      "excerpt": "Terence and Joanne Stover, along with their dogs, died after a fire broke out in the middle of the night at their home in Churchill.",
+      "published": "2026-12-30T21:17:11.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/fire-victims-e1798665181839.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "a19be79dcaa6ba5a",
+      "guid": "https://globalnews.ca/?p=12210307&preview=true&preview_id=12210307",
+      "link": "https://globalnews.ca/news/12210307/alberta-online-gambling-rollout-review/",
+      "title": "Alberta says regulated online gambling rollout has yielded some surprises",
+      "excerpt": "Alberta's minister responsible for gambling says the rollout of regulated online gaming has made one thing clear: more Albertans had been making unregulated bets than he expected.",
+      "published": "2026-12-30T20:49:55.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/patty-hajdu-sports-betting-ads.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "b1bcefb8b34341bc",
+      "guid": "https://globalnews.ca/?p=12210293",
+      "link": "https://globalnews.ca/news/12210293/calgary-dating-app-robberies/",
+      "title": "Two charged in string of Calgary dating app robberies",
+      "excerpt": "Two people have been charged in a series of Calgary robberies in which victims lured via a dating app were allegedly threatened with weapons, drugged and forced to hand over money.",
+      "published": "2026-12-30T20:46:43.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/GettyImages-625496304.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "f97456208939ef24",
+      "guid": "https://globalnews.ca/?p=12210243",
+      "link": "https://globalnews.ca/news/12210243/health-canada-food-recalls-hot-chocolate-farm-boy-oreos/",
+      "title": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
+      "excerpt": "Terra Marshmallow Bliss Hot Chocolate, Farm Boy's Vegan Tikka Masala and the treat-size Dairy Milk Oreo bar have all been recalled since Christmas Eve.",
+      "published": "2026-12-30T20:18:05.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Image-Grid-Spacing-Adjustment-15.png",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "4a54b1db7db6cc2b",
+      "guid": "https://globalnews.ca/?p=12210085",
+      "link": "https://globalnews.ca/news/12210085/new-toronto-health-space-to-help-patients-experiencing-homelessness-recover/",
+      "title": "New Toronto health space to help patients experiencing homelessness recover",
+      "excerpt": "Two researchers are exploring long-term solutions to improve access to medical care for people experiencing homelessness in downtown Toronto.",
+      "published": "2026-12-30T19:38:34.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/09/9849ecd3c8beaeebd6af9a402a9eb36eeaaf53bb910844dc7f665e414d0b52ef.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "fbb2cbeb25145b7a",
+      "guid": "https://globalnews.ca/?p=12210305&preview=true&preview_id=12210305",
+      "link": "https://globalnews.ca/news/12210305/tmount-washington-alpine-resort-chairlift-tree-injury/",
+      "title": "1 hospitalized after tree falls on chairlift rope at Vancouver Island ski resort",
+      "excerpt": "One person was airlifted to hospital with serious injuries from Mount Washington Alpine Resort, where a tree fell on a haul rope for a chairlift.",
+      "published": "2026-12-30T19:35:36.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Mount-Washington-Alpine-Resort-chairlift-2.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "82a27595fd5484e0",
+      "guid": "https://globalnews.ca/?p=10952027",
+      "link": "https://globalnews.ca/the-curator/10952027/best-productivity-tools-2027/",
+      "title": "The Curator: 14 best productivity tools to crush your 2027 goals",
+      "excerpt": "From a spacious desk calendar and an ergonomic Autonomous desk chair to a dimmable Philips Hue smart light, these top productivity tools will help you stay on track and make 2027.",
+      "published": "2026-12-30T19:00:32.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2025/01/Frame-56-1.png",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "ecdad00a59c1cfd1",
+      "guid": "https://globalnews.ca/?p=12209032",
+      "link": "https://globalnews.ca/news/12209032/canada-indigenous-scaffold-builders-competition/",
+      "title": "All-Indigenous crew of Canadian scaffolders headed to Las Vegas competition",
+      "excerpt": "At the event, ten teams will go head-to-head building a scaffold structure. They'll be judged on planning, teamwork, accuracy, speed and safety.",
+      "published": "2026-12-30T18:47:37.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/scaffolders.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "be02cb2e66d916e9",
+      "guid": "https://globalnews.ca/?p=12210062",
+      "link": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+      "title": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
+      "excerpt": "In a blog post, the company said a rogue actor 'exploited a vulnerability involving an employee credential' to access copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "published": "2026-12-30T18:46:58.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/Gemini-e1798651066766.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
       "id": "1d0f1461f97df526",
       "guid": "https://globalnews.ca/?p=12209900",
       "link": "https://globalnews.ca/news/12209900/power-bank-recall-canada/",

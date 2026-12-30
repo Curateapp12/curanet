@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "60645a568e8b1ccd",
+      "guid": "https://ici.radio-canada.ca/article/info/2310492/cathedrale-moncton-sauvagarde-eglise-acadie",
+      "link": "https://ici.radio-canada.ca/article/info/2310492/cathedrale-moncton-sauvagarde-eglise-acadie",
+      "title": "Des travaux majeurs se dessinent pour assurer l’avenir de la cathédrale de Moncton",
+      "excerpt": "Certains craignent pour l'avenir du patrimoine bâti de l'Acadie.",
+      "published": "2026-12-30T19:41:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cathedrale-moncton-catholique-st-george-eglise-pierre.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "95466ca0a553cb43",
+      "guid": "https://ici.radio-canada.ca/article/info/2310488/neige-atlantique-maritime-meteo-tempete",
+      "link": "https://ici.radio-canada.ca/article/info/2310488/neige-atlantique-maritime-meteo-tempete",
+      "title": "Intempéries en Atlantique : première accumulation de neige importante dans le sud du N.-B.",
+      "excerpt": "Au Labrador, une tempête hivernale est aussi attendue ce soir.",
+      "published": "2026-12-30T19:01:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/fredericton-neige-hiver.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "2c387c66c3ecbd00",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10845588/immigrer-au-canada-assurer-avenir-sa-famille",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10845588/immigrer-au-canada-assurer-avenir-sa-famille",
+      "title": "Immigrer au Canada : assurer l’avenir de sa famille",
+      "excerpt": "Originaire du Cameroun, Nelly Djeumen est arrivée seule à Bathurst, au Nouveau-Brunswick, en 2018. En étant au Canada, elle espère pouvoir aider sa famille dans son pays d’origine.",
+      "published": "2026-12-30T18:38:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-vignette-immigration-nelly-djeumen.png",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "c34dbad5972ba78f",
+      "guid": "https://ici.radio-canada.ca/article/info/2310419/cyberattaque-atlantique-don-sang-besoin",
+      "link": "https://ici.radio-canada.ca/article/info/2310419/cyberattaque-atlantique-don-sang-besoin",
+      "title": "Cyberattaque : La SCS appelle aux dons de sang sans rendez-vous en Atlantique",
+      "excerpt": "Avec ses systèmes de prise de rendez-vous inaccessibles, la SCS demande à se présenter sans rendez-vous.",
+      "published": "2026-12-30T15:39:10.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dons-sang-terre-neuve.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
       "id": "3641b7ce54ec4587",
       "guid": "https://ici.radio-canada.ca/article/info/2310254/croix-fort-sainte-marie-grace",
       "link": "https://ici.radio-canada.ca/article/info/2310254/croix-fort-sainte-marie-grace",
@@ -23,6 +67,17 @@
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jan-andrej-skopalik-dash-8.jpg",
       "type": "article",
       "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "bad7b85e57804ffb",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2566564/remaniement-ministeriel-debut-2007-on-en-parle-avec-politologue-roger-ouellet",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/la-matinale/segments/rattrapage/2566564/remaniement-ministeriel-debut-2007-on-en-parle-avec-politologue-roger-ouellet",
+      "title": "Remaniement ministériel à venir à Fredericton?",
+      "excerpt": "Susan Holt, première ministre du Nouveau-Brunswick, confirme qu'il y aura un remaniement ministériel en 2027. C'est ce qu'elle a confirmé dans plusieurs entrevues de fin d'année.",
+      "published": "2026-12-30T12:09:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/susan-holt-premiere-ministre-nb-30719.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
     },
     {
       "id": "0547564ea17fe146",
@@ -9349,83 +9404,6 @@
       "excerpt": "80 % des résidents de Lac-Baker ont signé une pétition pour la réincorporation du village.",
       "published": "2026-10-02T09:55:38.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/lac-baker-fusion-municipale-opposition-nb-19283.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "438b7c1a792ba0e1",
-      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2492044/heure-pointe",
-      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2492044/heure-pointe",
-      "title": "« La forêt, c’est ma méditation » : le témoignage d’un chasseur d’expérience",
-      "excerpt": "Nelson Ayotte chasse l’ours noir à l’arc depuis 1994 au Nouveau-Brunswick. Une pratique qui demande patience, précision et une bonne connaissance du comportement de l’animal.",
-      "published": "2026-10-01T19:06:25.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nelson-ayotte-chasseur-ours-noir-arc-nouveau-brunswick.png",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "3ad6412b50d676fc",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10774217/francais-a-honneur-au-festival-litteraire-cavendish",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10774217/francais-a-honneur-au-festival-litteraire-cavendish",
-      "title": "Le français à l'honneur au Festival littéraire de Cavendish",
-      "excerpt": "Le Festival littéraire de Cavendish se déroulait du 24 au 27 septembre. Pour la première fois, une journée était dédiée à la littérature francophone. La journaliste culturelle Caroline Lévesque s'est entretenu avec Linda Fowler, coordonnatrice du festival, et avec Ronald Boudreau, un auteur…",
-      "published": "2026-10-01T18:49:22.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/festival-litteraire-cavendish-ipe-ronald-boudreau-linda-lowther-francophone.png",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "b357c5a0328d47ce",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289160/vaccin-vrs-gratuit-bebe-nouveau-brunswick",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289160/vaccin-vrs-gratuit-bebe-nouveau-brunswick",
-      "title": "Le vaccin contre le VRS désormais offert gratuitement pour les nourrissons",
-      "excerpt": "À partir du 13 octobre, tous les bébés de moins de 2 ans pourront obtenir gratuitement le vaccin.",
-      "published": "2026-10-01T18:30:22.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/campagne-vaccin-vrs-nouveau-brunswick.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "bf1a488a7d3e41ef",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289048/flexi-bathurst-neguac-transport-commun",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289048/flexi-bathurst-neguac-transport-commun",
-      "title": "Bathurst et Neguac bientôt intégrés au réseau de transport Flexi",
-      "excerpt": "Flexi Mobilité rurale est le service de transport en commun géré par la CSR de la Péninsule acadienne.",
-      "published": "2026-10-01T17:47:46.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/service-transport-commun-flexi-payant-43042.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "90d88a956d0b1cbd",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289059/comptes-ecart-energie-nb-verificateur-general",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289059/comptes-ecart-energie-nb-verificateur-general",
-      "title": "Les abonnés d’Énergie NB doivent assumer des pertes de 384 M$",
-      "excerpt": "Énergie NB masque ses pertes financières dans sa comptabilité, selon le vérificateur général, Paul Martin.",
-      "published": "2026-10-01T16:24:35.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/energie-nb-bureaux-siege-social.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "8eec116e5443073f",
-      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2492120/reconciliation-avec-communautes-autochtones-quelle-est-situation-actuelle",
-      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/sens-large/segments/rattrapage/2492120/reconciliation-avec-communautes-autochtones-quelle-est-situation-actuelle",
-      "title": "Par quoi passe la réconciliation avec les Premières Nations au Nouveau-Brunswick?",
-      "excerpt": "Les enjeux en lien avec les peuples autochtones sont nombreux au Nouveau-Brunswick, du développement économique jusqu'aux revendications territoriales. Par quoi passe la réconciliation? Karine Godin ouvre la réflexion.",
-      "published": "2026-10-01T15:33:12.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/emission/16x9/sens-large-emission-karine-godin-2026.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "3ec109426cc078cc",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10772478/guerre-commerciale-premieres-nations-plus-en-plus-sollicitees",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10772478/guerre-commerciale-premieres-nations-plus-en-plus-sollicitees",
-      "title": "Guerre commerciale : les Premières Nations de plus en plus sollicitées",
-      "excerpt": "Face aux tarifs imposés par le gouvernement Trump, les Premières Nations sont sollicitées pour accélérer des projets liés à l’énergie. Charles-Étienne Drouin explique.",
-      "published": "2026-10-01T15:14:44.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/symposium-energie-moncton-atlantique-autochtone-terry-richardson.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

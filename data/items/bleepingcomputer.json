@@ -3,6 +3,28 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "78977cfc8bbdc75a",
+      "guid": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "excerpt": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "published": "2026-12-30T16:31:42.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
+      "id": "4002a00eb67f5a86",
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "published": "2026-12-30T15:26:18.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T21:20:19.346Z"
+    },
+    {
       "id": "27f49003ddfe24d7",
       "guid": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
