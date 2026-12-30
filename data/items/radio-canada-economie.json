@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-economie",
   "items": [
     {
+      "id": "dbd2c1dd130e28ca",
+      "guid": "https://ici.radio-canada.ca/article/info/2309709/hotel-luxe-chats-dunham-lemieux",
+      "link": "https://ici.radio-canada.ca/article/info/2309709/hotel-luxe-chats-dunham-lemieux",
+      "title": "Un hôtel de luxe pour chats voit le jour à Dunham",
+      "excerpt": "Chaque chat possède sa propre villa et peut faire de l’exercice dans un grand gymnase.",
+      "published": "2026-12-30T13:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chat-hotel-poils-luxe-dunham-61268.jpeg",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "15c8b5dad9b08c0f",
+      "guid": "https://ici.radio-canada.ca/article/info/2310153/nouvel-an-2027-ouvert-ferme-nord",
+      "link": "https://ici.radio-canada.ca/article/info/2310153/nouvel-an-2027-ouvert-ferme-nord",
+      "title": "Nouvel An : ce qui est ouvert ou fermé dans le Nord",
+      "excerpt": "Plusieurs services municipaux ajustent leurs horaires.",
+      "published": "2026-12-30T10:30:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/ouvert-ferme-jour-reine-patriote.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "5228695d6319f401",
+      "guid": "https://ici.radio-canada.ca/article/info/2310312/abribus-winnipeg-transit-vandalisme-polycarbonate",
+      "link": "https://ici.radio-canada.ca/article/info/2310312/abribus-winnipeg-transit-vandalisme-polycarbonate",
+      "title": "Les vitres résistantes aux chocs mises à l’épreuve dans les abribus de Winnipeg",
+      "excerpt": "Winnipeg Transit a dépensé plus de 1,2 million de dollars pour remplacer les vitres de ses abris depuis 2021.",
+      "published": "2026-12-30T10:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/autobus-greve-winnipeg-transit-syndicat.png",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
       "id": "6c397b366b8c0749",
       "guid": "https://ici.radio-canada.ca/article/info/2310247/deces-helene-ouellet-cusimer-gaspesie",
       "link": "https://ici.radio-canada.ca/article/info/2310247/deces-helene-ouellet-cusimer-gaspesie",
@@ -15267,39 +15300,6 @@
       "excerpt": "Face aux tarifs imposés par le gouvernement Trump, les Premières Nations sont sollicitées pour accélérer des projets liés à l’énergie. Charles-Étienne Drouin explique.",
       "published": "2026-10-01T15:14:44.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/symposium-energie-moncton-atlantique-autochtone-terry-richardson.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "5d8b6f65c4147e76",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10773720/mcdonals-songerait-a-appliquer-tarification-dynamique",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10773720/mcdonals-songerait-a-appliquer-tarification-dynamique",
-      "title": "McDonald’s songerait à appliquer la tarification dynamique",
-      "excerpt": "McDonald’s songerait à utiliser l’intelligence artificielle dans le cadre d’une application de la tarification dynamique dans ses restaurants aux États-Unis et dans certains restaurants ailleurs dans le monde, selon une enquête de Reuters. Concrètement, l'entreprise envisagerait donc à adapter ses…",
-      "published": "2026-10-01T12:56:39.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/6f80115e-29d7-459e-983f-584af61e0c5c/HR/2026-1001-1145_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "9918c855268f575a",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10773678/quelle-est-prochaine-etape-pour-production-cannabis",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10773678/quelle-est-prochaine-etape-pour-production-cannabis",
-      "title": "Quelle est la prochaine étape pour la production de cannabis",
-      "excerpt": "L’industrie du cannabis est désormais l’exploitation agricole qui génère le plus de revenus au Nouveau-Brunswick. Toutefois, la rentabilité reste difficile à atteindre, selon Organigram.",
-      "published": "2026-10-01T11:50:03.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vv-organigram-jonatan-monpetit-sens-large.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "449e7622b87fb80f",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10773298/salaire-minimum-passe-a-1795-$-en-ontario",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10773298/salaire-minimum-passe-a-1795-$-en-ontario",
-      "title": "Le salaire minimum passe à 17,95 $ en Ontario",
-      "excerpt": "Le hausse du salaire minimum est-elle suffisante pour couvrir le coût de la vie?",
-      "published": "2026-10-01T09:30:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/toronto-place-dundas.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

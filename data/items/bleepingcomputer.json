@@ -3,6 +3,61 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "27f49003ddfe24d7",
+      "guid": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "published": "2026-12-30T13:58:29.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "dfe322c000693ff5",
+      "guid": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "published": "2026-12-30T13:10:18.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "c054d645650f3b24",
+      "guid": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "published": "2026-12-30T12:51:52.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "b31abb41083e3eaa",
+      "guid": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "published": "2026-12-30T09:16:32.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "cd451cd0776cef7f",
+      "guid": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "published": "2026-12-30T08:14:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
       "id": "d93ab8ba10c8b081",
       "guid": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",

@@ -3,6 +3,116 @@
   "sourceId": "global-news",
   "items": [
     {
+      "id": "1d0f1461f97df526",
+      "guid": "https://globalnews.ca/?p=12209900",
+      "link": "https://globalnews.ca/news/12209900/power-bank-recall-canada/",
+      "title": "Power bank sold in Canada recalled over ‘fire and burn’ risk",
+      "excerpt": "In a recall notice on Tuesday, Health Canada said that the iCAN power bank with LED display 'may overheat when charging, posing a potential fire and burn hazard.'",
+      "published": "2026-12-30T15:03:20.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/power-bank-recall.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "f5c706bb9aaa690f",
+      "guid": "https://globalnews.ca/?p=12209920",
+      "link": "https://globalnews.ca/news/12209920/pal-airlines-pilots-ratify-agreement/",
+      "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
+      "excerpt": "The Air Line Pilots Association says that of the 91 per cent of eligible pilots who cast a ballot, 74 per cent voted in favour of the deal.",
+      "published": "2026-12-30T15:02:45.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/f32820d24d053ef18c9b1c962329c27bcae27f5d9ce4837119865e56bd54ae93_69e59d.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "6a69928e48436413",
+      "guid": "https://globalnews.ca/?p=12209574&preview=true&preview_id=12209574",
+      "link": "https://globalnews.ca/news/12209574/edmonton-2024-mill-woods-cyclist-fatality-arrest/",
+      "title": "Arrest made in 2024 Edmonton hit-and-run that killed 13-year-old boy",
+      "excerpt": "A man wanted by Edmonton police in a 2024 hit-and-run that left 13-year-old cyclist Adam ‘AJ’ Edhi dead in Mill Woods was arrested at Toronto Pearson International Airport.",
+      "published": "2026-12-30T15:01:30.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2025/09/Abraham-Alfonso-Chavez-bg.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "d594991de21b3df2",
+      "guid": "https://globalnews.ca/?p=12209896",
+      "link": "https://globalnews.ca/news/12209896/power-outages-atlantic-canada/",
+      "title": "Crews work to restore power as outages drag on in parts of Atlantic Canada",
+      "excerpt": "Roughly 3,900 customers across New Brunswick and Nova Scotia were still without power this morning after Atlantic Canada was battered by strong winds and heavy rain.",
+      "published": "2026-12-30T14:36:39.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/676ec252762063e89dd87b31f5e3345449c8d8a16cf341eebea34d6db43a3572.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "e79546c885fc3d4d",
+      "guid": "https://globalnews.ca/?p=12208931",
+      "link": "https://globalnews.ca/news/12208931/call-of-the-wilde-shorthanded-montreal-canadiens-lose-to-the-columbus-blue-jackets/",
+      "title": "Call of the Wilde: Shorthanded Montreal Canadiens lose to the Columbus Blue Jackets",
+      "excerpt": "The best development for the Montreal Canadiens wasn't the game they lost to the Columbus Blue Jackets 4-3, but the clarity they finally gained on the injury to Ivan Demidov.",
+      "published": "2026-12-30T13:32:10.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/CP177523785.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "77bcf3b37b0bc946",
+      "guid": "https://globalnews.ca/?p=12209422",
+      "link": "https://globalnews.ca/the-curator/12209422/new-year-less-clutter-smart-organization-finds-for-a-tidier-home/",
+      "title": "New year, less clutter: Smart organization finds for a tidier home",
+      "excerpt": "From Simons and Article to Sterilite, these practical picks will help you clear the clutter without sacrificing your home's style.",
+      "published": "2026-12-30T13:31:31.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/organization-1.png",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "d60e0e6ab7cddd45",
+      "guid": "https://globalnews.ca/?p=12209854",
+      "link": "https://globalnews.ca/news/12209854/ottawa-nurse-stabbing/",
+      "title": "Ottawa nurse fatally stabbed at mental hospital, 1 person in custody",
+      "excerpt": "Police have identified the nurse as 42-year-old Neeraj Datta of Ottawa. The Registered Nurses' Association of Ontario says she was a registered nurse at the mental health centre.",
+      "published": "2026-12-30T12:49:39.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/048d877b93b5ca919a3efdf2f4ffd8b0deb359a881425cf37eeb37045dcea69c.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "39e828c276aab14e",
+      "guid": "https://globalnews.ca/?p=12209850",
+      "link": "https://globalnews.ca/news/12209850/canada-russian-spies-technology-report/",
+      "title": "Soviet spy quest for Canadian technology detailed in classified report",
+      "excerpt": "The March 1976 report, Soviet Scientific and Technical Activities in Canada, shows how current concerns about Russia's pursuit of sensitive technology have deep roots.",
+      "published": "2026-12-30T12:37:24.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/c3ae11b5d30ff4e7c7dfa4d1b8a48f0753c7421a6eab7957e4902f29d50e8fea.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "811406dc81d57caf",
+      "guid": "https://globalnews.ca/?p=12209847",
+      "link": "https://globalnews.ca/news/12209847/us-strikes-cuba-pope/",
+      "title": "Pope calls for urgent U.S.-Cuba talks after military strikes on island",
+      "excerpt": "The American pope made the appeal at the end of his weekly general audience in the first reaction from the Holy See to the U.S. attack.",
+      "published": "2026-12-30T12:18:21.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/991378311c57258f5fbb4820fb47cea7ceb8a3312b72521aa6a2518245d1f03b.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
+      "id": "765037d56457f404",
+      "guid": "https://globalnews.ca/?p=12209213",
+      "link": "https://globalnews.ca/news/12209213/tax-moves-december-31/",
+      "title": "Tax moves to make before Dec. 31 to get ahead for 2027",
+      "excerpt": "There's still time to take advantage of a few tax opportunities before the New Year's Eve ball drops on Thursday night, marking 2027.",
+      "published": "2026-12-30T11:00:58.000Z",
+      "thumbnail": "https://globalnews.ca/wp-content/uploads/2026/12/CP170260450-e1798577220155.jpg?quality=65&strip=all",
+      "type": "article",
+      "addedAt": "2026-12-30T15:04:53.195Z"
+    },
+    {
       "id": "ed11d5820b1877f1",
       "guid": "https://globalnews.ca/news/12209774/flames-beat-sharks-5-1-to-set-obscure-nhl-record/",
       "link": "https://globalnews.ca/news/12209774/flames-beat-sharks-5-1-to-set-obscure-nhl-record/",
