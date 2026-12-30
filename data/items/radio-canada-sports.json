@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "e238c681184c6b16",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310401/kent-hughes-bilan-canadien-columbus",
+      "link": "https://ici.radio-canada.ca/article/sports/2310401/kent-hughes-bilan-canadien-columbus",
+      "title": "Et Kent Hughes qui vantait les progrès défensifs du Canadien...",
+      "excerpt": "Le CH a montré du cran au moment de tenter une remontée, mais ses erreurs l'avaient déjà coulé.",
+      "published": "2026-12-30T06:03:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/canadien-blue-jackets-34132.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "690d6ccbc9062805",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310389/victoire-havoc-defaite-place-bell-desbiens",
+      "link": "https://ici.radio-canada.ca/article/sports/2310389/victoire-havoc-defaite-place-bell-desbiens",
+      "title": "La Victoire s’incline contre le Havoc et perd un quatrième match de suite",
+      "excerpt": "La Victoire de Montréal a subi un quatrième revers de suite, et un deuxième en trois jours à domicile.",
+      "published": "2026-12-30T04:50:34.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/victoire-havoc-71542.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "b8e0204e7eba53f6",
+      "guid": "https://ici.radio-canada.ca/videos/1-10845251/lphf-havoc-hamilton-c-victoire-montreal",
+      "link": "https://ici.radio-canada.ca/videos/1-10845251/lphf-havoc-hamilton-c-victoire-montreal",
+      "title": "LPHF : Havoc de Hamilton c. Victoire de Montréal",
+      "excerpt": "Les faits saillants du match du 29 décembre entre le Havoc de Hamilton et la Victoire de Montréal à la Place Bell de Laval.",
+      "published": "2026-12-30T04:28:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/lphf-montreal-hamilton.png",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "f96cb1c4e5b8a1d0",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310387/blue-jackets-canadien-centre-bell",
+      "link": "https://ici.radio-canada.ca/article/sports/2310387/blue-jackets-canadien-centre-bell",
+      "title": "Les Blue Jackets résistent en fin de match et l’emportent face au Canadien",
+      "excerpt": "Le Canadien tentait de gagner un troisième match de suite pour la première fois depuis octobre dernier.",
+      "published": "2026-12-30T03:45:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/canadien-blue-jackets-34132.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "bdf5cd847b037467",
+      "guid": "https://ici.radio-canada.ca/article/info/2310363/mondial-hockey-junior-canada-norvege",
+      "link": "https://ici.radio-canada.ca/article/info/2310363/mondial-hockey-junior-canada-norvege",
+      "title": "Mondial junior : Cole Reschny mène le Canada vers une 3e victoire en 3 matchs",
+      "excerpt": "Mené par son capitaine Cole Reschny, le Canada a pris la mesure de la Norvège 7-1 au Mondial de hockey junior.",
+      "published": "2026-12-30T03:37:45.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/victoire-canada-mondial-junior.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "897c83779da13564",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310391/senateurs-pinto-stars-ottawa-lnh",
+      "link": "https://ici.radio-canada.ca/article/sports/2310391/senateurs-pinto-stars-ottawa-lnh",
+      "title": "Les Sénateurs frappent tôt et défont les Stars",
+      "excerpt": "Shane Pinto a donné le ton avec un 15e but et les Sénateurs ont vaincu les Stars de Dallas 5-2, à Ottawa.",
+      "published": "2026-12-30T03:29:17.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/pinto-senateurs-stars.jpg",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "1511a89640f274b3",
+      "guid": "https://ici.radio-canada.ca/videos/1-10845206/bilan-athletes-region-quebec-aux-jeux-milan-cortina",
+      "link": "https://ici.radio-canada.ca/videos/1-10845206/bilan-athletes-region-quebec-aux-jeux-milan-cortina",
+      "title": "Le Bilan des athlètes de la région de Québec aux Jeux de Milan-Cortina",
+      "excerpt": "Près de 30 athlètes liés à la région de Québec ont participé aux Jeux de Milan-Cortina, une première pour le panorama sportif local. Jean-Philippe Martin a fait un retour sur les médailles québécoises obtenues lors de cet événement.",
+      "published": "2026-12-30T00:06:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jenning-de-boo-jordan-stolz-laurent-dubreuil-.png",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
       "id": "08c9dce0452a380b",
       "guid": "https://ici.radio-canada.ca/article/info/2310327/blue-mountain-ouverture-saison-janvier",
       "link": "https://ici.radio-canada.ca/article/info/2310327/blue-mountain-ouverture-saison-janvier",

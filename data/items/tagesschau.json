@@ -3,6 +3,61 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "40aacb52e6c6b4d8",
+      "guid": "ee5969e0-4d73-47c2-af2d-ee50e1e2bfeb",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html",
+      "title": "So könnte ein Silvester ohne Böller aussehen",
+      "excerpt": "Für manche ein buntes Spektakel, für andere gefährliche Lärm- und Umweltverschmutzung: Die Meinungen zu Silvesterfeuerwerk gehen weit auseinander. Welche Alternativen gäbe es zur Böllerei? Von Jonas Wronna.",
+      "published": "2026-12-30T05:43:04.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e581578d-7835-48c6-a7c0-12aec5227a04/AAABol92tvo/AAABnSSvrFg/16x9-big/dronenshow-sektglas-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "235073516bb4b569",
+      "guid": "13ef3df3-ed41-4ad4-971e-69adb4251a4f",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+      "title": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
+      "excerpt": "Nach den Angriffen auf Kuba bestätigt US-Präsident Trump Gespräche von Außenminister Rubio mit der Regierung in Havanna. Rubio betonte, die USA wollten Kuba nicht übernehmen. Die Entwicklungen im Liveblog.",
+      "published": "2026-12-30T04:02:24.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3b01041e-2b4d-4df8-9ac0-1ef67959ba46/AAABosUdCiQ/AAABnSSvrFg/16x9-big/trump-5538.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "182058976baf4da3",
+      "guid": "c848b67b-27f9-41d9-97c1-b8f6e750c9e0",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "excerpt": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+      "published": "2026-12-30T03:59:08.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "a5188fdef1cec616",
+      "guid": "994a2305-08e2-47fa-acbb-497493b8d927",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "excerpt": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+      "published": "2026-12-30T02:49:12.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/3d1f9330-a838-4721-9577-357df9475312/AAABosTaBEA/AAABnSSvrFg/16x9-big/un-sicherheitsrat-386.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
+      "id": "70aecb69ace02d7e",
+      "guid": "96579fad-f5b7-4dd3-b4d1-e154aba13a6f",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "title": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
+      "excerpt": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+      "published": "2026-12-30T00:39:41.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/8244875c-a062-494e-a241-1de34010588b/AAABosRjcpo/AAABnSSvrFg/16x9-big/rubio-218.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-30T06:18:51.886Z"
+    },
+    {
       "id": "3a5a9d0097e6ef2b",
       "guid": "8760832d-cae6-4fae-8424-c8c283cf55bd",
       "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
