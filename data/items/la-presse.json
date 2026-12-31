@@ -3,6 +3,50 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "4acb80349fefd4d1",
+      "guid": "180997f36b52309781e1c46b319b6a0f",
+      "link": "https://www.lapresse.ca/actualites/politique/2026-12-31/bilan-politique-de-2026/les-10-tresors-du-hansard.php",
+      "title": "Bilan politique de 2026 | Les 10 trésors du Hansard",
+      "excerpt": "Le Hansard est quelque chose comme un trésor national au Canada. Ces transcriptions des travaux parlementaires à la Chambre des communes regroupent des perles… pour le meilleur et pour le pire. Voici 10 citations savoureuses méticuleusement choisies.",
+      "published": "2026-12-31T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/60be05120a8631bcaa1902935a361550.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T10:49:46.593Z"
+    },
+    {
+      "id": "75c21127d2f81c37",
+      "guid": "1f65280fff86359aaa1f26ca1e2e4fe3",
+      "link": "https://www.lapresse.ca/actualites/2026-12-31/pour-ne-pas-mourir-seul.php",
+      "title": "Pour ne pas mourir seul",
+      "excerpt": "« Elle, c’est ma meilleure amie. »",
+      "published": "2026-12-31T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/38b622491b793b07b839a18dfb9bd1c9.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T10:49:46.593Z"
+    },
+    {
+      "id": "786440b391349fe3",
+      "guid": "70dda2454fda3d7b87410b241055c07d",
+      "link": "https://www.lapresse.ca/actualites/2026-12-31/les-grands-disparus-de-2026/des-figures-d-ici.php",
+      "title": "Les grands disparus de 2026 | Des figures d’ici",
+      "excerpt": "Retour sur quelques personnalités marquantes qui nous ont quittés cette année après s’être illustrées au Québec et dans le reste du Canada, tant dans les milieux social, politique, économique que médiatique.",
+      "published": "2026-12-31T10:00:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/6b3496aac76636d8b4c2ce2b34455a60.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T10:49:46.593Z"
+    },
+    {
+      "id": "bfa45cd10bc735c7",
+      "guid": "004e86cf413e3ddc9f70a38b5edbbc43",
+      "link": "https://www.lapresse.ca/actualites/national/2026-12-30/les-pannes-de-courant-se-prolongent-dans-certaines-regions-des-maritimes.php",
+      "title": "Les pannes de courant se prolongent dans certaines régions des Maritimes",
+      "excerpt": "Quelques milliers de clients au Nouveau-Brunswick et en Nouvelle-Écosse ont été touchés par des pannes de courant en soirée, ont indiqué les services publics provinciaux.",
+      "published": "2026-12-31T04:21:45.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/31d2025e106435998b996651d5488e6e.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T10:49:46.593Z"
+    },
+    {
       "id": "c5b1dc7819fe502d",
       "guid": "9c3e24baa0b43b52ae820338c353cb49",
       "link": "https://www.lapresse.ca/actualites/sciences/2026-12-30/stimulation-magnetique/un-espoir-contre-la-depression.php",
