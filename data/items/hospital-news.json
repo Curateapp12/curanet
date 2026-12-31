@@ -3,6 +3,17 @@
   "sourceId": "hospital-news",
   "items": [
     {
+      "id": "7220622daa032e95",
+      "guid": "https://www.hospitalnews.com/?p=147445",
+      "link": "https://www.hospitalnews.com/nurses-unions-call-for-emergency-healthcare-security-fund-following-ottawa-tragedy/",
+      "title": "Nurses unions call for emergency healthcare security fund following Ottawa tragedy",
+      "excerpt": "The Canadian Federation of Nurses Unions (CFNU) is calling on the federal government to establish an emergency Health Care Security Fund following the tragic death of registered nurse Neeraj Datta in Ottawa, renewing national attention on workplace violence and the safety of healthcare…",
+      "published": "2026-12-31T13:02:19.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
       "id": "44b22b8c8ad4d47d",
       "guid": "https://www.hospitalnews.com/?p=147439",
       "link": "https://www.hospitalnews.com/respiratory-virus-surge-puts-alberta-hospitals-under-renewed-winter-pressure/",
@@ -1472,28 +1483,6 @@
       "title": "New Brunswick expands free RSV immunization to all newborns",
       "excerpt": "New Brunswick has expanded its publicly funded respiratory syncytial virus (RSV) immunization program, making protection available free of charge to all newborns during their first RSV season. The province says the move is intended to protect infants from severe respiratory illness while reducing…",
       "published": "2026-10-05T13:11:07.000Z",
-      "thumbnail": null,
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "538fe2240ff7c6c4",
-      "guid": "https://www.hospitalnews.com/?p=146340",
-      "link": "https://www.hospitalnews.com/newfoundland-and-labrador-expands-addiction-treatment-and-detox-capacity-in-corner-brook/",
-      "title": "Newfoundland and Labrador expands addiction treatment and detox capacity in Corner Brook",
-      "excerpt": "An $8.25-million expansion of the Humberwood Treatment Centre will add short-stay detox services and increase inpatient addiction-treatment capacity in western Newfoundland. Newfoundland and Labrador is expanding addiction treatment and recovery services in Corner Brook, with plans to introduce…",
-      "published": "2026-10-02T14:10:39.000Z",
-      "thumbnail": null,
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "9c12c714bc60b3cc",
-      "guid": "https://www.hospitalnews.com/?p=146336",
-      "link": "https://www.hospitalnews.com/calgarys-first-cyclotron-to-expand-access-to-advanced-diagnostic-imaging-and-cancer-care/",
-      "title": "Calgary’s first cyclotron to expand access to advanced diagnostic imaging and cancer care",
-      "excerpt": "A $71-million investment in Calgary’s new Radiopharmaceutical Centre will bring southern Alberta its first cyclotron, expanding access to specialized diagnostic imaging and supporting new cancer treatments. Southern Albertans are set to gain greater access to advanced diagnostic imaging and…",
-      "published": "2026-10-02T13:41:11.000Z",
       "thumbnail": null,
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"

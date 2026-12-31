@@ -3,6 +3,39 @@
   "sourceId": "bleepingcomputer",
   "items": [
     {
+      "id": "8270ffa0d3eaf86a",
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "excerpt": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "published": "2026-12-31T16:14:11.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "278b500f7ddd10f9",
+      "guid": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "excerpt": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "published": "2026-12-31T15:49:47.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "59d1c9ef5fba9ffa",
+      "guid": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "published": "2026-12-31T14:45:30.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
       "id": "eec837a818cc70c6",
       "guid": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",

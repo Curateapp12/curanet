@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "5f59153ed3fde7fd",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310605/michael-hage-aident-son-equipe-a-gagner-coupe-spengler",
+      "link": "https://ici.radio-canada.ca/article/sports/2310605/michael-hage-aident-son-equipe-a-gagner-coupe-spengler",
+      "title": "Michael Hage et un espoir du Canadien aident leur équipe à gagner la coupe Spengler",
+      "excerpt": "L'équipe étoile des rangs collégiaux américains a remporté la finale de la Coupe Spengler 5-4.",
+      "published": "2026-12-31T15:12:11.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/game-action-ice-hockey-sports-men.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "300f813cef0d44c5",
+      "guid": "https://ici.radio-canada.ca/en-bref/1-10845984/meilleures-performances-sportives-canadiennes-2026",
+      "link": "https://ici.radio-canada.ca/en-bref/1-10845984/meilleures-performances-sportives-canadiennes-2026",
+      "title": "Les meilleures performances sportives canadiennes de 2026!",
+      "excerpt": "Des Jeux olympiques aux ligues professionnelles, en passant par les performances individuelles, les équipes canadiennes et les athlètes canadiens ont livré de belles performances en 2026!",
+      "published": "2026-12-31T14:56:29.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ophelia-meilleures-performances-2026.png",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "0e5bdf7283745403",
+      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2567189/a-18-ans-clara-breton-court-marathon-apres-avoir-ete-quadriplegique",
+      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/premiere-heure/segments/rattrapage/2567189/a-18-ans-clara-breton-court-marathon-apres-avoir-ete-quadriplegique",
+      "title": "Quadriplégique en 2025, marathonienne en 2026",
+      "excerpt": "Clara Breton, une jeune Beauceronne de 18 ans, a couru son premier marathon en octobre, un an après avoir guéri du syndrome de Guillain-Barré qui l’avait rendue quadriplégique. La jeune femme était au micro de Guillaume Piedbœuf pour discuter de son parcours inspirant.",
+      "published": "2026-12-31T14:08:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/clara-breton-etudiante-ph.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "ab002bcdf8001860",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310588/saison-de-reve-couronnee-nouvel-echec-finale-alouettes",
+      "link": "https://ici.radio-canada.ca/article/sports/2310588/saison-de-reve-couronnee-nouvel-echec-finale-alouettes",
+      "title": "Une saison de rêve couronnée d’un nouvel échec en finale pour les Alouettes",
+      "excerpt": "Les Alouettes ont de nouveau été l’une des puissances de la Ligue canadienne de football en 2026.",
+      "published": "2026-12-31T14:08:18.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/alouettes-montreal-defaite-fianle-coupe-grey.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "042e265d4a79da91",
+      "guid": "https://ici.radio-canada.ca/videos/1-10845940/revue-sportive-annee-montreal-celebre-succes-ses-equipes",
+      "link": "https://ici.radio-canada.ca/videos/1-10845940/revue-sportive-annee-montreal-celebre-succes-ses-equipes",
+      "title": "Revue sportive de l'année : Montréal célèbre les succès de ses équipes",
+      "excerpt": "Ce n'est pas l'action qui a manqué au Québec et à l'international dans le monde du sport en 2026. Le reportage de Jean-François Poirier.",
+      "published": "2026-12-31T14:06:52.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/essentiels-info/16x9/victoire-montreal-photo-equipe-coupe-walter.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "b906f0b59c873147",
+      "guid": "https://ici.radio-canada.ca/article/info/2306401/annie-martin-volleyball-sherbrooke-jeux-olympiques",
+      "link": "https://ici.radio-canada.ca/article/info/2306401/annie-martin-volleyball-sherbrooke-jeux-olympiques",
+      "title": "Le volleyball a adopté Annie Martin, Sherbrooke aussi",
+      "excerpt": "La volleyeuse a fait sa marque sur la scène internationale.",
+      "published": "2026-12-31T11:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/annie-martin-olympiques-2012-84668.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
       "id": "90667c374f72e784",
       "guid": "https://ici.radio-canada.ca/article/info/2310481/hendrix-lapierre-hockey-penguins-pittsburgh-gatineau",
       "link": "https://ici.radio-canada.ca/article/info/2310481/hendrix-lapierre-hockey-penguins-pittsburgh-gatineau",

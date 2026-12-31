@@ -3,6 +3,127 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "272b33198171fe56",
+      "guid": "1ecb8875-f2d2-42bc-86db-078c1e7c7ee2",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+      "excerpt": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
+      "published": "2026-12-31T17:03:11.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/d1fcc89c-3ad5-402f-88c8-b5267c3105ff/AAABosy1RVU/AAABnSSvrFg/16x9-big/neujahr-sydney-104.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "60ae34d970db680e",
+      "guid": "1dd69ed1-091c-4470-8e1c-3ee4c43b393d",
+      "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+      "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+      "excerpt": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+      "published": "2026-12-31T16:49:39.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "4007efcdc32c2826",
+      "guid": "3ef784d1-656e-46cf-b7c4-f520676261c4",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+      "excerpt": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
+      "published": "2026-12-31T16:26:13.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ea06aa8e-c6c5-4856-a347-df47d077de09/AAABoszsYzo/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-156.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "5b3d46b3cd83e9e9",
+      "guid": "0bc6a10d-4e92-4170-b78e-067b8b6ea67c",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+      "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "excerpt": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
+      "published": "2026-12-31T15:47:30.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/2a3ef16f-d534-46e9-8943-8a19ae9bfa6c/AAABol9VKxg/AAABnSSvrFg/16x9-big/bmw-322.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "f47d0c485c0ef714",
+      "guid": "8af70dc5-ff4c-4f2a-9ea3-281c6bdefd2b",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+      "title": "Diese positiven Trends brachte 2026",
+      "excerpt": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
+      "published": "2026-12-31T15:29:34.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/930550e1-389c-4253-a2a8-cc7adf257633/AAABosyScoY/AAABnSSvrFg/16x9-big/luchs-110.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "f8195a17a6535e9d",
+      "guid": "8c9e0359-969d-4141-82ea-87066146a3dd",
+      "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "excerpt": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+      "published": "2026-12-31T15:05:58.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "586af2614ddbc60e",
+      "guid": "4335a12f-2eba-47f3-bc3e-ad40fdddfe86",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
+      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+      "excerpt": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie kann man Sprit sparen?",
+      "published": "2026-12-31T14:25:33.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1fdc32b0-ebc3-4fe0-aabb-e9334de10c30/AAABostkl2Y/AAABnSSvrFg/16x9-big/tankstelle-456.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "499d9b8f13b78743",
+      "guid": "bb7b45ab-8dee-424b-95b4-f330f12e4c2e",
+      "link": "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html",
+      "title": "Klassische Musik mit neuen Beats - Experiment im Gewandhaus Leipzig",
+      "excerpt": "Techno trifft 280 Jahre Orchestertradition: Das Gewandhaus zu Leipzig verbindet Sinfonik mit elektronischer Musik. Das Experiment soll jüngeres Publikum anlocken. Schon Bach hat Altes mit Neuem vermischt. Von P. Lakomy und B. Hänchen.",
+      "published": "2026-12-31T13:59:40.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/6a1402f1-3727-4652-8e48-96330aba857c/AAABosIVgYQ/AAABnSSvrFg/16x9-big/david-wedel-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "ef454db22c0d8466",
+      "guid": "0789a1ae-3cde-4f56-850b-d0432d806ea6",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
+      "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
+      "excerpt": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
+      "published": "2026-12-31T13:55:17.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "0937e782743ec9d5",
+      "guid": "90f126fd-6074-45ad-b338-aad1c537d063",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
+      "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
+      "excerpt": "Heiße Sommer werden zum Problem für Sektproduzenten. Wollen sie weiterhin Sekt in der gewohnten Qualität herstellen, müssen sie sich anpassen - im Weinberg und im Keller. Von M. Holzreiter und D. Bartoschek.",
+      "published": "2026-12-31T11:55:13.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/cf5616bb-21d9-47f9-a658-d1021270e68a/AAABooOYBH4/AAABnSSvrFg/16x9-big/sekt-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "5a73780bd19af753",
+      "guid": "2aa8cc85-c6a3-455f-8ff1-e67870d340fe",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+      "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+      "excerpt": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
+      "published": "2026-12-31T11:11:31.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/e80957c5-bc69-47cc-beae-789039425131/AAABosu_A50/AAABnSSvrFg/16x9-big/ukraine-3030.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
       "id": "7fb08763c23d3a81",
       "guid": "18842370-c700-4bcd-b553-8d67fee54154",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",

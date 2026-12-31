@@ -3,6 +3,72 @@
   "sourceId": "radio-canada-a-la-une",
   "items": [
     {
+      "id": "f75e71cc9f4b65f6",
+      "guid": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
+      "link": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
+      "title": "Le monde célèbre l’arrivée de 2027",
+      "excerpt": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
+      "published": "2026-12-31T18:31:14.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-japon-celebrations-nouvelle-annee.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "63b3cebdf3ab00a3",
+      "guid": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+      "title": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
+      "excerpt": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
+      "published": "2026-12-31T17:47:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-auto-canada-etats-unis-796.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "07aaa647f5fdf3bd",
+      "guid": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
+      "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
+      "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
+      "excerpt": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
+      "published": "2026-12-31T16:19:26.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "c80fcf86c7e3ad9e",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310597/marie-philip-poulin-accede-ordre-du-canada",
+      "link": "https://ici.radio-canada.ca/article/sports/2310597/marie-philip-poulin-accede-ordre-du-canada",
+      "title": "La hockeyeuse québécoise Marie-Philip Poulin accède à l’Ordre du Canada",
+      "excerpt": "Marie-Philip Poulin sera décorée de l'Ordre du Canada, la plus importante distinction honorifique du Canada.",
+      "published": "2026-12-31T14:30:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/marie-philip-poulin-ordre-canada.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "45ac36f56f9fb3ed",
+      "guid": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
+      "link": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
+      "title": "Au moins 28 personnes auraient péri dans une avalanche au Cachemire indien",
+      "excerpt": "Certaines régions ont été ensevelies sous près de 4 mètres de neige.",
+      "published": "2026-12-31T12:40:43.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cachemire-indien-tempete-avalanche-catastrophe.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
+      "id": "05533083237335af",
+      "guid": "https://ici.radio-canada.ca/article/info/2310557/trump-nouvelle-attaque-iran",
+      "link": "https://ici.radio-canada.ca/article/info/2310557/trump-nouvelle-attaque-iran",
+      "title": "L’Iran se dit « prêt » à toute éventuelle reprise de la guerre par les États-Unis",
+      "excerpt": "Donald Trump envisage de lancer de nouveaux bombardements contre l'Iran, selon le New York Times et Axios.",
+      "published": "2026-12-31T12:40:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-missiles-teheran.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T18:42:46.495Z"
+    },
+    {
       "id": "2fcc14d26aaa1560",
       "guid": "https://ici.radio-canada.ca/article/info/2307491/produire-2026-cocasse-annee",
       "link": "https://ici.radio-canada.ca/article/info/2307491/produire-2026-cocasse-annee",
