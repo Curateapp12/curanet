@@ -3,6 +3,72 @@
   "sourceId": "la-presse",
   "items": [
     {
+      "id": "c5b1dc7819fe502d",
+      "guid": "9c3e24baa0b43b52ae820338c353cb49",
+      "link": "https://www.lapresse.ca/actualites/sciences/2026-12-30/stimulation-magnetique/un-espoir-contre-la-depression.php",
+      "title": "Stimulation magnétique | Un espoir contre la dépression",
+      "excerpt": "Environ une fois par an, Shelley Roberts passe quelques jours à regarder par la fenêtre du Centre de traitement des dépendances et de santé mentale de Toronto, tandis qu’un technicien lui applique une bobine magnétique sur la tête.",
+      "published": "2026-12-31T02:31:32.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/0751840fbbe33fbf96d88791c331af3a.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
+      "id": "30f99325da655547",
+      "guid": "f7ef6c05c38530b1b6854e075f7bb222",
+      "link": "https://www.lapresse.ca/actualites/chroniques/2026-12-30/mouffettes-et-mouettes-de-2026.php",
+      "title": "Mouffettes et mouettes de 2026",
+      "excerpt": "J’ai écrit sur plein de choses en 2026, mais il y a un sujet qui revient toujours, en filigrane de tant de chroniques : qu’est-ce qui est vrai ?",
+      "published": "2026-12-31T00:45:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/34c55be0/aefed4b2318e333a80e109da33cd7e1f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
+      "id": "14b06352b3a1e7b8",
+      "guid": "562aef029b5e391e8683681c0558bc2e",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/conflit-entre-groupes-criminalises/huit-personnes-sequestrees-et-trois-autres-arretees-a-riviere-du-loup.php",
+      "title": "Conflit entre groupes criminalisés | Huit personnes séquestrées et trois autres arrêtées à Rivière-du-Loup",
+      "excerpt": "Huit personnes liées au crime organisé ont été séquestrées mardi dans le Bas-Saint-Laurent, un évènement s’inscrivant dans le conflit entre les groupes criminalisés pour le contrôle du trafic des stupéfiants dans la province, selon la Sûreté du Québec (SQ). Trois suspects – eux aussi liés au crime…",
+      "published": "2026-12-30T23:24:10.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/8c4ad9dee16e308ab517ea0befe18675.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
+      "id": "44103be88e0dda14",
+      "guid": "e20c48dde9003c2f9c1729a59029ac49",
+      "link": "https://www.lapresse.ca/actualites/2026-12-30/dpj/deux-jeunes-freres-a-la-recherche-d-une-famille-d-accueil-pour-le-nouvel-an.php",
+      "title": "DPJ | Deux jeunes frères à la recherche d’une famille d’accueil pour le Nouvel An",
+      "excerpt": "C’est une situation exceptionnelle : devant le besoin urgent de placement et l’absence de solution, Santé Québec Montérégie-Ouest lance un appel au public afin de trouver un nouveau nid familial à deux enfants à besoins particuliers âgés de moins de 5 ans, et ce, pour 2027. Un cas qui illustre la…",
+      "published": "2026-12-30T22:15:11.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/2db2f21e49463955903800320fa44a17.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
+      "id": "302dd53557d23506",
+      "guid": "98fad76af5ac3ebe800a6a8a587163ba",
+      "link": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/feminicide-presume-en-estrie/on-ne-peut-pas-utiliser-le-bracelet-antirapprochement-pour-remettre-n-importe-qui-en-liberte.php",
+      "title": "Féminicide présumé en Estrie | « On ne peut pas utiliser le bracelet antirapprochement pour remettre n’importe qui en liberté »",
+      "excerpt": "Au lendemain de l’annonce de la mort de Raphael Desrochers, cette mère de 30 ans qui aurait été tuée par son ex-conjoint, remis en liberté alors que pesaient sur lui des accusations de séquestration et d’étranglement, un organisme se demande comment un individu présentant un tel risque de récidive…",
+      "published": "2026-12-30T22:06:24.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/d29e0623e29631ee8b494ad8e56f7d2f.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
+      "id": "b84cdb3ab31e6563",
+      "guid": "c48f7b5f6934363caffe66007353587b",
+      "link": "https://www.lapresse.ca/actualites/2026-12-30/ce-qu-il-faut-savoir-ce-mercredi/cuba-deneigement-jacques-folch-ribas.php",
+      "title": "Ce qu’il faut savoir ce mercredi | Cuba, déneigement, Jacques Folch-Ribas",
+      "excerpt": "La journée passe vite. Voici les trois nouvelles qui ont marqué l’actualité jusqu’ici.",
+      "published": "2026-12-30T21:45:00.000Z",
+      "thumbnail": "https://mobile-img.lpcdn.ca/v2/924x/r3996/793c9ef7167538569fb8723443f46a32.jpg",
+      "type": "article",
+      "addedAt": "2026-12-31T02:39:32.602Z"
+    },
+    {
       "id": "29562b94198dfb4f",
       "guid": "fafa58c478713f0983a15eef32162e40",
       "link": "https://www.lapresse.ca/actualites/politique/2026-12-30/monarchie-au-canada/le-serment-au-peuple-soutenu-par-71-des-canadiens.php",
