@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-acadie",
   "items": [
     {
+      "id": "7a048ecac6f6b378",
+      "guid": "https://ici.radio-canada.ca/article/info/2309895/entente-programme-capene",
+      "link": "https://ici.radio-canada.ca/article/info/2309895/entente-programme-capene",
+      "title": "Le Centre d’appui à la petite enfance pourrait avoir accès à un nouveau financement",
+      "excerpt": "L'Agence de la santé publique du Canada prévoit un financement afin de soutenir les enfants et les familles.",
+      "published": "2026-12-31T22:37:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/service-garde-garderie-payer-rembourser-covid-19-coronavirus-la-facture.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "3ae2c03855e57ca1",
+      "guid": "https://ici.radio-canada.ca/article/info/2310658/tripeuses-trotteuses-don-sante-mentale",
+      "link": "https://ici.radio-canada.ca/article/info/2310658/tripeuses-trotteuses-don-sante-mentale",
+      "title": "Les TRIPeuses Trotteuses donnent plus de 5600 $ pour appuyer la santé mentale",
+      "excerpt": "Caroline Benoît et Lucette Hachey-Laskey, les TRIPeuses Trotteuses, appuient cette cause depuis 2020.",
+      "published": "2026-12-31T20:05:33.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/caroline-benoit-lucette-hachey-laskey-don-2026.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "203c162ed594d9be",
+      "guid": "https://ici.radio-canada.ca/article/info/2310632/bain-glace-nb-sante-risque",
+      "link": "https://ici.radio-canada.ca/article/info/2310632/bain-glace-nb-sante-risque",
+      "title": "Bains glacés du 1er janvier : un engouement grandissant malgré des risques méconnus",
+      "excerpt": "Cette pratique n’est pas sans risque pour la santé, surtout pour les enfants, selon un professeur.",
+      "published": "2026-12-31T18:54:13.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-premiere/16x9/bain-eau-glacee-precautions-sante-bienfaits.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
       "id": "914b790cbd5cf982",
       "guid": "https://ici.radio-canada.ca/article/info/2310646/feter-veille-an-2027-atlantique",
       "link": "https://ici.radio-canada.ca/article/info/2310646/feter-veille-an-2027-atlantique",
@@ -9349,39 +9382,6 @@
       "excerpt": "Une erreur de la police a entraîné l’abandon des accusations contre cinq suspects.",
       "published": "2026-10-03T11:59:12.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gary-forward-chef-police-fredericton-76780.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "7d353ae14b8e8025",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289605/soins-perinataux-maritimes-iwk",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289605/soins-perinataux-maritimes-iwk",
-      "title": "La clinique périnatale de l’Hôpital IWK d’Halifax déménage au cœur de la communauté",
-      "excerpt": "Elle accueillera ses premiers patients lundi.",
-      "published": "2026-10-02T23:19:40.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-perinatal-iwk-halifax-clinique.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "a5f8ed050eaae4dc",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10775459/secrets-chasse-a-ours-noir-a-arc-avec-nelson-ayotte",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10775459/secrets-chasse-a-ours-noir-a-arc-avec-nelson-ayotte",
-      "title": "Les secrets de la chasse à l’ours noir à l’arc avec Nelson Ayotte",
-      "excerpt": "Nelson Ayotte, chasseur à l’arc depuis 30 ans, explique pourquoi la chasse à l’ours noir est plus efficace au printemps et partage ses meilleures techniques d’appâtage.",
-      "published": "2026-10-02T21:36:51.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/chasse-ours-noir-nelson-ayotte.png",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "c9b9bc5ce6b597bd",
-      "guid": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2493517/portage-atlantique-celebre-30-ans-readaptation-en-dependance",
-      "link": "https://ici.radio-canada.ca/ohdio/premiere/emissions/l-heure-de-pointe-acadie/segments/rattrapage/2493517/portage-atlantique-celebre-30-ans-readaptation-en-dependance",
-      "title": "Portage Atlantique : 30 ans de réadaptation et de soutien aux jeunes",
-      "excerpt": "Le centre de réadaptation en dépendance Portage Atlantique souligne son 30e anniversaire ce dimanche, une célébration qui coïncide avec la remise des diplômes d'une nouvelle cohorte de jeunes.",
-      "published": "2026-10-02T21:13:38.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/centre-portage-atlantique-18817.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

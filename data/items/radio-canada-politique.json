@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "7bc299003c0c655b",
+      "guid": "https://ici.radio-canada.ca/article/info/2310705/immigration-dominion-society-expulsion-haine",
+      "link": "https://ici.radio-canada.ca/article/info/2310705/immigration-dominion-society-expulsion-haine",
+      "title": "Des affiches d’un groupe anti-immigration retirées à Victoria",
+      "excerpt": "Le groupe Dominion Society of Canada prône l'expulsion de 5 à 9 millions de personnes.",
+      "published": "2026-12-31T21:43:04.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cory-proulx-victoria-dominion-society-canada-anti-immigration-haine.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "2764babea55a3774",
+      "guid": "https://ici.radio-canada.ca/article/info/2310704/securite-routiere-pietons-quartier-sandwich",
+      "link": "https://ici.radio-canada.ca/article/info/2310704/securite-routiere-pietons-quartier-sandwich",
+      "title": "Deux piétons tués en 14 mois : la sécurité de la rue Sandwich en question",
+      "excerpt": "Les résidents et les acteurs locaux réclament des changements pour mieux protéger les piétons.",
+      "published": "2026-12-31T21:39:28.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/rue-sandwich-windsor-accident.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "db368e8c71dbb7f0",
+      "guid": "https://ici.radio-canada.ca/article/info/2310686/enfant-politique-municipale-espace-muni",
+      "link": "https://ici.radio-canada.ca/article/info/2310686/enfant-politique-municipale-espace-muni",
+      "title": "Politique municipale : concilier la vie de famille et la politique",
+      "excerpt": "Concilier son rôle de mère et celui d’élue, c’est la réalité que vit Valérie Bélanger, conseillère municipale.",
+      "published": "2026-12-31T20:58:49.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/valerie-belanger-alec-bebe-conseillere-municipale-riviere-du-loup-40309.jpeg",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "559fa21b5c24ec8b",
+      "guid": "https://ici.radio-canada.ca/article/info/2310674/electricite-epcor-redevance-edmonton",
+      "link": "https://ici.radio-canada.ca/article/info/2310674/electricite-epcor-redevance-edmonton",
+      "title": "La facture d’électricité des Edmontoniens augmentera en 2027",
+      "excerpt": "La Ville d'Edmonton facture à EPCOR le droit exclusif de distribuer l’électricité.",
+      "published": "2026-12-31T20:10:27.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/epcor-compteur-eau-palestinien-israel.png",
+      "type": "article",
+      "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
       "id": "796e79a9b3901ed2",
       "guid": "https://ici.radio-canada.ca/en-bref/90-18280/info-nouvelles-insolites-viral-retrospective-2026",
       "link": "https://ici.radio-canada.ca/en-bref/90-18280/info-nouvelles-insolites-viral-retrospective-2026",
@@ -23935,105 +23979,6 @@
       "excerpt": "Alice Abou-Khalil réclame la somme de 500 000 $ et une rétractation de Cogeco et de son ancien chroniqueur.",
       "published": "2026-10-03T02:21:17.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alice-aboukhalil-caq-fabre-election-67507.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "663322ec0930a1af",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775585/sondages-influencent-ils-vraiment-vote-electeurs",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775585/sondages-influencent-ils-vraiment-vote-electeurs",
-      "title": "Les sondages influencent-ils vraiment le vote des électeurs?",
-      "excerpt": "Alors que huit élections auront lieu prochainement au Canada, dont celles du Québec lundi, on s'intéresse à l’effet des sondages sur le vote avec Claire Durand, spécialiste de l'analyse des sondages et professeure titulaire à l'Université de Montréal.",
-      "published": "2026-10-03T00:10:08.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/boite-scrutin-elections-quebec.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "6b5cbc561936a315",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289518/intelligence-artificielle-mark-carney-conseil-national-yoshua-bengio",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289518/intelligence-artificielle-mark-carney-conseil-national-yoshua-bengio",
-      "title": "Le gouvernement Carney lance un nouveau Conseil sur l’IA qui inclut Yoshua Bengio",
-      "excerpt": "Le Conseil regroupera 13 experts issus du public et du privé, dont un des pionniers québécois de l'IA.",
-      "published": "2026-10-02T23:46:22.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/onu-yoshua-bengio-ia.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "5c192dc68bf0d60c",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775554/elections-quebec-2026-dernier-blitz-campagne-electorale",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775554/elections-quebec-2026-dernier-blitz-campagne-electorale",
-      "title": "Élections Québec 2026 : dernier blitz de la campagne électorale",
-      "excerpt": "Il ne reste plus que trois jours avant le scrutin au Québec. Le Parti québécois (PQ) concentre ses efforts en vue d’obtenir une majorité de sièges à l’Assemblée nationale. Paul St-Pierre Plamondon dit vouloir un mandat franc pour être en mesure de réaliser ses engagements. Mais où cette majorité…",
-      "published": "2026-10-02T23:43:50.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/cb4ce002-7bbc-4343-91ac-d0dc2e698ee3/HR/2026-1002-1780_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "f1ebcebc3a388dea",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775562/elections-quebec-2026-ecole-a-trois-vitesses-c-est-quoi",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775562/elections-quebec-2026-ecole-a-trois-vitesses-c-est-quoi",
-      "title": "Élections Québec 2026 : l'école à trois vitesses, c'est quoi ?",
-      "excerpt": "Les partis politiques sont divisés sur la question de l’école à trois vitesses au Québec. Environ 20 % des jeunes fréquentent le réseau privé, 37 %, le réseau public ordinaire et 43 % sont inscrits à un projet pédagogique particulier. Mais concrètement, quelles différences ces modèles font-ils…",
-      "published": "2026-10-02T23:30:01.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/0a39d41a-7218-4b8e-8437-5a0a17ac97a7/HR/2026-1002-1782_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "ae8fc3b3b6a29563",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775539/entrevue-avec-co-porte-parole-qs-ruba-ghazal",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775539/entrevue-avec-co-porte-parole-qs-ruba-ghazal",
-      "title": "Entrevue avec la co-porte-parole de QS Ruba Ghazal",
-      "excerpt": "À trois jours du scrutin, Ruba Ghazal s'est entretenue avec Bruno Savard.",
-      "published": "2026-10-02T23:26:41.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ruba-ghazal-quebec-solidaire-election.png",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "f34ce5b8650e9d50",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775541/elections-quebec-2026-courses-a-surveiller-a-trois-jours-vote",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775541/elections-quebec-2026-courses-a-surveiller-a-trois-jours-vote",
-      "title": "Élections Québec 2026 : les courses à surveiller à trois jours du vote",
-      "excerpt": "L’expert des sondages Philippe J. Fournier, fait le portrait des intentions de vote à l’approche du scrutin du 5 octobre. Le fondateur du site Qc125 présente aussi les circonscriptions qui risquent de déterminer l’issue de cette élection à l'émission « Zone Info ».",
-      "published": "2026-10-02T22:54:38.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/e5ec0aae-406d-4122-a9d2-c45bc48f7775/HR/2026-1002-1996_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "c52c628e02e90bcf",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775511/infrastructures-sportives-plus-argent-reclame-au-futur-gouvernement",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775511/infrastructures-sportives-plus-argent-reclame-au-futur-gouvernement",
-      "title": "Infrastructures sportives : plus d’argent réclamé au futur gouvernement",
-      "excerpt": "Des maires espèrent un meilleur financement de la part du prochain gouvernement pour le maintien et l'ajout d'infrastructures sportives de proximité dans la province. Ces installations sont, à leur avis, essentielles à la santé de leurs concitoyens, puisqu'elles encouragent les Québécois à bouger…",
-      "published": "2026-10-02T22:18:53.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/piscine-regionale-des-basques-trois-pistoles-dsc00545.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "1cc7ad948ae4ac21",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10775380/voix-jeunes-autochtones",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10775380/voix-jeunes-autochtones",
-      "title": "La voix des jeunes autochtones",
-      "excerpt": "Les jeunes Autochtones votent peu. Ils veulent pourtant faire entendre leur voix, car si la politique de la communauté les mobilise, la politique québécoise les interpelle aussi.",
-      "published": "2026-10-02T20:53:21.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/politique-jeunes-autochtones.png",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "61ce1bcdadd2f256",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10775368/maire-marchand-aura-t-il-allies-6-octobre",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10775368/maire-marchand-aura-t-il-allies-6-octobre",
-      "title": "Le maire Marchand aura-t-il des alliés le 6 octobre?",
-      "excerpt": "Au lendemain de l’élection, quelle relation la ville de Québec peut espérer avec les nouveaux députés à l’Assemblée nationale? Louise Boisvert aborde la question au balado.",
-      "published": "2026-10-02T20:43:33.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/audio/16x9/balado-quebec-levis-34971.png",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }
