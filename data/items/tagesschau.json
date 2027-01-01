@@ -3,6 +3,138 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "ef190623b2f6b5f5",
+      "guid": "07b429b3-1f56-4399-bbb2-8c3465bcd3db",
+      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "excerpt": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+      "published": "2027-01-01T16:36:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "4bd05894d95a6d79",
+      "guid": "2a31fcd7-2f0a-4d9e-a9f7-8dce101d9e0f",
+      "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+      "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+      "excerpt": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+      "published": "2027-01-01T16:09:13.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/678223d5-1093-46db-84ea-b8dc5fe790f8/AAABoUQAmWw/AAABnSSvrFg/16x9-big/zigaretten-170.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "3393f2b74376c3f8",
+      "guid": "61fa3e05-3870-4b8f-b2f9-2f5bea272452",
+      "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+      "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+      "excerpt": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+      "published": "2027-01-01T15:46:07.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "606662f370c04c6b",
+      "guid": "d90f0352-cb94-43a3-bff6-fe95ad443644",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+      "title": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+      "excerpt": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
+      "published": "2027-01-01T15:20:02.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/9f1362a7-4314-478c-9c50-6cb0f6dec695/AAABotGqFyg/AAABnSSvrFg/16x9-big/kalifornien-oberster-gerichtshof-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "42172e9cb17103e8",
+      "guid": "0f2f055e-7fd3-4aa9-aa61-961bb9f07cb6",
+      "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+      "title": "Mindestlohn auf 14,60 Euro gestiegen",
+      "excerpt": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+      "published": "2027-01-01T14:54:06.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "ecfe1f32cc809f7b",
+      "guid": "23fa4a5a-e660-4bc1-8113-986d109303c8",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
+      "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+      "excerpt": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+      "published": "2027-01-01T13:35:37.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1d61ae7b-ea8f-4936-ad14-8f7f6533585e/AAABotFmkbg/AAABnSSvrFg/16x9-big/delcy-rodriguez-110.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "20f0ea2febd707cf",
+      "guid": "c0895265-8e4f-4d1f-b18f-6e2e0b13fea3",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+      "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+      "excerpt": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+      "published": "2027-01-01T12:15:57.000Z",
+      "thumbnail": null,
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "1c0dd5446e443209",
+      "guid": "5f265494-fbde-4278-ba95-5712a663d2df",
+      "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+      "excerpt": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.",
+      "published": "2027-01-01T12:14:58.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/5a09820f-006a-4a50-ac30-9b18a957c746/AAABotEeKNQ/AAABnSSvrFg/16x9-big/papst-leo-angelus-gebet-102.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "e71eeae4ac1fee7e",
+      "guid": "7da5732d-f2a0-4884-9182-4fb369b1aeac",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+      "title": "Was die AfD im Westen vom Osten lernen will",
+      "excerpt": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+      "published": "2027-01-01T11:25:19.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1dbe3d68-6616-42f7-9120-27c12b6d12a3/AAABn4AHdkM/AAABnSSvrFg/16x9-big/afd-nrw-108.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "a1098dd6493686d0",
+      "guid": "3c8debfb-0d1b-4dfe-938f-4c2c75837410",
+      "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+      "excerpt": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+      "published": "2027-01-01T09:10:58.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/1d9254b0-75a1-48b6-a8e7-77746406dfc0/AAABotFTFZk/AAABnSSvrFg/16x9-big/boerse-518.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "1d9bd49654243579",
+      "guid": "68f8de54-0bb0-4d6a-a6cd-cd6f83c02fd1",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+      "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+      "excerpt": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
+      "published": "2027-01-01T08:49:42.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/fee66b3c-5c81-4816-b0ea-0686b7f9ff20/AAABotBUqMM/AAABnSSvrFg/16x9-big/feuerwerk-silvester-niederlande-tot-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
+      "id": "d97f12ea3c490d9d",
+      "guid": "4a5cbbd9-14fb-4bc9-bbb9-7ba38915de79",
+      "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+      "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "excerpt": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+      "published": "2027-01-01T08:26:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-01T16:43:03.988Z"
+    },
+    {
       "id": "bcdd2a522f8dfecb",
       "guid": "185dd4d6-40b8-41d9-b772-3ee023a4de5f",
       "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
