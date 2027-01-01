@@ -3,6 +3,17 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "1c4d1fb4fe81949f",
+      "guid": "https://ici.radio-canada.ca/article/info/2310737/canada-tchequie-mondial-junior",
+      "link": "https://ici.radio-canada.ca/article/info/2310737/canada-tchequie-mondial-junior",
+      "title": "Le Canada bat la Tchéquie et conclut au sommet de son groupe",
+      "excerpt": "Les représentants de l'unifolié ont passé leur premier vrai test au Championnat du monde de hockey junior.",
+      "published": "2027-01-01T01:45:55.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/jack-ivankovic-canada-mondial-junior.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
       "id": "4dc6a919cdb9f7f9",
       "guid": "https://ici.radio-canada.ca/article/sports/2310724/mondial-hockey-junior-etats-unis-suede-finlande",
       "link": "https://ici.radio-canada.ca/article/sports/2310724/mondial-hockey-junior-etats-unis-suede-finlande",
@@ -17973,17 +17984,6 @@
       "excerpt": "Le Canadien Denis Shapovalov ne l'a pas eu facile, mais il est venu à bout du Chilien Alejandro Tabilo.",
       "published": "2026-10-03T13:10:39.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/denis-shapovalov-96180.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "1dbd2f106a90f100",
-      "guid": "https://ici.radio-canada.ca/sports/videos/1-10775697/sports-express-2-octobre",
-      "link": "https://ici.radio-canada.ca/sports/videos/1-10775697/sports-express-2-octobre",
-      "title": "Sports Express - 2 octobre",
-      "excerpt": "Les nouvelles du sport avec Jérémie Turbide",
-      "published": "2026-10-03T03:41:22.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/emissions/16x9/sportsexpress.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

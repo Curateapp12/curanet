@@ -3,6 +3,83 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "008bce3bb2b6f064",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567735/infoman-2026-elections-quebec",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567735/infoman-2026-elections-quebec",
+      "title": "Retour sur les élections au Québec",
+      "excerpt": "Du chien souverainiste Winston aux trop longues publications Facebook de PSPP, on replonge dans une campagne électorale québécoise riche en gaffes mémorables",
+      "published": "2027-01-01T07:42:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-elections.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "19a9dd969cc1f741",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567733/infoman-2026-nids-de-poule-saad-tekiout",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567733/infoman-2026-nids-de-poule-saad-tekiout",
+      "title": "Politique municipale : tuques et nids-de-poule",
+      "excerpt": "Jean-René Dufort part à la rencontre de Saad Tekiout, devenu une vedette locale en colmatant lui-même les nids-de-poule montréalais.",
+      "published": "2027-01-01T07:17:25.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-nid-de-poule.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "fb896d4b50526d95",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567731/infoman-2026-sante-quebec",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567731/infoman-2026-sante-quebec",
+      "title": "Santé Québec ne va pas bien",
+      "excerpt": "Infoman 2026 s'attaque aux ratés du réseau de la santé québécois.",
+      "published": "2027-01-01T06:39:16.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/jeunesse/16x9/infoman-2026-sante-quebec.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "045a22327e95eb81",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567728/infoman-2026-caq-christine-frechette",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567728/infoman-2026-caq-christine-frechette",
+      "title": "Retour sur la fin de la CAQ avec Christine Fréchette",
+      "excerpt": "Christine Fréchette revient sur son voyage trempé en France, la chanson virale de la CAQ, sa défaite électorale et le départ expéditif de PSPP lors de la transition.",
+      "published": "2027-01-01T05:58:35.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-sketch-caq-christine-frechette.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "206477a6bef5e888",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567723/infoman-2026-telephone-bleu-carney",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567723/infoman-2026-telephone-bleu-carney",
+      "title": "Le « téléphone bleu » de Mark Carney",
+      "excerpt": "Jean-René Dufort revient sur le rapprochement entre le Canada et l'Union européenne en 2026.",
+      "published": "2027-01-01T04:52:31.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-sketch-telephone-bleu.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "8eb5d96a3aa26617",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567708/infoman-2026-plaines-abraham-parodie",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567708/infoman-2026-plaines-abraham-parodie",
+      "title": "La bataille des plaines d'Abraham revisitée",
+      "excerpt": "Théodore Pellerin et Pierre-François Legendre présentent la bataille des plaines d’Abraham selon la vision de Mark Carney, soit dans la convivialité.",
+      "published": "2027-01-01T03:46:50.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-bataille-plaines-abraham.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "9e7a52932ee5ec74",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567707/infoman-2026-carney-pspp-chicane",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567707/infoman-2026-carney-pspp-chicane",
+      "title": "Retour sur la chicane Carney-PSPP",
+      "excerpt": "Jean-René Dufort décortique la chicane entre Mark Carney et Paul St-Pierre Plamondon et revient sur les épisodes des crevettes et d’un câlin remarqué avec Bonhomme Carnaval.",
+      "published": "2027-01-01T03:23:53.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/infoman-2026-2-la-chicane-carney-pspp.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
       "id": "7bc299003c0c655b",
       "guid": "https://ici.radio-canada.ca/article/info/2310705/immigration-dominion-society-expulsion-haine",
       "link": "https://ici.radio-canada.ca/article/info/2310705/immigration-dominion-society-expulsion-haine",
@@ -23935,50 +24012,6 @@
       "excerpt": "Dans cette « vidéo de la dernière chance », les candidats d’Abitibi-Est tentent de convaincre les électeurs lors d’une partie de pêche.",
       "published": "2026-10-03T09:00:00.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/spritesheet-peche-aux-indecis.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "5750486df20f2909",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289266/enjeu-environnement-climat-campagne-election-quebec",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289266/enjeu-environnement-climat-campagne-election-quebec",
-      "title": "Des figures environnementales invitent à regarder plus loin que l’urne",
-      "excerpt": "Les enjeux s'imposeront d’eux-mêmes après le vote, peu importe qui remportera le scrutin, selon elles.",
-      "published": "2026-10-03T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/le1518-zones-inondables-montreal-inondations-reglementation.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "93ba5810e845a63f",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775688/bilan-campagne-eric-duhaime-qui-doit-defendre-son-usage-ia",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775688/bilan-campagne-eric-duhaime-qui-doit-defendre-son-usage-ia",
-      "title": "Bilan de campagne d'Éric Duhaime, qui doit défendre son usage de l'IA",
-      "excerpt": "Le Parti Québécois est la cible des attaques à trois jours du scrutin. Ses adversaires mettent en garde les électeurs contre la tenue d'un référendum dans un premier mandat. Le chef péquiste, Paul St-Pierre Plamondon, dénonce une campagne de peur. Les chefs ont concentré leurs efforts dans les…",
-      "published": "2026-10-03T03:26:14.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/453da7ae-6873-48d7-8684-1b0fc08abc61/HR/2026-1002-2045_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "2ae6777539567a2f",
-      "guid": "https://ici.radio-canada.ca/info/videos/1-10775513/mecontentement-envers-trump-grandit-a-approche-scrutin-mi-mandat",
-      "link": "https://ici.radio-canada.ca/info/videos/1-10775513/mecontentement-envers-trump-grandit-a-approche-scrutin-mi-mandat",
-      "title": "Le mécontentement envers Trump grandit à l’approche du scrutin de mi-mandat",
-      "excerpt": "À l’approche des élections de mi-mandat, la situation semble de plus en plus difficile pour Donald Trump. Le président américain s’attribue une note de A+ pour son second mandat, notamment pour sa gestion de l’économie. Une appréciation qui contraste pourtant avec celle des Américains. Selon un…",
-      "published": "2026-10-03T02:30:02.000Z",
-      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/3d06489d-60ad-452f-91e0-47ac78bd7187/HR/2026-1002-1760_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "f6cfb01b02e3a3f9",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289651/cogeco-jonathan-trudeau-mise-en-demeure-alice-abou-khalil-brownies",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289651/cogeco-jonathan-trudeau-mise-en-demeure-alice-abou-khalil-brownies",
-      "title": "Crise des « brownies » : une députée sortante met en demeure Cogeco et Jonathan Trudeau",
-      "excerpt": "Alice Abou-Khalil réclame la somme de 500 000 $ et une rétractation de Cogeco et de son ancien chroniqueur.",
-      "published": "2026-10-03T02:21:17.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/alice-aboukhalil-caq-fabre-election-67507.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

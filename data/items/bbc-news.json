@@ -3,6 +3,83 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "a7749593784f4e0f",
+      "guid": "https://www.bbc.co.uk/news/articles/cw0778394981o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "excerpt": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "published": "2027-01-01T07:50:49.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "0e8207069b4a4ead",
+      "guid": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "excerpt": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "published": "2027-01-01T06:39:10.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66fa/live/bbcf3dc0-05b4-11f2-b3ed-6d760572a643.png",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "053b0877ad491dc8",
+      "guid": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#1",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "excerpt": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "2027-01-01T06:13:43.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "616f10f1997986f9",
+      "guid": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#4",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "published": "2027-01-01T02:52:11.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "4a5d8cde63d18c3e",
+      "guid": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo#1",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "excerpt": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "published": "2027-01-01T02:07:11.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "862b70fe69a1aa4b",
+      "guid": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o#1",
+      "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o",
+      "title": "'They only want change' - One Cuban's hope for the future of the island",
+      "excerpt": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+      "published": "2027-01-01T02:05:31.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5bb/live/70729100-0547-11f2-857b-116d6e26972c.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
+      "id": "504fad20672ebac5",
+      "guid": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#4",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "published": "2027-01-01T01:08:55.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35e2/live/947d07d0-05b8-11f2-b462-6bbda1ac84cb.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
       "id": "bfdbbef3405d749f",
       "guid": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo#1",
       "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
@@ -69,6 +146,17 @@
       "addedAt": "2027-01-01T00:31:06.489Z"
     },
     {
+      "id": "cdb3afd26adc96eb",
+      "guid": "https://www.bbc.co.uk/news/articles/cmrly355k56ko#4",
+      "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
+      "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
+      "excerpt": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "published": "2026-12-31T23:01:49.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
+    },
+    {
       "id": "2e1a358072262df6",
       "guid": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o#5",
       "link": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o",
@@ -122,6 +210,17 @@
       "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg",
       "type": "article",
       "addedAt": "2027-01-01T00:31:06.489Z"
+    },
+    {
+      "id": "b3b25492f462f057",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o#9",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "excerpt": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "published": "2026-12-31T20:39:11.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+      "type": "article",
+      "addedAt": "2027-01-01T08:14:41.732Z"
     },
     {
       "id": "9880fc40f6a68140",
