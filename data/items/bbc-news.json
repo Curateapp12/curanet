@@ -3,6 +3,94 @@
   "sourceId": "bbc-news",
   "items": [
     {
+      "id": "7294442cce8789d3",
+      "guid": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko#4",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "excerpt": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "published": "2027-01-01T21:48:58.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "17a65475ef9c5e2a",
+      "guid": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#1",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "excerpt": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "published": "2027-01-01T20:52:08.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "916ac3fdaf0e7bcc",
+      "guid": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#4",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "title": "Truck explosion in New York City injures eight people",
+      "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "published": "2027-01-01T20:38:39.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "a5aa793c540e8408",
+      "guid": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo",
+      "title": "Nigel Farage marries long-term partner Laure Ferrari",
+      "excerpt": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+      "published": "2027-01-01T19:33:30.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "e62388aba1db4699",
+      "guid": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "excerpt": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "published": "2027-01-01T19:31:21.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "14d50aa2344bb13c",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#4",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+      "title": "Brazilian footballer dies after suffering head injury in training",
+      "excerpt": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "published": "2027-01-01T19:08:26.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "3e31e14a9a7557b8",
+      "guid": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#1",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "excerpt": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "published": "2027-01-01T18:18:02.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "721eca1f7a1b1f8e",
+      "guid": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko#1",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+      "title": "Inside the Havana shipyard targeted by US strikes",
+      "excerpt": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "published": "2027-01-01T17:12:38.000Z",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
       "id": "f712e67b9f040c5b",
       "guid": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#1",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",

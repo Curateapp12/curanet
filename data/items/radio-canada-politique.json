@@ -3,6 +3,39 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "a5c68fb2ee2cb47a",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567739/infoman-2026-cv-anne-nguyen-kraft-dinner",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567739/infoman-2026-cv-anne-nguyen-kraft-dinner",
+      "title": "CV et promesses brisées",
+      "excerpt": "Après la controverse du CV enjolivé de la ministre Anne Nguyen, Jean-René Dufort interroge les élus et élues sur leurs gaffes et leurs promesses brisées — du fameux « Kraft Dinner » à la hausse de taxes à Montréal.",
+      "published": "2027-01-01T18:22:36.000Z",
+      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/276a46b5-47ef-4543-8b2e-7a8220993c4f/HR/2026-12-31_22_00_00_INFOMAN_0769_20_01.jpeg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "f1a6229f0459d576",
+      "guid": "https://ici.radio-canada.ca/article/culture/segment/2567740/infoman-2026-mains-pspp-jean-rene",
+      "link": "https://ici.radio-canada.ca/article/culture/segment/2567740/infoman-2026-mains-pspp-jean-rene",
+      "title": "Dans les mains de PSPP",
+      "excerpt": "Nos deux neurones, Jean-René Dufort et Antoine Vézina, sont de retour pour contrôler les mains de notre premier ministre québécois.",
+      "published": "2027-01-01T17:58:57.000Z",
+      "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/7e08055c-e11a-40e5-9cd3-77f668a325d3/HR/2026-12-31_22_00_00_INFOMAN_0769_21_01.jpeg",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
+      "id": "29f6909c0126e08d",
+      "guid": "https://ici.radio-canada.ca/article/info/2310801/reforme-assurance-automobile-securite-aliments-taxe-carburants",
+      "link": "https://ici.radio-canada.ca/article/info/2310801/reforme-assurance-automobile-securite-aliments-taxe-carburants",
+      "title": "La nouvelle assurance auto parmi les mesures entrées en vigueur le 1er janvier en Alberta",
+      "excerpt": "Les autres mesures concernent les nouvelles exigences visant les restaurateurs et la taxe sur les carburants.",
+      "published": "2027-01-01T17:13:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/camion-poids-lourd-accident-ontario-record-66311.png",
+      "type": "article",
+      "addedAt": "2027-01-01T22:43:48.772Z"
+    },
+    {
       "id": "9b03d970f060bb9d",
       "guid": "https://ici.radio-canada.ca/article/info/2310719/augmentation-prix-electricite-taxe-fonciere",
       "link": "https://ici.radio-canada.ca/article/info/2310719/augmentation-prix-electricite-taxe-fonciere",
@@ -24001,28 +24034,6 @@
       "excerpt": "Au dernier scrutin provincial, le taux de participation dans ces communautés était de 14 % contre près de 68 % pour l’ensemble de la population. Pourquoi si peu d’Autochtones votent aux élections provinciales au Québec? C'est la question à laquelle ont tenté de répondre nos collègues Shushan…",
       "published": "2026-10-04T00:19:15.000Z",
       "thumbnail": "https://rcavstaticstreaming.akamaized.net/img/b3825a35-270a-411d-ae94-a7f93814374e/HR/2026-1003-1479_01.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "1ebf505938731a28",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289754/election-quebec-duhaime-pspp",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289754/election-quebec-duhaime-pspp",
-      "title": "À 48 h du vote, les partis lancent leurs derniers arguments pour courtiser les indécis",
-      "excerpt": "En cette fin de campagne, les chefs ont abordé le référendum, l'austérité ou encore l'autonomie.",
-      "published": "2026-10-03T20:10:58.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/assemblee-nationale-quebec-drapeau-politique-election-campagne-electorale.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "55aaf758cd1433ed",
-      "guid": "https://ici.radio-canada.ca/en-bref/1-10775932/on-surveille-quoi-soir-elections-au-quebec",
-      "link": "https://ici.radio-canada.ca/en-bref/1-10775932/on-surveille-quoi-soir-elections-au-quebec",
-      "title": "On surveille quoi le soir des élections au Québec?",
-      "excerpt": "On vous dit ce qu’il faudra surveiller le soir des élections au Québec, le 5 octobre, avec l’analyste politique Véronique Prince. Une vidéo de Shanelle Guérin, Guillaume Lepage et Ana Bitencourt",
-      "published": "2026-10-03T18:38:22.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/election-quebec-2026qcvotecandidatchef.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }
