@@ -3,6 +3,17 @@
   "sourceId": "radio-canada-politique",
   "items": [
     {
+      "id": "5771a03d496216de",
+      "guid": "https://ici.radio-canada.ca/article/info/2308764/doug-ford-2027-navdeep-bains",
+      "link": "https://ici.radio-canada.ca/article/info/2308764/doug-ford-2027-navdeep-bains",
+      "title": "L’usure du pouvoir atteindra-t-elle enfin Doug Ford en 2027?",
+      "excerpt": "Doug Ford domine encore les sondages, mais l'usure du pouvoir le guette en 2027.",
+      "published": "2027-01-02T09:00:00.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/doug-ford-ontario-premier-ministre-10219.jpg",
+      "type": "article",
+      "addedAt": "2027-01-02T11:27:12.834Z"
+    },
+    {
       "id": "a5c68fb2ee2cb47a",
       "guid": "https://ici.radio-canada.ca/article/culture/segment/2567739/infoman-2026-cv-anne-nguyen-kraft-dinner",
       "link": "https://ici.radio-canada.ca/article/culture/segment/2567739/infoman-2026-cv-anne-nguyen-kraft-dinner",
@@ -23968,61 +23979,6 @@
       "excerpt": "Radio-Canada s'est entretenue avec des stratèges et militants de Québec solidaire en cette fin de campagne.",
       "published": "2026-10-04T11:43:35.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/francoise-david-cliche-rivard-ghazal-montreal.jpeg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "1d208982a20fd56e",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289597/guide-electeurs-elections-provinciales-2026",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289597/guide-electeurs-elections-provinciales-2026",
-      "title": "Où, quand et comment voter lundi? Notre guide de l’électeur",
-      "excerpt": "Les bureaux de vote de partout dans la province sont ouverts de 9 h 30 à 20 h.",
-      "published": "2026-10-04T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/elections-quebec-vote-par-anticipation-montreal-elections-provinciales-bureau-de-vote-21942.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "304b401758395f5a",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289617/alto-ententes-confidentialite-pratique-craintes",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289617/alto-ententes-confidentialite-pratique-craintes",
-      "title": "Projet de TGV d’Alto : des ententes de confidentialité qui soulèvent des inquiétudes",
-      "excerpt": "Cette pratique inquiète des agriculteurs ainsi que l’Ordre professionnel des évaluateurs agréés.",
-      "published": "2026-10-04T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/daniel-legault-87929.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "7f38b5360ae10464",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289298/soiree-electorale-resultats-radio-canada-diffusion-elections-information",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289298/soiree-electorale-resultats-radio-canada-diffusion-elections-information",
-      "title": "Ce que vous devez savoir sur la soirée électorale à Radio-Canada",
-      "excerpt": "À la télé, à la radio ou sur le web, vous pourrez suivre sur ces plateformes toutes les nouvelles.",
-      "published": "2026-10-04T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/debat-des-chefs-radio-canada-quebec-2026.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "86878f39b563b6d5",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289644/referendum-alberta-immigration-calgary",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289644/referendum-alberta-immigration-calgary",
-      "title": "Référendum albertain : l’immigration au cœur d’une bataille identitaire",
-      "excerpt": "À l’approche du scrutin du 19 octobre, l’heure est aux remises en question en Alberta.",
-      "published": "2026-10-04T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/calgary-separation-alberta.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "a42797cfb6f61f7a",
-      "guid": "https://ici.radio-canada.ca/nouvelle/2289194/elections-quebec-circonscriptions-luttes-serrees",
-      "link": "https://ici.radio-canada.ca/nouvelle/2289194/elections-quebec-circonscriptions-luttes-serrees",
-      "title": "Élections au Québec : 25 circonscriptions à surveiller lundi",
-      "excerpt": "Portrait des comtés où les luttes pour obtenir une place au Salon bleu s'annoncent particulièrement serrées.",
-      "published": "2026-10-04T08:00:00.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/quebec-carte-elections.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }
