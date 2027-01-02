@@ -3,6 +3,50 @@
   "sourceId": "radio-canada-sports",
   "items": [
     {
+      "id": "1220fd00c61e9a99",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310899/ajlnh-grief-nikita-kucherov-suspension",
+      "link": "https://ici.radio-canada.ca/article/sports/2310899/ajlnh-grief-nikita-kucherov-suspension",
+      "title": "L’AJLNH dépose un grief contre la suspension décernée à Nikita Kucherov",
+      "excerpt": "L'attaquant étoile du Lightning de Tampa Bay est l'actuel détenteur du trophée Hart.",
+      "published": "2027-01-02T01:20:15.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/nikita-kucherov-.jpg",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
+      "id": "b2f92dbb5aca5878",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310873/maddox-schultz-avantage-numerique-canada",
+      "link": "https://ici.radio-canada.ca/article/sports/2310873/maddox-schultz-avantage-numerique-canada",
+      "title": "Maddox Schultz dans la première unité d’avantage numérique du Canada",
+      "excerpt": "Le hockeyeur de 16 ans brille à sa première participation au mondial junior.",
+      "published": "2027-01-02T00:32:05.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/maddox-schultz.jpg",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
+      "id": "7281a311fb7fec33",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310841/rose-bowl-report-tempete-californie",
+      "link": "https://ici.radio-canada.ca/article/sports/2310841/rose-bowl-report-tempete-californie",
+      "title": "Le Rose Bowl reporté en raison d’une tempête en Californie",
+      "excerpt": "Il s'agit d'une première dans l'histoire de ce match de football universitaire.",
+      "published": "2027-01-01T23:23:56.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/rose-bowl.jpg",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
+      "id": "0461573d9f69a134",
+      "guid": "https://ici.radio-canada.ca/article/sports/2310836/iga-swiatek-grand-chelem-melbourne",
+      "link": "https://ici.radio-canada.ca/article/sports/2310836/iga-swiatek-grand-chelem-melbourne",
+      "title": "Iga Swiatek vise de nouveau le grand chelem à Melbourne",
+      "excerpt": "L'ancienne no 1 mondiale a remporté les trois autres tournois majeurs de la WTA.",
+      "published": "2027-01-01T22:42:09.000Z",
+      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/tennis-internationaux-etats-unis-swiatek-53755.jpg",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
       "id": "a370b0e36279450a",
       "guid": "https://ici.radio-canada.ca/article/sports/2310807/alexis-sanchez-cf-montreal-acceptent-resilier-entente",
       "link": "https://ici.radio-canada.ca/article/sports/2310807/alexis-sanchez-cf-montreal-acceptent-resilier-entente",
@@ -17907,72 +17951,6 @@
       "excerpt": "Connor McDavid a inscrit un but et une passe dans une victoire de 3-1 des Oilers, à Edmonton.",
       "published": "2026-10-04T03:30:04.000Z",
       "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/mcdavid-oilers-71208.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "46a77288692dfdda",
-      "guid": "https://ici.radio-canada.ca/sports/2289817/alouettes-blue-bombers-titre-section-est-lcf",
-      "link": "https://ici.radio-canada.ca/sports/2289817/alouettes-blue-bombers-titre-section-est-lcf",
-      "title": "Les Alouettes défont les Blue Bombers et s’assurent du titre dans l’Est",
-      "excerpt": "La formation montréalaise a battu celle de Winnipeg 37-10, samedi.",
-      "published": "2026-10-04T03:10:56.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/tyson-philpot-68325.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "81d5740091761fb6",
-      "guid": "https://ici.radio-canada.ca/sports/2289819/canadien-prolongation-penguins-lnh",
-      "link": "https://ici.radio-canada.ca/sports/2289819/canadien-prolongation-penguins-lnh",
-      "title": "Après une belle remontée, le Canadien s’incline en prolongation devant les Penguins",
-      "excerpt": "Tommy Novak a inscrit son deuxième but du match en prolongation dans la victoire de 6-5 des Penguins.",
-      "published": "2026-10-04T03:02:03.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/canadien-penguins-dobes.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "80d4369fad625c70",
-      "guid": "https://ici.radio-canada.ca/sports/videos/1-10776081/sports-express",
-      "link": "https://ici.radio-canada.ca/sports/videos/1-10776081/sports-express",
-      "title": "Sports express",
-      "excerpt": "Capsule sports Express 23h00",
-      "published": "2026-10-04T02:52:11.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/emissions/16x9/sportsexpress.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "5b0081b07057e952",
-      "guid": "https://ici.radio-canada.ca/sports/2289786/samuel-piette-jacob-shaffelburg-canada-perou-soccer",
-      "link": "https://ici.radio-canada.ca/sports/2289786/samuel-piette-jacob-shaffelburg-canada-perou-soccer",
-      "title": "Samuel Piette honoré dans une victoire du Canada",
-      "excerpt": "Jacob Shaffelburg marque deux fois et le Canada l'emporte 2-0 sur le Pérou au Stade Saputo.",
-      "published": "2026-10-04T00:33:34.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/samuel-piette-32083.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "c70534acdc67a61e",
-      "guid": "https://ici.radio-canada.ca/sports/2289779/white-sox-guardians-mlb-braves-dodgers-yankees-rays",
-      "link": "https://ici.radio-canada.ca/sports/2289779/white-sox-guardians-mlb-braves-dodgers-yankees-rays",
-      "title": "Un duel de cogneurs qui va à l’avantage des Dodgers",
-      "excerpt": "Teoscar Hernandez et Kyle Tucker ont frappé des circuits dans la victoire des Dodgers contre les Braves.",
-      "published": "2026-10-03T23:46:48.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/dodgers-hernandez.jpg",
-      "type": "article",
-      "addedAt": "2026-10-05T23:58:13.599Z"
-    },
-    {
-      "id": "13aa4064da0c30c2",
-      "guid": "https://ici.radio-canada.ca/sports/videos/1-10776037/un-match-panda-toujours-aussi-populaire-au-guichet",
-      "link": "https://ici.radio-canada.ca/sports/videos/1-10776037/un-match-panda-toujours-aussi-populaire-au-guichet",
-      "title": "Un match Panda toujours aussi populaire au guichet",
-      "excerpt": "Un nouveau chapitre dans la longue rivalité opposant les équipes de football des Universités Carleton et d’Ottawa sera écrit à la Place TD, dimanche. Ce sera la 57e édition du match Panda, dont tous les billets ont été vendus.",
-      "published": "2026-10-03T22:58:34.000Z",
-      "thumbnail": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-regions/16x9/gee-gees-ottawa-match-panada.jpg",
       "type": "article",
       "addedAt": "2026-10-05T23:58:13.599Z"
     }

@@ -3,6 +3,28 @@
   "sourceId": "tagesschau",
   "items": [
     {
+      "id": "b99d3362036dd582",
+      "guid": "9e5c4e82-7b32-4bb4-b218-a8e96bfc01c7",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
+      "excerpt": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
+      "published": "2027-01-02T03:24:32.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/24fdf3e8-fb55-4598-9155-a1d11c5b0360/AAABotPaTM8/AAABnSSvrFg/16x9-big/israel-1448.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
+      "id": "c2e4a3dec1eb03d3",
+      "guid": "3f6dfe1c-388e-4577-93b7-8a42df00e07a",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "title": "USA und Israel greifen Iran an",
+      "excerpt": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+      "published": "2027-01-02T01:58:28.000Z",
+      "thumbnail": "https://images.tagesschau.de/image/ef4ea26b-95b2-4806-a009-2aeb86f56425/AAABotO0xm8/AAABnSSvrFg/16x9-big/iran-usa-246.jpg?width=1920",
+      "type": "article",
+      "addedAt": "2027-01-02T03:27:39.483Z"
+    },
+    {
       "id": "301ebd5510e03977",
       "guid": "6c6b85c7-a85a-4741-a6e7-0ddb8c05d3e6",
       "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
